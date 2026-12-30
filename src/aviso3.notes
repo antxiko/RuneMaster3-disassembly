@@ -1,0 +1,394 @@
+# Notas de Rune Master III, aviso3. L nombre, C comentario, D datos
+D 0x4115 0x4116 el_sonido_senalado El sonido senalado
+D 0x4116 0x4117 el_que_lo_estaba El que lo estaba
+D 0x41E0 0x41E1 1_hay_prueba_de_sonido 1: hay prueba de sonido
+D 0x4263 0x4294 los_registros_16_a_23_y_1 Los registros 16 a 23 y 1 a 7
+D 0x4294 0x42B5 los_colores Los colores
+D 0x42B5 0x43A1 donde_va_cada_rotulo Donde va cada rotulo
+D 0x43A1 0x43B9 mete_el_disco_1_y_reinicia «Mete el disco 1 y reinicia»
+D 0x43B9 0x43C7 esto_es_el_disco_3 «Esto es el disco 3»
+D 0x43C7 0x43D6 la_orden_que_borra_la_pantalla La orden que borra la pantalla
+D 0x43D6 0x43E5 la_orden_que_pinta_el_cursor La orden que pinta el cursor
+D 0x43E5 0x43E9 la_orden_que_borra_el_cursor La orden que borra el cursor
+D 0x43E9 0x43EB su_columna Su columna
+D 0x43EB 0x43F4 su_linea Su linea
+D 0x4418 0x441A por_que_sprite_va Por que sprite va
+D 0x441A 0x441C de_donde_salen_los_colores De donde salen los colores
+D 0x441C 0x445C los_dibujos_de_las_estrellas Los dibujos de las estrellas
+D 0x445C 0x449C los_colores_de_las_estrellas Los colores de las estrellas
+D 0x44F1 0x44F3 por_que_ficha_va Por que ficha va
+D 0x44F3 0x44F9 la_ficha_de_una_estrella_al_empezar La ficha de una estrella, al empezar
+D 0x44F9 0x44FB su_velocidad_de_lado Su velocidad de lado
+D 0x44FB 0x44FE su_velocidad_hacia_abajo Su velocidad hacia abajo
+D 0x45C7 0x45C8 cada_cuantos_cuadros_cambia Cada cuantos cuadros cambia
+D 0x46B5 0x46B7 cuantas_quedan Cuantas quedan
+D 0x46B7 0x46B8 1_hay_estrellas_que_pintar 1: hay estrellas que pintar
+D 0x474B 0x474F el_letrero_que_hay_que_buscar El letrero que hay que buscar
+D 0x474F 0x4753 el_letrero_que_hay_que_buscar_opll El letrero que hay que buscar: «OPLL»
+D 0x47BF 0x4800 lo_que_habia_en_la_memoria_al Lo que habia en la memoria al grabar: trozos de este mismo programa
+L 0x4000 empieza Lo carga el titulo con la partida ya puesta en D000
+L 0x4043 baraja Tantos numeros al azar como diga R
+L 0x406A bucle
+L 0x4070 cada_vuelta
+L 0x4097 toca_el_elegido
+L 0x40A4 calla
+L 0x40AA mueve_el_cursor
+L 0x40B9 sube
+L 0x40C4 al_ultimo
+L 0x40CB baja
+L 0x40D6 al_primero
+L 0x40DD borra_y_pinta_el_cursor
+L 0x40F9 pinta_el_cursor
+L 0x4117 espera_un_cuadro
+L 0x4121 interrupcion
+L 0x4132 interrupcion_con_la_bios La llama el gancho FD9A
+L 0x4134 cada_cuadro
+L 0x415F fin_del_cuadro
+L 0x4173 prepara
+L 0x41E1 prepara_el_vdp
+L 0x4224 enciende_la_pantalla
+L 0x422B apaga_la_pantalla
+L 0x4232 con_sprites
+L 0x4238 sin_sprites
+L 0x423E escribe_r1
+L 0x4243 escribe_el_registro
+L 0x424F activa_los_sprites
+L 0x4256 quita_los_sprites
+L 0x425B escribe_r8
+L 0x43F4 colores_de_las_estrellas
+L 0x43FE un_juego_de_colores
+L 0x449C prepara_las_estrellas
+L 0x44A7 una_estrella
+L 0x44B4 un_paso_mas
+L 0x44FE prepara_el_fundido
+L 0x4516 fundido_de_fondo Un paso del fundido, sin parar lo demas. Aqui no la llama nadie
+L 0x4519 espera_al_vdp
+L 0x4543 el_verde
+L 0x4548 un_verde
+L 0x4559 guarda_el_verde
+L 0x456D el_rojo
+L 0x4570 un_rojo
+L 0x4583 guarda_el_rojo
+L 0x459C el_azul
+L 0x459F un_azul
+L 0x45B0 guarda_el_azul
+L 0x45C8 lee_una_fila Nadie la llama: es de la prueba de sonido del disco 2
+L 0x45D5 mueve_las_estrellas
+L 0x45DE mira_una_estrella
+L 0x45E5 la_siguiente
+L 0x45F7 anda_en_diagonal
+L 0x4628 vuelve_a_entrar
+L 0x463D por_la_izquierda
+L 0x4649 otra_velocidad
+L 0x4656 un_paso_mas_2
+L 0x4668 pinta_las_estrellas La llama la interrupcion
+L 0x4680 mira_si_se_ve
+L 0x4698 pinta_una_estrella
+L 0x46B8 que_chips_hay Deja en A que chips tiene: bit 7 MSX-MUSIC, bit 5 MSX-AUDIO
+L 0x46C2 sin_audio
+L 0x46CB sin_nada
+L 0x46CE busca_el_fm Con acarreo si no hay
+L 0x46F9 recorre_las_ranuras
+L 0x46FE mira_una_ranura
+L 0x470A con_subranuras
+L 0x4726 siguiente_ranura
+L 0x472F compara_el_letrero
+L 0x4734 compara_un_byte
+L 0x4753 busca_el_msx_audio Por la BIOS ampliada. Con acarreo si no hay
+C 0x4000 todavia no se puede llamar a la musica
+C 0x4002 la musica que suena
+C 0x4005 quita la interrupcion de cuadro en R#1
+C 0x4008 la pila, en D800
+C 0x400B un `jp`
+C 0x400D FD9A: el gancho de la interrupcion mientras esta la BIOS
+C 0x4013 a donde salta el gancho
+C 0x4016 el puerto del VDP: hay que copiarlo antes de quitar la BIOS
+C 0x4019 el sector que se lee
+C 0x401C la RAM en la pagina 0: la musica vive en 0100
+C 0x401F el sector que se lee
+C 0x4025 y la interrupcion, en 0038, sin pasar por la BIOS
+C 0x402A «Vacio»
+C 0x4030 los chips que ha encontrado
+C 0x4033 las fichas de las estrellas, a cero
+C 0x4036 la memoria de trabajo, a cero
+C 0x4040 el registro del refresco, que nunca vale lo mismo
+C 0x4044 un numero al azar de 0 a 255, en A
+C 0x4047 cuanto mas alto R, mas vueltas da al azar
+C 0x404A dieciseis estrellas
+C 0x404D la vuelve a poner
+C 0x4053 el cursor, en el primer sonido
+C 0x4055 el sonido senalado
+C 0x4059 la musica que suena
+C 0x405C 1: hay prueba de sonido
+C 0x4065 la musica 7
+C 0x4067 toca lo que diga A
+C 0x406A los colores suben poco a poco
+C 0x4070 las estrellas
+C 0x4073 cambios que faltan del fundido
+C 0x4076 el fundido, si queda
+C 0x4077 solo si queda fundido por hacer
+C 0x407A las estrellas
+C 0x407D sin la prueba de sonido, solo el aviso
+C 0x4084 arriba y abajo mueven el cursor
+C 0x4087 la barra: toca
+C 0x408A la barra
+C 0x408F SHIFT: calla
+C 0x4097 calla
+C 0x409A el del cursor: el primero es el 1
+C 0x409E toca lo que diga A
+C 0x40A1 y a esperar otra tecla
+C 0x40A4 calla
+C 0x40AA el sonido senalado
+C 0x40AD lo que se acaba de apretar
+C 0x40B0 arriba
+C 0x40B4 abajo
+C 0x40BA el 2 es el primero
+C 0x40BE el anterior de la lista
+C 0x40C4 debajo del ultimo no hay nada: vuelve
+C 0x40CC el 16 (dec.) es el ultimo
+C 0x40D0 el siguiente
+C 0x40DD el que lo estaba
+C 0x40E4 donde va cada rotulo
+C 0x40E9 12 puntos a la izquierda del rotulo
+C 0x40EB su columna
+C 0x40F0 su linea
+C 0x40F3 el cursor anterior, borrado
+C 0x40F6 da al VDP la orden de 15 bytes de HL
+C 0x40F9 el sonido senalado
+C 0x4100 donde va cada rotulo
+C 0x4105 12 puntos a la izquierda del rotulo
+C 0x410F el cursor anterior, borrado
+C 0x4112 el cursor, en su sitio
+C 0x4117 la interrupcion la pone a 0
+C 0x411C la interrupcion lo pone a 0
+C 0x4121 guarda todos los registros
+C 0x412A tambien los registros de reserva
+C 0x412B los de indice tambien
+C 0x4132 la direccion de vuelta a la BIOS sobra
+C 0x4134 puerto de lectura del VDP
+C 0x4138 el estado 0: quita el aviso
+C 0x413B las cuentas de los cuadros
+C 0x413F las estrellas
+C 0x4146 si hay colores nuevos
+C 0x4149 solo si han cambiado
+C 0x414A pasa al VDP los colores de D670
+C 0x414D los mandos
+C 0x4150 si en 0000 no esta la BIOS
+C 0x4157 mientras el programa de sonido no este en su sitio, no
+C 0x415C un cuadro de musica
+C 0x415F ya ha pasado el cuadro
+C 0x4160 la interrupcion la pone a 0
+C 0x4163 los devuelve, en el orden contrario
+C 0x4167 y los devuelve en el orden contrario
+C 0x4169 los de reserva
+C 0x416C los de reserva
+C 0x416D los de reserva
+C 0x4179 la orden que borra la pantalla
+C 0x417C da al VDP la orden de 15 bytes de HL
+C 0x4182 pone de golpe los 32 bytes de colores de HL
+C 0x4185 las letras
+C 0x4188 10 sectores
+C 0x418A B sectores desde el HL, a 8000
+C 0x418D las letras van a la linea 192 de la primera pagina
+C 0x4193 descomprime HL en la VRAM, DE; primera mitad
+C 0x4196 el programa de sonido
+C 0x4199 26 sectores
+C 0x419B B sectores desde el HL, a 8000
+C 0x419E vuelve a poner la BIOS
+C 0x41A1 que chips hay
+C 0x41A5 pone la RAM donde esta la BIOS
+C 0x41A8 encima de donde estaba la BIOS
+C 0x41B1 13312 bytes
+C 0x41B4 los chips que ha encontrado
+C 0x41B7 el dibujo de las estrellas
+C 0x41C0 igual, a la segunda mitad (10000 en adelante)
+C 0x41C3 cuatro sprites con sus colores
+C 0x41CB «Esto es el disco 3»
+C 0x41CF «Esto es el disco 3»
+C 0x41D2 escribe el texto de HL en la columna E y la linea D
+C 0x41D5 «Mete el disco 1 y reinicia». Aqui no se mira la S: sin prueba de sonido
+C 0x41D9 «Mete el disco 1 y reinicia»
+C 0x41DC escribe el texto de HL en la columna E y la linea D
+C 0x41E2 puerto de escritura del VDP
+C 0x41E9 R#0: SCREEN 5
+C 0x41EE registro 0: modo de pantalla
+C 0x41F4 R#1: apagada
+C 0x41F9 registro 1: pantalla e interrupcion
+C 0x41FD copia del registro 8 del VDP
+C 0x4200 R#8: sin sprites
+C 0x4204 copia del registro 8 del VDP
+C 0x4209 registro 8: sprites
+C 0x420D copia del registro 9 del VDP
+C 0x4210 R#9: 192 lineas, a 60 Hz
+C 0x4212 copia del registro 9 del VDP
+C 0x4217 registro 9: lineas y cuadros por segundo
+C 0x421B los registros 16 a 23 y 1 a 7
+C 0x421E el primer byte dice por que puerto
+C 0x4224 copia del registro 1 del VDP
+C 0x4227 enciende
+C 0x422B copia del registro 1 del VDP
+C 0x422E apaga
+C 0x423E registro 1
+C 0x4240 copia del registro 1 del VDP
+C 0x4244 puerto de escritura del VDP
+C 0x424F copia del registro 8 del VDP
+C 0x4256 copia del registro 8 del VDP
+C 0x425B copia del registro 8 del VDP
+C 0x43F4 la tabla de colores de los sprites
+C 0x43F7 por que sprite va
+C 0x43FA de donde salen los colores
+C 0x43FF de donde salen los colores
+C 0x4402 por que sprite va
+C 0x4406 64 bytes
+C 0x4409 igual, a la segunda mitad (10000 en adelante)
+C 0x440C por que sprite va
+C 0x440F los sprites siguientes
+C 0x4411 por que sprite va
+C 0x449C dieciseis
+C 0x449E cuantas quedan
+C 0x44A1 las fichas de los cuatro
+C 0x44A4 por que ficha va
+C 0x44A7 la velocidad
+C 0x44AA lo rapida que va: ocho pasos
+C 0x44AD de 64 en adelante
+C 0x44B4 mas deprisa
+C 0x44B7 la misma de lado que hacia abajo
+C 0x44BA su velocidad hacia abajo
+C 0x44BD columna al azar
+C 0x44C0 la columna, de ocho en ocho
+C 0x44C8 y velocidad al azar
+C 0x44CB y la linea
+C 0x44CD lineas de ocho en ocho
+C 0x44D3 la ficha de una estrella, al empezar
+C 0x44D6 por que ficha va
+C 0x44DA dieciseis bytes de ficha
+C 0x44DD 16 bytes
+C 0x44DF por que ficha va
+C 0x44E2 la ficha siguiente
+C 0x44E6 por que ficha va
+C 0x44E9 la siguiente ficha
+C 0x44FE los colores a los que se va
+C 0x4501 32 bytes de colores
+C 0x4504 32 bytes
+C 0x4506 primero, el verde
+C 0x4508 primero, el verde
+C 0x450B 21 cambios
+C 0x450D cambios que faltan del fundido
+C 0x4510 cada cuatro cuadros
+C 0x4512 cuadros hasta el cambio siguiente
+C 0x4516 1: hay colores que pasar al VDP
+C 0x451A los colores anteriores aun no estan puestos
+C 0x451D aun no toca
+C 0x4520 aun no toca
+C 0x4522 cada cuantos cuadros cambia
+C 0x4526 cambios que faltan del fundido
+C 0x452A los colores que se estan viendo
+C 0x452D los colores a los que se va
+C 0x4530 que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+C 0x4533 bit 0: el verde
+C 0x4538 bit 1: el rojo
+C 0x453D bit 2: el azul
+C 0x4549 el que tiene que haber
+C 0x454D y el que hay
+C 0x4564 que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+C 0x4569 1: hay colores que pasar al VDP
+C 0x4571 el que tiene que haber
+C 0x4575 y el que hay
+C 0x4593 que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+C 0x4598 1: hay colores que pasar al VDP
+C 0x45A0 el que tiene que haber
+C 0x45A4 y el que hay
+C 0x45C0 que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+C 0x45C3 1: hay colores que pasar al VDP
+C 0x45C9 A = que fila
+C 0x45CA el puerto del 8255
+C 0x45D1 lo que hay apretado
+C 0x45D5 las fichas de los cuatro
+C 0x45DB cuantas quedan
+C 0x45DE 0 no hay, 1 en marcha, 2 parado
+C 0x45E2 hay estrella
+C 0x45E5 16 bytes cada una
+C 0x45EA cuantas quedan
+C 0x45EE las dieciseis
+C 0x45F1 que la interrupcion las pinte
+C 0x45F3 1: hay estrellas que pintar
+C 0x45F7 la columna, con su fraccion
+C 0x45FA la columna
+C 0x45FD la velocidad de lado
+C 0x4600 la velocidad de lado, el byte alto
+C 0x4604 se ha movido
+C 0x4607 la columna
+C 0x460B el borde de la derecha
+C 0x460D se ha salido
+C 0x460F la linea, con su fraccion
+C 0x4612 la linea
+C 0x4615 la velocidad hacia abajo
+C 0x4618 la velocidad hacia abajo, el byte alto
+C 0x461C se ha movido
+C 0x461F la linea
+C 0x4622 al llegar abajo
+C 0x4623 el borde de abajo
+C 0x4625 sigue dentro
+C 0x4628 un numero al azar de 0 a 255, en A
+C 0x462B la mitad entran por arriba y la mitad por la izquierda
+C 0x462F por arriba
+C 0x4638 la columna
+C 0x463D por la izquierda
+C 0x4646 la linea
+C 0x4649 la velocidad
+C 0x464C lo rapida que va: ocho pasos
+C 0x464F de 64 en adelante
+C 0x4656 mas deprisa
+C 0x4659 de lado y hacia abajo, lo mismo
+C 0x465C la velocidad de lado, el byte alto
+C 0x465F la velocidad hacia abajo
+C 0x4662 la velocidad hacia abajo, el byte alto
+C 0x4669 1: hay estrellas que pintar
+C 0x466C las fichas de los cuatro
+C 0x4672 cuantas quedan
+C 0x4677 que mitad de la VRAM
+C 0x467A la tabla de sprites
+C 0x467D la tabla de sprites
+C 0x4680 0 no hay, 1 en marcha, 2 parado
+C 0x4684 hay algo que pintar
+C 0x4686 la ficha siguiente
+C 0x468B cuantas quedan
+C 0x4691 D8: de aqui en adelante, nada
+C 0x4698 la linea
+C 0x469B la linea
+C 0x46A0 la columna
+C 0x46A7 que dibujo ensena
+C 0x46AA cuatro dibujos por sprite
+C 0x46AF y el color, aparte
+C 0x46BE bits 7 y 5
+C 0x46C2 con acarreo si no hay
+C 0x46C8 bit 7
+C 0x46CE el letrero que hay que buscar
+C 0x46DE el letrero que hay que buscar: «OPLL»
+C 0x46ED el cartucho hay que encenderlo
+C 0x46F9 que ranuras estan partidas
+C 0x46FF bit 7: tiene subranuras
+C 0x470A la primera subranura
+C 0x470D bit 7: es una ranura partida
+C 0x4710 ahi estaba
+C 0x4711 la segunda
+C 0x4718 la tercera
+C 0x471F la cuarta
+C 0x4726 la ranura siguiente
+C 0x4729 solo hay cuatro
+C 0x472D sin acarreo: no esta
+C 0x4736 lee un byte de otra ranura
+C 0x473A 0 no hay, 1 en marcha, 2 parado
+C 0x4753 bit 0: hay BIOS ampliada
+C 0x475A los dos ganchos, guardados
+C 0x475D gancho del cuadro
+C 0x4763 un `ret` en cada uno mientras pregunta
+C 0x4766 gancho del cuadro
+C 0x4773 en que pagina esta la pila
+C 0x4786 y en que ranura
+C 0x4788 que ranuras estan partidas
+C 0x47A4 aparato 0A: el MSX-AUDIO
+C 0x47AA BIOS ampliada
+C 0x47AF si ha escrito algo, es que esta
+C 0x47B6 gancho de la interrupcion
+C 0x47BA gancho del cuadro

@@ -1,0 +1,3192 @@
+# Notas de Rune Master III, juego3. L nombre, C comentario, D datos
+D 0x4531 0x4533 la_casilla_que_se_mira La casilla que se mira
+D 0x4533 0x4534 1_se_esta_mirando_el_mapa 1: se esta mirando el mapa
+D 0x4584 0x4585 un_cero Un cero
+D 0x45FB 0x45FD lo_claro_que_se_ve_el_color Lo claro que se ve el color
+D 0x466B 0x466D por_que_sprite_va Por que sprite va
+D 0x466D 0x466F de_donde_salen_los_colores De donde salen los colores
+D 0x4712 0x4713 cuantos_dados Cuantos dados
+D 0x4713 0x4714 lo_que_ha_salido_o_los_pasos Lo que ha salido, o los pasos que quedan
+D 0x4714 0x4715 los_pasos_que_quedaban Los pasos que quedaban
+D 0x4715 0x4717 la_ficha_del_dado La ficha del dado
+D 0x4717 0x4741 como_sale_cada_dado_columna_linea_suel Como sale cada dado: columna, linea, suelo y velocidades
+D 0x47FA 0x47FC la_orden_que_cambia_una_cara La orden que cambia una cara
+D 0x47FC 0x4800 la_linea_del_dibujo_en_la_lamina La linea del dibujo en la lamina
+D 0x4800 0x4809 la_mitad_que_toca La mitad que toca
+D 0x4809 0x480B la_orden_de_la_primera_pieza_de La orden de la primera pieza de la cara
+D 0x480B 0x4818 su_linea Su linea
+D 0x4818 0x4827 la_segunda_pieza La segunda pieza
+D 0x4827 0x4836 la_tercera La tercera
+D 0x4836 0x4845 la_cuarta La cuarta
+D 0x48A6 0x48A7 las_cinco_cifras Las cinco cifras
+D 0x48A7 0x48A8 las_cuatro_ultimas_cifras Las cuatro ultimas cifras
+D 0x48A8 0x48A9 las_tres_ultimas_cifras Las tres ultimas cifras
+D 0x48A9 0x48AA las_dos_ultimas_cifras Las dos ultimas cifras
+D 0x48AA 0x48AC la_ultima_cifra La ultima cifra
+D 0x49B8 0x49BC la_orden_que_pinta_un_objeto La orden que pinta un objeto
+D 0x49BC 0x49BE la_columna_del_objeto La columna del objeto
+D 0x49BE 0x49C7 la_linea_del_objeto La linea del objeto
+D 0x49C7 0x49C9 la_orden_que_pinta_la_cara La orden que pinta la cara
+D 0x49C9 0x49CB el_gesto_de_la_cara El gesto de la cara
+D 0x49CB 0x49D6 la_columna_de_la_cara La columna de la cara
+D 0x49D6 0x49DA la_orden_de_medio_nombre La orden de medio nombre
+D 0x49DA 0x49E5 su_columna Su columna
+D 0x49E5 0x49F4 la_orden_del_otro_medio_nombre La orden del otro medio nombre
+D 0x49F4 0x4A03 la_orden_que_pinta_lo_que_lleva La orden que pinta lo que lleva
+D 0x4C52 0x4C54 los_lados_que_tiene_abiertos_la_casill Los lados que tiene abiertos la casilla
+D 0x4DAE 0x4DAF a_quien_no_hay_que_pintar A quien no hay que pintar
+D 0x4DAF 0x4DB4 de_los_bits_de_la_direccion_al De los bits de la direccion al otro lado del cruce
+D 0x4DB4 0x4DCC los_cruces_en_los_que_no_se Los cruces en los que no se elige
+D 0x4DCC 0x4DDE los_cruces_que_piden_un_numero Los cruces que piden un numero
+D 0x56E9 0x56EA que_lamina_hay_cargada Que lamina hay cargada
+D 0x56EA 0x56EB que_dibujo_de_la_lamina Que dibujo de la lamina
+D 0x56EB 0x56EC que_textos_hay_cargados Que textos hay cargados
+D 0x56EC 0x56ED 1_en_8000_estan_los_generales_y 1: en 8000 estan los generales y no la ciudad
+D 0x56ED 0x56F3 la_orden_que_coloca_un_dibujo_de La orden que coloca un dibujo de 112 por 112
+D 0x56F3 0x56FC la_mitad_de_arriba_o_la_de La mitad de arriba o la de abajo
+D 0x56FC 0x56FD lo_que_contestara_el_ordenador Lo que contestara el ordenador
+D 0x56FD 0x56FF la_casilla_del_suceso_en_la_lista La casilla del suceso en la lista
+D 0x56FF 0x5738 los_sectores_de_cada_lamina Los sectores de cada lamina
+D 0x5738 0x5758 que_pasa_en_cada_casilla Que pasa en cada casilla
+D 0x5758 0x5803 las_casillas_de_rio Las casillas de rio
+D 0x5803 0x5823 la_casilla_de_nieve La casilla de nieve
+D 0x5823 0x5832 las_siete_casillas_de_los_carros_de Las siete casillas de los carros de hierro
+D 0x5832 0x5862 las_casillas_de_los_jefes Las casillas de los jefes
+D 0x5862 0x5878 la_casilla_de_jieting La casilla de Jieting
+D 0x6009 0x6052 los_generales_de_cada_zona Los generales de cada zona
+D 0x62FC 0x6300 el_orden_de_los_cuatro El orden de los cuatro
+D 0x6830 0x6831 cuantos_generales_hay_en_la_lista Cuantos generales hay en la lista
+D 0x6831 0x6832 los_generales_de_la_lista Los generales de la lista
+D 0x6832 0x6835 dos_de_lo_que_pide_el_general Dos de lo que pide el general
+D 0x6835 0x6836 el_ultimo_general_de_la_lista El ultimo general de la lista
+D 0x6836 0x683B el_numero_que_va_delante_del_nombre El numero que va delante del nombre
+D 0x683B 0x683C el_general_que_se_mira El general que se mira
+D 0x683C 0x683D la_linea_del_nombre La linea del nombre
+D 0x683D 0x6840 los_cuatro_numeros_del_general Los cuatro numeros del general
+D 0x6840 0x6846 sus_hombres_en_letras Sus hombres, en letras
+D 0x6846 0x684C sus_mp_en_letras Sus MP, en letras
+D 0x684C 0x6852 su_ataque_en_letras Su ataque, en letras
+D 0x6852 0x6855 su_df_en_letras Su DF, en letras
+D 0x6855 0x6863 name «NAME»
+D 0x6863 0x6865 los_numeros_del_general Los numeros del general
+D 0x6865 0x686D a_que_casillas_de_la_ficha_se A que casillas de la ficha se suman
+D 0x686D 0x686F la_ficha_del_otro La ficha del otro
+D 0x686F 0x6871 los_generales_del_otro Los generales del otro
+D 0x6871 0x6873 el_otro_guardado El otro, guardado
+D 0x6873 0x6875 sus_generales_guardado Sus generales, guardado
+D 0x6875 0x6876 en_que_sitio_de_la_lista_esta En que sitio de la lista esta
+D 0x6876 0x6877 que_general_es Que general es
+D 0x6877 0x6879 su_nombre Su nombre
+D 0x6879 0x6888 la_orden_que_borra_la_descripcion La orden que borra la descripcion
+D 0x6888 0x6896 que_hace_cada_objeto Que hace cada objeto
+D 0x6896 0x6897 que_objeto_es Que objeto es
+D 0x6897 0x6898 cual_se_ha_descrito Cual se ha descrito
+D 0x6898 0x68AD la_enfermedad_se_ha_curado «La enfermedad se ha curado»
+D 0x6962 0x6963 como_va_el_combate_0_jefe_1 Como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+D 0x6963 0x6964 lo_que_quiere_hacer_el_ordenador Lo que quiere hacer el ordenador
+D 0x6964 0x6965 a_quien_le_toca_pegar_0_el A quien le toca pegar: 0 el jugador
+D 0x6965 0x6966 la_df_que_tenia La DF que tenia
+D 0x6966 0x696E que_hace_cada_orden_del_combate Que hace cada orden del combate
+D 0x696E 0x696F la_tactica_elegida La tactica elegida
+D 0x696F 0x6976 los_mp_que_cuesta_cada_tactica Los MP que cuesta cada tactica
+D 0x6976 0x697D los_dados_que_tira_cada_tactica Los dados que tira cada tactica
+D 0x697D 0x697E la_tactica_del_mapa_elegida La tactica del mapa elegida
+D 0x697E 0x6980 los_mp_de_las_dos_tacticas_del Los MP de las dos tacticas del mapa
+D 0x6980 0x698C las_dos_tacticas_del_mapa Las dos tacticas del mapa
+D 0x698C 0x6995 tactica_de_los_siete_astros «Tactica de los Siete Astros»
+D 0x6995 0x699C tactica_del_atajo «Tactica del Atajo»
+D 0x699C 0x699D que_enemigo_es Que enemigo es
+D 0x699D 0x699E la_df_que_queda_por_quitar La DF que queda por quitar
+D 0x699E 0x699F los_hombres_que_ha_quitado Los hombres que ha quitado
+D 0x699F 0x69A3 hp «HP:»
+D 0x69A3 0x69A7 mp «MP:»
+D 0x69A7 0x69AA nd_n «nD+n =»
+D 0x69AA 0x69AD los_puntos_fijos_en_letras Los puntos fijos, en letras
+D 0x69AD 0x69AE los_puntos_fijos Los puntos fijos
+D 0x69AE 0x69B2 la_orden_que_pinta_la_flecha La orden que pinta la flecha
+D 0x69B2 0x69B4 la_columna_de_la_flecha La columna de la flecha
+D 0x69B4 0x69BC la_linea_de_la_flecha La linea de la flecha
+D 0x69BC 0x69BD si_se_pinta_o_se_borra Si se pinta o se borra
+D 0x69BD 0x69CC la_orden_que_borra_la_ventana_de La orden que borra la ventana de la derecha
+D 0x69CC 0x69CD la_opcion_senalada La opcion senalada
+D 0x69CD 0x69CE 1_se_ha_dejado_el_menu 1: se ha dejado el menu
+D 0x69CE 0x69CF el_objeto_que_se_usa El objeto que se usa
+D 0x69CF 0x69D1 las_opciones_del_menu Las opciones del menu
+D 0x69D1 0x69D3 donde_va_la_flecha_en_cada_opcion Donde va la flecha en cada opcion
+D 0x69D3 0x69DD menu_del_combate Menu del combate
+D 0x69DD 0x69DE menu_de_las_tacticas Menu de las tacticas
+D 0x69DE 0x69ED cuantas_tacticas Cuantas tacticas
+D 0x69ED 0x69FF menu_de_los_objetos Menu de los objetos
+D 0x69FF 0x6A00 menu_de_los_generales Menu de los generales
+D 0x6A00 0x6A0B cuantos_generales Cuantos generales
+D 0x6A0B 0x6A15 menu_de_ordenes Menu de ordenes
+D 0x6A15 0x6A16 los_hombres_del_enemigo Los hombres del enemigo
+D 0x6A16 0x6A17 su_ataque_dados_y_puntos Su ataque: dados y puntos
+D 0x6A17 0x6A18 los_dados_de_su_hechizo Los dados de su hechizo
+D 0x6A18 0x6A19 su_df Su DF
+D 0x6A19 0x6A1B el_dinero_que_da El dinero que da
+D 0x6A1B 0x6A1C cada_cuanto_usa_el_hechizo Cada cuanto usa el hechizo
+D 0x6A1C 0x6A28 aparece_n1 «Aparece n1»
+D 0x6A28 0x6A4A el_dibujo_de_cada_enemigo_lamina_y El dibujo de cada enemigo: lamina y sitio
+D 0x6B63 0x6B6B la_fuerza_del_rebote La fuerza del rebote
+D 0x6B6B 0x6B6D la_ficha_del_dado_que_toca La ficha del dado que toca
+D 0x6B6D 0x6B6E 1_aun_no_ha_sonado 1: aun no ha sonado
+D 0x6BEE 0x6BEF cuantos_quedan Cuantos quedan
+D 0x6BEF 0x6BF0 cuantos_lleva Cuantos lleva
+D 0x6BF0 0x6C02 el_dibujo_de_cada_cara_del_dado El dibujo de cada cara del dado
+D 0x6C02 0x6C03 1_hay_dados_que_pintar 1: hay dados que pintar
+D 0x6E44 0x6E46 por_donde_van_los_creditos Por donde van los creditos
+D 0x6E46 0x6E48 la_orden_que_pinta_una_letra_de La orden que pinta una letra de los creditos
+D 0x6E48 0x6E4A su_linea_en_la_lamina Su linea en la lamina
+D 0x6E4A 0x6E4C la_columna_donde_va La columna donde va
+D 0x6E4C 0x6E54 la_linea_donde_va La linea donde va
+D 0x6E54 0x6E55 letra_o_blanco Letra o blanco
+D 0x6E55 0x6E56 1_el_resto_de_la_linea_va 1: el resto de la linea va en blanco
+D 0x6E56 0x6E57 las_letras_que_faltan_esta_vez Las letras que faltan esta vez
+D 0x6E57 0x6E59 cuadros_de_espera_con_el_texto_quieto Cuadros de espera con el texto quieto
+D 0x6E59 0x6E5A la_linea_donde_se_corta_la_pantalla La linea donde se corta la pantalla
+D 0x6E5A 0x6E5B cuadros_hasta_el_cuadrito_siguiente Cuadros hasta el cuadrito siguiente
+D 0x70E3 0x70E5 cada_cuantos_cuadros_cambia Cada cuantos cuadros cambia
+D 0x713D 0x71BD lo_que_anda_una_estrella_en_cada Lo que anda una estrella en cada una de las 32 direcciones: hacia abajo y de lado
+D 0x71BD 0x71BF por_donde_va_el_orden_de_los Por donde va el orden de los cuadritos
+D 0x71BF 0x7285 en_que_orden_se_borran_los_196 En que orden se borran los 196 cuadritos del dibujo: linea y columna
+D 0x7285 0x7286 1_son_estrellas_y_no_dados 1: son estrellas y no dados
+D 0x7286 0x7287 1_la_interrupcion_parte_la_pantalla 1: la interrupcion parte la pantalla
+D 0x7287 0x7288 por_donde_sube_el_texto Por donde sube el texto
+D 0x7288 0x7289 la_linea_del_texto La linea del texto
+D 0x7289 0x728A lo_que_ha_subido_la_pantalla_en Lo que ha subido la pantalla en los creditos
+D 0x728A 0x728B lo_mismo_el_byte_alto Lo mismo, el byte alto
+D 0x728B 0x728C la_ultima_linea_escrita La ultima linea escrita
+D 0x728C 0x728D la_primera La primera
+D 0x728D 0x7294 la_orden_que_borra_las_paginas_del La orden que borra las paginas del texto
+D 0x7294 0x729C que_pagina Que pagina
+D 0x729C 0x72A0 la_orden_que_coloca_el_dibujo_del La orden que coloca el dibujo del final, y la que lo borra a cuadritos
+D 0x72A0 0x72A2 la_linea La linea
+D 0x72A2 0x72A4 la_columna La columna
+D 0x72A4 0x72A6 el_ancho El ancho
+D 0x72A6 0x72AB el_alto El alto
+D 0x72AB 0x72CB las_velocidades_de_las_estrellas_de_la Las velocidades de las estrellas de la otra historia: aqui no se leen
+D 0x72CB 0x72CC hasta_donde_sube_este_texto Hasta donde sube este texto
+D 0x72CC 0x72D0 hasta_donde_sube_cada_texto Hasta donde sube cada texto
+D 0x72D0 0x72D1 si_no_es_0_ha_ganado_el Si no es 0, ha ganado el ordenador
+D 0x72D1 0x72D9 el_dibujo_del_final_de_cada_heroe El dibujo del final de cada heroe
+D 0x72D9 0x72E1 las_fichas_de_los_cuatro Las fichas de los cuatro
+D 0x72E1 0x72EC guardas «Guardas?»
+D 0x72EC 0x7310 quita_la_proteccion «Quita la proteccion»
+D 0x7310 0x732E mete_el_disco «Mete el disco»
+D 0x732E 0x7334 la_ficha_de_un_dado_al_salir La ficha de un dado, al salir
+D 0x7334 0x7336 su_velocidad_de_lado Su velocidad de lado
+D 0x7336 0x7338 su_velocidad_hacia_abajo Su velocidad hacia abajo
+D 0x7338 0x733B su_suelo Su suelo
+D 0x733B 0x7349 la_ficha_de_una_estrella_al_empezar La ficha de una estrella, al empezar
+D 0x7349 0x7369 los_colores_de_la_partida Los colores de la partida
+D 0x7369 0x7379 los_ocho_tonos_sepia Los ocho tonos sepia
+D 0x7379 0x73A8 los_colores_del_dibujo_en_sepia Los colores del dibujo, en sepia
+D 0x73A8 0x73B7 la_columna_del_enemigo_en_la_lamina La columna del enemigo en la lamina
+D 0x73B7 0x73B9 la_orden_que_pinta_el_muneco La orden que pinta el muneco
+D 0x73B9 0x73C6 que_heroe Que heroe
+D 0x73C6 0x73D5 la_orden_que_ensena_la_ventana La orden que ensena la ventana
+D 0x73D5 0x73E4 la_orden_que_pinta_el_muneco_de La orden que pinta el muneco de otro
+D 0x73E4 0x7401 los_nombres_de_los_heroes Los nombres de los heroes
+D 0x7401 0x7441 los_dibujos_de_las_estrellas Los dibujos de las estrellas
+D 0x7441 0x7481 los_colores_de_las_estrellas Los colores de las estrellas
+D 0x7514 0x7518 el_letrero_que_hay_que_buscar El letrero que hay que buscar
+D 0x7518 0x751C el_letrero_que_hay_que_buscar_opll El letrero que hay que buscar: «OPLL»
+D 0x7588 0x8000 lo_que_habia_en_la_memoria_al Lo que habia en la memoria al grabar: trozos de los datos de antes y de este mismo programa
+L 0x4000 empieza Lo carga el titulo con la partida ya puesta en D000
+L 0x4115 turno_sin_descanso
+L 0x4135 pide_el_dado
+L 0x414F espera_el_dado
+L 0x4166 tira_el_dado
+L 0x4174 anda_lo_que_salga
+L 0x4198 acaba_el_turno
+L 0x41CC pasa_el_turno
+L 0x41FF piensa_el_ordenador Decide que hacer antes de tirar el dado
+L 0x4234 cura_la_enfermedad
+L 0x423D el_ordenador_y_sus_objetos
+L 0x424F mira_que_lleva
+L 0x4284 usa_la_carta
+L 0x4294 lo_lleva Z si el objeto A esta entre los ocho suyos
+L 0x429D espera_un_cuadro
+L 0x42A7 guarda_la_partida
+L 0x42D1 mete_el_disco
+L 0x4316 disco_equivocado
+L 0x4337 interrupcion Con la RAM en la pagina 0
+L 0x4348 interrupcion_con_la_bios La llama el gancho FD9A
+L 0x434A cada_cuadro
+L 0x4405 fin_del_cuadro
+L 0x4409 fin_de_la_interrupcion
+L 0x4419 enciende_la_pantalla
+L 0x4420 apaga_la_pantalla
+L 0x4427 con_sprites
+L 0x442D apaga_la_pantalla_y_los_sprites Nadie la llama
+L 0x4433 escribe_r1
+L 0x4438 escribe_el_registro
+L 0x4444 activa_los_sprites
+L 0x444B quita_los_sprites
+L 0x4450 escribe_r8
+L 0x4458 dice Escribe en el cuadro el texto A de la lista de A800
+L 0x4462 dice_en Igual, en la columna E y la linea D
+L 0x446E borra_los_dados Las seis fichas de los dados, a cero
+L 0x4481 byte_de_la_tabla A = el byte E de la tabla HL
+L 0x4486 musica_del_mapa Si no esta puesta ya
+L 0x4497 espera_un_poco
+L 0x44A6 mira_el_mapa Con las flechas se pasea por todo el mapa
+L 0x44C6 pasea
+L 0x44D8 mueve_la_vista Con acarreo si se ha movido
+L 0x44EA vista_arriba
+L 0x44EF vista_abajo
+L 0x44F4 vista_izquierda
+L 0x4502 vista_derecha
+L 0x450E vista_nueva
+L 0x452A deja_de_mirar
+L 0x4534 pinta_a_los_cuatro Abajo: el nombre y los hombres de cada uno
+L 0x457F deja_el_turno
+L 0x4585 grises_a_mano Nadie llega: escribe un gris de verdad, el mismo valor en los tres colores
+L 0x458B un_gris_a_mano
+L 0x45A1 luz_de_un_color Lo claro que se ve: 28 partes de azul, 77 de rojo y 151 de verde
+L 0x45DA prepara_los_sepias De los dieciseis colores del juego, los tonos sepia que les tocan; para el final
+L 0x45E0 un_sepia
+L 0x45FD carga_la_musica
+L 0x4647 colores_de_las_estrellas Prepara los colores de los sprites: B juegos de 64 bytes desde DE
+L 0x4651 un_juego_de_colores
+L 0x466F echa_los_dados A = cuantos
+L 0x468A pon_un_dado
+L 0x46D5 espera_los_dados Hasta que se paren todos
+L 0x46EE suma_los_dados
+L 0x4741 pinta_una_cara La cara de un general son cuatro piezas: pelo, cejas y ojos, nariz y boca
+L 0x47AB donde_esta_la_pieza De la pieza a su columna y su linea en la lamina
+L 0x47C1 por_24
+L 0x47C9 por_16
+L 0x47CF cuatro_caras Pinta en los marcos la cara B del que juega y la C. No la llama nadie
+L 0x4845 pon_el_dia
+L 0x484E numero_corto L, en letras, en 47C3
+L 0x4850 numero HL en cinco letras, sin ceros delante
+L 0x4876 pon_cuatro_cifras
+L 0x487F pon_tres_cifras
+L 0x488A pon_dos_cifras
+L 0x4895 pon_una_cifra
+L 0x48A0 numero_y_sigue
+L 0x48AC pinta_su_ficha Copia la ficha de HL en D0C0 y pinta el lado izquierdo
+L 0x48E4 pinta_los_numeros
+L 0x48F6 pinta_su_nombre
+L 0x4912 pon_los_hombres_abajo
+L 0x4927 pon_los_hombres
+L 0x4930 pon_los_mp
+L 0x4939 pon_el_dinero
+L 0x4942 pon_el_ataque
+L 0x4954 pon_la_df
+L 0x495D pinta_la_cara C = el heroe; A = que gesto: 0 serio, 1 y 2 en combate, 3 vencido
+L 0x4976 pinta_los_objetos Los ocho huecos, en dos filas de cuatro
+L 0x49A9 segunda_fila
+L 0x4A03 anda Casilla a casilla, mientras queden pasos
+L 0x4A23 siguiente_paso
+L 0x4A42 sigue_hacia_arriba Si se puede; si no, gira
+L 0x4A4E gira_desde_arriba
+L 0x4A54 sigue_hacia_abajo
+L 0x4A61 sigue_hacia_la_izquierda
+L 0x4A6E gira_desde_la_izquierda
+L 0x4A74 sigue_hacia_la_derecha
+L 0x4A81 da_un_paso
+L 0x4B0B carga_la_ciudad
+L 0x4B40 entra_en_la_ciudad
+L 0x4B56 pinta_su_muneco B = el heroe
+L 0x4B73 pinta_a_los_demas A cada uno, si cae dentro de la ventana
+L 0x4BD1 pinta_al_otro
+L 0x4C05 que_salidas_hay B: un bit por lado; E: cuantas. Se anda por las baldosas menores de 0A
+L 0x4C37 mira_un_lado
+L 0x4C3F cruza_la_puerta La puerta de una muralla: aparece dos filas mas arriba, al otro lado
+L 0x4C54 en_un_cruce
+L 0x4CC6 cruce_obligado
+L 0x4CD6 busca_la_casilla En una lista de tres bytes: casilla y numero
+L 0x4CDA mira_una_casilla
+L 0x4CE9 la_siguiente_casilla
+L 0x4CEC es_esa_casilla
+L 0x4CF0 mira_quien_hay
+L 0x4D4C pierde_por_enfermo
+L 0x4D73 contesta_el_ordenador Lo que hace ante un si o no
+L 0x4D8A dice_que_si
+L 0x4D8D dice_que_no
+L 0x4DDE mira_la_casilla Al pararse
+L 0x4DF0 busca_el_suceso En la lista: cuantas casillas, la rutina y las casillas
+L 0x4DF4 mira_una_rutina
+L 0x4DFF compara_la_casilla
+L 0x4E0F otra_casilla
+L 0x4E17 no_hay_suceso
+L 0x4E2F es_esta
+L 0x4E36 suceso_ciruelas
+L 0x4E66 ciruelas_verdes
+L 0x4E76 ciruelas_maduras
+L 0x4E89 suceso_rio
+L 0x4ECD cruza_el_rio
+L 0x4EE5 suceso_enfermedad
+L 0x4EFE suceso_langostas
+L 0x4F24 suceso_edicto
+L 0x4F3C suceso_tigre
+L 0x4F73 lucha_con_el_tigre
+L 0x4F9C suceso_dique
+L 0x4FF3 no_hay_dique
+L 0x5000 suceso_ermitano
+L 0x5028 lo_echa
+L 0x5032 suceso_nieve
+L 0x508B suceso_libro Hua Tuo le da su libro de medicina. Lo dice, y no le da nada
+L 0x509E suceso_campo_de_batalla Los hombres ven un campo lleno de muertos y desertan: la decima parte de los hombres, por 1, 2 o 3
+L 0x50BF suceso_emboscada
+L 0x50F5 mira_si_queda_alguien
+L 0x5109 suceso_voluntarios Se le unen de 11 a 20 hombres, si caben
+L 0x5149 jefe_han_de Los montes Qi: el gobernador de Xiliang
+L 0x518F jefe_ma_zun El castillo de Tianshui
+L 0x51D3 premio_del_jefe
+L 0x51E7 jefe_cui_liang El castillo de Anding
+L 0x5219 se_une_un_general
+L 0x5226 jefe_jiang_wei El castillo de Nan'an: vencido, entra a servirle
+L 0x527D jefe_xiahou_mao El ultimo paso antes de Chang'an
+L 0x52C4 jefe_zhang_he La avanzada de Sima Yi: cae asaeteado
+L 0x52F6 carros_de_hierro Siete casillas de un paso: en todas espera el ejercito de Xiqiang, hasta vencer a Yueji
+L 0x5340 jefe_yueji El que manda los carros. Vencido, no queda ninguno
+L 0x5394 jefe_hao_zhao El castillo de Chencang
+L 0x53DB suceso_jieting Acampa en lo alto y lo cercan: hay que sacar un 1 o un 6
+L 0x5435 sale_del_cerco
+L 0x544D jefe_cao_zhen El general en jefe de Wei
+L 0x548F jefe_sima_yi Las llanuras de Wuzhang
+L 0x54E1 jefe_sima_shi_y_sima_zhao Chang'an: los dos hijos de Sima Yi, uno detras de otro
+L 0x553F sube_las_cuatro Hasta 15
+L 0x5549 sube_una_cualquiera Virtud, inteligencia o fuerza
+L 0x555F cuantos_se_van La decima parte de sus hombres, por 1, 2 o 3. Nadie llega: el campo de batalla no tiene casilla en esta historia
+L 0x5588 pierde_unos_cuantos Tampoco llega nadie
+L 0x5598 no_queda_nadie
+L 0x559D dice_y_espera
+L 0x55A3 espera_la_barra El ordenador solo hace una pausa
+L 0x55BB suelta_a_los_retenidos A los que esten en esta misma casilla
+L 0x55E6 borra_el_suceso Cada casilla vale una vez
+L 0x55EF borra_de_la_lista
+L 0x5600 borra_esa
+L 0x5608 pon_la_escena A = que lamina; B = que textos; C = que dibujo, de 0 a 2
+L 0x561A carga_la_lamina
+L 0x5648 y_sus_textos
+L 0x565B coloca_el_dibujo
+L 0x5686 coloca_al_enemigo
+L 0x56A4 vuelve_la_musica_del_mapa
+L 0x56AC pon_los_textos A = 0, los comunes; 1, los de la historia. Si no estan ya
+L 0x56BB lee_los_textos
+L 0x56D2 suma_una_cualidad E = cual. Hasta 15
+L 0x56DE resta_una_cualidad No baja de 0
+L 0x5878 combate A = contra quien
+L 0x58DE siguiente_golpe
+L 0x58EE tu_golpe
+L 0x58FB elige_la_orden
+L 0x5913 ha_elegido
+L 0x5920 orden_luchar
+L 0x593B golpe_al_enemigo
+L 0x5971 has_ganado
+L 0x59C7 cierra_el_combate
+L 0x59E3 echa_y_suma Los dados, mas los puntos fijos
+L 0x5A00 quita_de_uno_en_uno Primero la DF y luego los hombres
+L 0x5A38 quita_un_hombre
+L 0x5A59 dice_lo_que_quito
+L 0x5A77 no_le_dio
+L 0x5A7B orden_tacticas
+L 0x5AAE tacticas_del_mapa Fuera del combate solo hay dos
+L 0x5AE9 la_da_por_buena
+L 0x5AF0 elige_tactica_del_mapa
+L 0x5B07 gasta_los_mp
+L 0x5B63 elige_tactica
+L 0x5B79 deja_las_tacticas
+L 0x5B84 lanza_la_tactica
+L 0x5BE7 cura_50
+L 0x5C1D no_hace_falta
+L 0x5C35 suma_hombres B = cuantos. Con acarreo si ya estaban todos
+L 0x5C4F sube_la_df Solo hasta que acabe el combate
+L 0x5C5D pon_el_precio
+L 0x5C7B orden_huir
+L 0x5C98 no_se_puede_huir
+L 0x5CA3 pierde_una_cualidad Al huir y al caer: una de las tres, un punto menos
+L 0x5CC0 mueve_y_mira
+L 0x5CD3 deja_el_menu
+L 0x5CDD elige_esta
+L 0x5CE6 mueve_la_flecha
+L 0x5D27 pon_la_flecha_en A = la opcion
+L 0x5D4C borra_la_flecha
+L 0x5D4E pinta_la_flecha
+L 0x5D57 abre_el_menu HL = de cuanto en cuanto salta, cuantas opciones y donde va la flecha en cada una
+L 0x5D72 trae_al_enemigo
+L 0x5DAE escribe_los_dados «nD+n =»
+L 0x5DCB piensa_en_el_combate
+L 0x5E1B se_cura_en_el_combate
+L 0x5E27 busca_una_pildora
+L 0x5E57 abre_los_objetos
+L 0x5E5B abre_las_tacticas
+L 0x5E5F huye
+L 0x5E6B elige_por_el
+L 0x5E71 elige_su_tactica
+L 0x5EA8 la_que_cura
+L 0x5EAC encuentro Al acabar el turno: una de cada ocho veces, un enemigo
+L 0x5EDE sale_un_enemigo
+L 0x5EE3 quizas_un_general
+L 0x5F00 sale_un_general
+L 0x5F2A mira_los_cinco_de_uno
+L 0x5F84 acepta
+L 0x5F89 entra_a_servir
+L 0x5F9E echa_a_uno
+L 0x5FAF lee_al_general Su nombre, lo que suma y lo que pide
+L 0x5FE4 cumple_lo_que_pide Con acarreo si basta una de las cuatro cualidades
+L 0x5FEC mira_lo_que_pide
+L 0x5FFA cumple
+L 0x5FFC carga_los_generales
+L 0x6052 menu_de_ordenes SHIFT: tacticas, objetos, generales y mapa
+L 0x6087 elige_en_el_menu
+L 0x60A3 deja_el_menu_de_ordenes
+L 0x60AE orden_objetos
+L 0x60CC elige_objeto
+L 0x60E3 usa_el_objeto
+L 0x6103 lo_usa
+L 0x6132 deja_los_objetos
+L 0x614B pildora_de_oro
+L 0x614F pildora_de_plata
+L 0x6153 pildora_roja
+L 0x6155 toma_la_pildora
+L 0x617B lo_gasta
+L 0x6184 no_hacia_falta
+L 0x61A1 a_quien La carta secreta y el libro de Sun Wu: contra que jugador
+L 0x61C7 elige_a_quien
+L 0x61DF lo_deja
+L 0x620A el_de_antes
+L 0x6226 el_siguiente
+L 0x6243 este_mismo
+L 0x62CE ensena_al_elegido
+L 0x62DD empieza_por_otro
+L 0x6300 caballo_veloz
+L 0x6314 quita_el_objeto Los de detras se corren un sitio
+L 0x6327 cierra_el_hueco
+L 0x633B borra_el_ultimo
+L 0x633E nombra_el_objeto
+L 0x6368 hueco_vacio
+L 0x6371 elige_por_el_el_objeto
+L 0x639D ya_lo_tiene
+L 0x63AA el_que_toque
+L 0x63B8 busca_el_objeto
+L 0x63C2 la_carta
+L 0x63CC busca_para_la_enfermedad
+L 0x63E0 elige_a_quien_por_el Al que vaya mas adelantado
+L 0x641D al_azar
+L 0x6447 orden_generales
+L 0x6461 ensena_los_generales
+L 0x6479 roba_un_general La carta secreta
+L 0x64AE escoge_general
+L 0x650F lo_intenta
+L 0x6547 se_viene
+L 0x657B sin_sitio
+L 0x6587 a_quien_echa
+L 0x658F ventana_de_generales
+L 0x65E2 no_echa_a_nadie
+L 0x6608 elige_general
+L 0x6642 cambia_de_general
+L 0x664E elige_el_peor El ordenador echa al del numero mas bajo
+L 0x6678 suma_al_general Sus hombres, AT, DF y MP, a los del heroe
+L 0x66D3 resta_al_general
+L 0x676C lista_de_generales
+L 0x67AA ensena_al_general La cara y los numeros
+L 0x6817 dos_cifras
+L 0x6824 cual_es_este
+L 0x68AD golpe_del_enemigo
+L 0x68D1 el_ataque_del_enemigo
+L 0x692B derrota
+L 0x6A4A mueve_los_dados
+L 0x6A7F mueve_un_dado
+L 0x6AC0 mira_el_suelo
+L 0x6AFC ya_no_bota
+L 0x6B08 cambia_el_signo Nadie la llama
+L 0x6B10 anda_de_lado
+L 0x6B34 cae
+L 0x6B5A cambia_de_cara
+L 0x6B6E pinta_los_dados La llama la interrupcion
+L 0x6B8F mira_si_se_ve
+L 0x6BA7 pinta_un_dado
+L 0x6BB7 el_salto_de_los_creditos En los creditos las estrellas se corrigen con lo que ha subido la pantalla
+L 0x6C03 final Dibujo, estrellas y texto; si gana una persona, ademas, el dibujo se pone sepia, se deshace y pasan los creditos
+L 0x6CAD bucle_del_final
+L 0x6CEA texto_quieto
+L 0x6CFF quita_el_texto Sube el aviso de linea hasta que no queda texto
+L 0x6D1B empieza_a_borrar_el_dibujo
+L 0x6D39 borra_un_cuadrito El dibujo se va a trozos de 8 por 8, en el orden de una lista
+L 0x6D6D creditos
+L 0x6D7D sube_los_creditos
+L 0x6DA2 escribe_los_creditos Cuatro letras cada vez, en la linea que aun no se ve
+L 0x6DB3 siguiente_letra
+L 0x6DF4 blancos_hasta_el_borde
+L 0x6E1D pon_la_letra
+L 0x6E35 linea_siguiente
+L 0x6E5B con_aviso_de_linea Tampoco la llama nadie
+L 0x6E62 sin_aviso_de_linea
+L 0x6E7A escribe_el_final Como la biblioteca, pero sin cuadro: a una pagina que no se ve
+L 0x6EBF dakuten_del_final
+L 0x6EEE linea_del_final
+L 0x6EFC mueve_las_estrellas Las dieciseis salen del centro hacia fuera, cada vez mas deprisa
+L 0x6F05 mira_una_estrella
+L 0x6F0E la_siguiente
+L 0x6F20 mueve_una_estrella
+L 0x6F44 anda_lo_suyo
+L 0x6F9A nace_otra En el centro, con otra direccion
+L 0x6FBE prepara_las_estrellas
+L 0x701A prepara_el_fundido Nadie la llama en este disco: es de los finales de los otros dos
+L 0x7032 fundido_de_fondo Un paso del fundido, sin parar lo demas. Aqui no la llama nadie
+L 0x7035 espera_al_vdp
+L 0x705F el_verde
+L 0x7064 un_verde
+L 0x7075 guarda_el_verde
+L 0x7089 el_rojo
+L 0x708C un_rojo
+L 0x709F guarda_el_rojo
+L 0x70B8 el_azul
+L 0x70BB un_azul
+L 0x70CC guarda_el_azul
+L 0x70E5 da_la_velocidad A = direccion, de 0 a 31; +0D = cuantas veces. Deja en la ficha lo que anda de lado y hacia abajo
+L 0x710B mira_el_bit_5
+L 0x7113 mira_el_bit_7
+L 0x711F multiplica_la_velocidad
+L 0x7481 que_chips_hay Deja en A que chips tiene: bit 7 MSX-MUSIC, bit 5 MSX-AUDIO
+L 0x748B sin_audio
+L 0x7494 sin_nada
+L 0x7497 busca_el_fm Con acarreo si no hay
+L 0x74C2 recorre_las_ranuras
+L 0x74C7 mira_una_ranura
+L 0x74D3 con_subranuras
+L 0x74EF siguiente_ranura
+L 0x74F8 compara_el_letrero
+L 0x74FD compara_un_byte
+L 0x751C busca_el_msx_audio Por la BIOS ampliada. Con acarreo si no hay
+C 0x4000 todavia no se puede llamar a la musica
+C 0x4002 la musica que suena
+C 0x4005 quita la interrupcion de cuadro en R#1
+C 0x4008 la pila, en D800
+C 0x400B un `jp`
+C 0x400D FD9A: el gancho de la interrupcion mientras esta la BIOS
+C 0x4013 a donde salta el gancho
+C 0x4016 el puerto del VDP: hay que copiarlo antes de quitar la BIOS
+C 0x4019 el sector que se lee
+C 0x401C la RAM en la pagina 0: la musica vive en 0100
+C 0x401F el sector que se lee
+C 0x4025 y la interrupcion, en 0038, sin pasar por la BIOS
+C 0x402A «Vacio»
+C 0x4030 los chips que ha encontrado
+C 0x4033 la vuelve a poner
+C 0x4036 dos cuadros
+C 0x4038 espera: A vale 256 menos los cuadros
+C 0x403E de cada jugador, con que numero de heroe juega
+C 0x4042 el orden de los cuatro
+C 0x4045 los cuatro
+C 0x404A su turno
+C 0x4053 el dia: 0 si la partida es nueva
+C 0x405A vuelve a poner la BIOS
+C 0x405D sector 591
+C 0x4060 los dos sectores de la partida guardada
+C 0x4063 sectores 591 y 592
+C 0x4066 lee B sectores desde el HL en DE
+C 0x4069 pone la RAM donde esta la BIOS
+C 0x406C las casillas de sucesos, como estaban al guardar
+C 0x406F que pasa en cada casilla
+C 0x4075 320 bytes
+C 0x4079 el primer dia
+C 0x407C que dia es
+C 0x4082 abajo
+C 0x4085 los colores de la partida
+C 0x408C los colores de la partida
+C 0x408F sube los colores desde lo que haya hasta los de HL
+C 0x4092 musica del mapa
+C 0x4094 toca lo que diga A y, si es musica, la apunta
+C 0x4097 los textos comunes
+C 0x409B a quien le toca
+C 0x409F las fichas de los cuatro
+C 0x40A2 HL = la entrada A de la lista de direcciones DE
+C 0x40A5 su ficha, a D0C0
+C 0x40A8 que heroe es
+C 0x40AB que heroe juega
+C 0x40AE donde esta
+C 0x40B1 trae del mapa las 7 por 7 casillas de alrededor de HL
+C 0x40B4 pinta el mapa de alrededor
+C 0x40B7 la ficha del que juega: su turno, de 1 a 4
+C 0x40BA a quien no hay que pintar
+C 0x40BD los otros tres, si se ven
+C 0x40C0 la ficha del que juega: su turno, de 1 a 4
+C 0x40C4 y el suyo encima
+C 0x40C7 pasa el dibujo que hay preparado a la ventana grande
+C 0x40CA turnos que descansa, y lo que gana
+C 0x40CD los cuatro bits de abajo: turnos que le quedan de descanso
+C 0x40D2 cuantos
+C 0x40D5 HL en cinco letras, sin ceros delante
+C 0x40D8 texto 23: A [héroe] le quedan [n] turnos de descanso.
+C 0x40DA escribe en el cuadro el texto A de la lista de A800
+C 0x40DD sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x40E0 bit 5: este turno ya esta visto
+C 0x40E2 el ordenador solo hace una pausa
+C 0x40E5 turnos que descansa, y lo que gana
+C 0x40EC el ultimo turno de descanso
+C 0x40F2 uno menos
+C 0x40F3 turnos que descansa, y lo que gana
+C 0x40F9 se acabo el descanso
+C 0x40FD los cuatro bits de arriba: lo que ganaba por descansar
+C 0x4106 la ficha del que juega: su turno, de 1 a 4
+C 0x4109 que cualidad
+C 0x4110 se le suma
+C 0x4115 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4118 bit 0: retenido por el rio o por la nieve
+C 0x411C sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x411F bit 5: ya esta visto
+C 0x4121 la rutina que lo retuvo: tira otra vez el dado
+C 0x4124 para llamar a la rutina que diga HL
+C 0x4127 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x412A aviso 0: retenido
+C 0x412C sigue sin poder pasar
+C 0x412F lo que le deja andar
+C 0x4135 limpia el cuadro de texto
+C 0x4138 texto 20: Le toca a [héroe]. Tira el dado.
+C 0x413A escribe en el cuadro el texto A de la lista de A800
+C 0x413E como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x4141 lo que quiere hacer el ordenador
+C 0x4144 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x4147 el ordenador no mira las teclas
+C 0x4149 los 30 cuadros que el ordenador espera antes de contestar
+C 0x414C decide que hacer antes de tirar el dado
+C 0x4152 lo que se acaba de apretar
+C 0x4155 SHIFT: el menu
+C 0x4157 SHIFT
+C 0x415A la barra: tira
+C 0x415E F1: guardar la partida
+C 0x4166 limpia el cuadro de texto
+C 0x4169 un dado
+C 0x416E hasta que se paren todos
+C 0x4175 las casillas que le quedan, en el cuadro
+C 0x417E quita los dados de la pantalla
+C 0x4181 anda hasta donde haya que parar
+C 0x4184 FF: ha ganado la partida
+C 0x418C lo que haya en la casilla
+C 0x418F si no esta puesta ya
+C 0x4192 le quedan pasos: sigue
+C 0x419A la columna de la cara
+C 0x419D si no esta puesta ya
+C 0x41A0 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x41A3 bit 5: si ya ha habido suceso, no hay encuentro
+C 0x41A7 donde esta
+C 0x41AA trae del mapa las 7 por 7 casillas de alrededor de HL
+C 0x41AD pinta el mapa de alrededor
+C 0x41B0 la ficha del que juega: su turno, de 1 a 4
+C 0x41B3 a quien no hay que pintar
+C 0x41B6 los otros tres, si se ven
+C 0x41B9 la ficha del que juega: su turno, de 1 a 4
+C 0x41BD y el suyo encima
+C 0x41C0 la orden que ensena la ventana
+C 0x41C3 da al VDP la orden de 15 bytes de HL
+C 0x41C6 un enemigo o un general, al azar
+C 0x41C9 si no esta puesta ya
+C 0x41CC sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x41CF aviso 5: suceso ya visto
+C 0x41D1 la ficha vuelve a su sitio
+C 0x41D5 las fichas de los cuatro
+C 0x41D8 HL = la entrada A de la lista de direcciones DE
+C 0x41DC la ficha del que juega: su turno, de 1 a 4
+C 0x41E2 48 bytes
+C 0x41E4 a quien le toca, de 1 a 4
+C 0x41E8 tras el cuarto, un dia mas
+C 0x41F2 que dia es
+C 0x41F6 que dia es
+C 0x41FF los hombres que puede llevar
+C 0x4202 la cuarta parte de lo que puede llevar
+C 0x4207 sus hombres
+C 0x420A con mas de eso no se preocupa
+C 0x420E sus objetos
+C 0x4213 los tres primeros curan
+C 0x421C el siguiente hueco
+C 0x421F sin pildoras: si le llega para la tactica que cura
+C 0x4227 lo que quiere hacer el ordenador
+C 0x422A que use la tactica que cura
+C 0x422C lo que quiere hacer el ordenador
+C 0x422F que se cure con un objeto
+C 0x4231 SHIFT
+C 0x4234 su arma
+C 0x4239 solo valen las dos primeras pildoras
+C 0x423D un numero al azar de 0 a 255, en A
+C 0x4240 una de cada ocho veces
+C 0x4245 bit 1: enfermo
+C 0x4248 aviso 1: enfermo
+C 0x424F 5: la carta secreta
+C 0x4251 Z si el objeto A esta entre los ocho suyos
+C 0x4256 6: el caballo veloz
+C 0x4258 Z si el objeto A esta entre los ocho suyos
+C 0x425D 7: el libro de Sun Wu
+C 0x425F Z si el objeto A esta entre los ocho suyos
+C 0x4264 sus MP
+C 0x426C lo que quiere hacer el ordenador
+C 0x426F que use la tactica que cura
+C 0x4271 SHIFT
+C 0x4274 lo que quiere hacer el ordenador
+C 0x4277 que mande la carta
+C 0x4279 SHIFT
+C 0x427C lo que quiere hacer el ordenador
+C 0x427F que use el caballo
+C 0x4281 SHIFT
+C 0x4284 cuantos generales tiene
+C 0x4287 con cinco generales no cabe otro
+C 0x428E lo que quiere hacer el ordenador
+C 0x4291 SHIFT
+C 0x4294 su arma
+C 0x429D la interrupcion la pone a 0
+C 0x42A2 la interrupcion lo pone a 0
+C 0x42A7 ruido de aceptar
+C 0x42A9 toca lo que diga A y, si es musica, la apunta
+C 0x42AC limpia el cuadro de texto
+C 0x42AF «Guardas?»
+C 0x42B2 escribe el texto de HL en el cuadro
+C 0x42B5 la respuesta: 0 si, 1 no
+C 0x42B8 dijo que no
+C 0x42BB limpia el cuadro de texto
+C 0x42C1 que se vuelva a mirar el disco
+C 0x42C3 1: en 8000 estan los generales y no la ciudad
+C 0x42C6 las casillas de sucesos van con la partida
+C 0x42C9 lo que se guarda de las casillas
+C 0x42CF 320 bytes
+C 0x42D1 limpia el cuadro de texto
+C 0x42D4 sector 000
+C 0x42D7 1 sectores
+C 0x42D9 B sectores desde el HL, a 8000
+C 0x42DC el nombre del disco
+C 0x42DF 72 33: el principio del nombre del disco, «r31»
+C 0x42E7 el numero del disco
+C 0x42EA el disco de esta historia es el 3
+C 0x42EE calla
+C 0x42F1 sin interrupcion mientras escribe
+C 0x42F4 vuelve a poner la BIOS
+C 0x42F7 las fichas de los cuatro
+C 0x42FA los dos sectores de la partida guardada
+C 0x42FD sectores 591 y 592
+C 0x4300 escribe B sectores
+C 0x4303 si falla la escritura, lo dice
+C 0x4305 pone la RAM donde esta la BIOS
+C 0x4308 la vuelve a poner
+C 0x430B limpia el cuadro de texto
+C 0x430E musica del mapa
+C 0x4310 toca lo que diga A y, si es musica, la apunta
+C 0x4316 limpia el cuadro de texto
+C 0x4319 «Mete el disco»
+C 0x431C escribe el texto de HL en el cuadro
+C 0x431F el ordenador solo hace una pausa
+C 0x4325 pone la RAM donde esta la BIOS
+C 0x4328 la vuelve a poner
+C 0x432B «Quita la proteccion»
+C 0x432E escribe el texto de HL en el cuadro
+C 0x4331 el ordenador solo hace una pausa
+C 0x4337 guarda todos los registros
+C 0x4340 tambien los registros de reserva
+C 0x4341 los de indice tambien
+C 0x4348 la direccion de vuelta a la BIOS sobra
+C 0x434A puerto de lectura del VDP
+C 0x434E el estado 0: quita el aviso
+C 0x4351 1: la interrupcion parte la pantalla
+C 0x4358 estado 1
+C 0x435C registro 15: el estado 1
+C 0x4360 su bit 0: el aviso de linea
+C 0x4362 estado 0
+C 0x4366 registro 15: que estado se lee
+C 0x436B cual de los dos avisos ha sido
+C 0x436F puerto de escritura del VDP
+C 0x4374 copia del registro 8 del VDP
+C 0x437B registro 8: sprites
+C 0x4383 registro 2: que pagina se ensena
+C 0x4387 la linea del texto
+C 0x438C registro 23: por que linea empieza la pantalla
+C 0x4390 copia del registro 0 del VDP
+C 0x4397 registro 0: modo de pantalla
+C 0x439E puerto de escritura del VDP
+C 0x43A3 copia del registro 8 del VDP
+C 0x43AA registro 8: sprites
+C 0x43AE la primera
+C 0x43B3 registro 2: que pagina se ensena
+C 0x43B7 lo mismo, el byte alto
+C 0x43BC registro 23: por que linea empieza la pantalla
+C 0x43C0 1: la interrupcion parte la pantalla
+C 0x43C7 copia del registro 0 del VDP
+C 0x43CE registro 0: modo de pantalla
+C 0x43D2 las cuentas de los cuadros
+C 0x43D6 los dados que haya rodando
+C 0x43DD si hay colores nuevos
+C 0x43E0 solo si han cambiado
+C 0x43E1 pasa al VDP los colores de D670
+C 0x43E4 los mandos
+C 0x43E7 F2: sin animaciones
+C 0x43EA F2
+C 0x43EE 1: sin animaciones (F2)
+C 0x43F3 1: sin animaciones (F2)
+C 0x43F6 si en 0000 no esta la BIOS
+C 0x43FD o si no se puede llamar
+C 0x4402 un cuadro de musica
+C 0x4405 ya ha pasado el cuadro
+C 0x4406 la interrupcion la pone a 0
+C 0x4409 los devuelve, en el orden contrario
+C 0x440D y los devuelve en el orden contrario
+C 0x440F los de reserva
+C 0x4412 los de reserva
+C 0x4413 los de reserva
+C 0x4419 copia del registro 1 del VDP
+C 0x441C enciende
+C 0x4420 copia del registro 1 del VDP
+C 0x4423 apaga
+C 0x4433 registro 1
+C 0x4435 copia del registro 1 del VDP
+C 0x4439 puerto de escritura del VDP
+C 0x4444 copia del registro 8 del VDP
+C 0x444B copia del registro 8 del VDP
+C 0x4450 copia del registro 8 del VDP
+C 0x4458 los textos: primero, la lista
+C 0x445C HL = la entrada A de la lista de direcciones DE
+C 0x445F escribe el texto de HL en el cuadro
+C 0x4463 los textos: primero, la lista
+C 0x4467 HL = la entrada A de la lista de direcciones DE
+C 0x446B escribe el texto de HL en la columna E y la linea D
+C 0x446E las fichas de los dados o de las estrellas
+C 0x447D 1: hay dados que pintar
+C 0x4486 la musica que suena
+C 0x448C calla
+C 0x4491 la musica que suena
+C 0x4494 toca lo que diga A
+C 0x4497 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x449C con F2, no
+C 0x44A1 veinte cuadros
+C 0x44A3 espera: A vale 256 menos los cuadros
+C 0x44A6 limpia el cuadro de texto
+C 0x44A9 que se pinte tambien al que juega
+C 0x44AB 1: se esta mirando el mapa
+C 0x44AE en que casilla esta
+C 0x44B1 donde mira
+C 0x44B4 el centro de la ventana
+C 0x44B7 trae del mapa las 7 por 7 casillas de alrededor de HL
+C 0x44BA pinta las 7 por 7 baldosas de D6B0
+C 0x44BD A cada uno, si cae dentro de la ventana
+C 0x44C0 la orden que ensena la ventana
+C 0x44C3 da al VDP la orden de 15 bytes de HL
+C 0x44C9 lo que esta apretado
+C 0x44CC SHIFT: vuelve al menu
+C 0x44D1 con acarreo si se ha movido
+C 0x44D8 arriba
+C 0x44DC abajo
+C 0x44E0 izquierda
+C 0x44E4 derecha
+C 0x44E8 nada: sin acarreo
+C 0x44EA una fila son 32 casillas
+C 0x44F4 la casilla que se mira
+C 0x44F9 el borde del mapa
+C 0x44FD las subranuras
+C 0x4502 la casilla que se mira
+C 0x4507 el borde del mapa
+C 0x450E la casilla que se mira
+C 0x4513 las tres primeras filas no se ensenan
+C 0x451D el mapa de esta tiene mas filas todavia
+C 0x4528 que se mueva
+C 0x452B 1: se esta mirando el mapa
+C 0x4534 a quien le toca, de 1 a 4
+C 0x4537 un cero
+C 0x453C a quien le toca, de 1 a 4
+C 0x453F a quien le toca, de 1 a 4
+C 0x4545 A por L, en DE
+C 0x4548 su ficha
+C 0x454C la ficha del que juega: su turno, de 1 a 4
+C 0x4552 48 bytes
+C 0x4557 que heroe es
+C 0x455A los nombres de los heroes
+C 0x455D HL = la entrada A de la lista de direcciones DE
+C 0x4563 a quien le toca, de 1 a 4
+C 0x4567 A por L, en DE
+C 0x456A 48 puntos cada uno
+C 0x4571 escribe el texto de HL en la columna E y la linea D
+C 0x4574 a quien le toca, de 1 a 4
+C 0x457F un cero
+C 0x4585 los colores del dibujo, en sepia
+C 0x458B lo claro que se ve
+C 0x458E el verde
+C 0x4591 el mismo valor
+C 0x4592 cuatro bits a la izquierda: el rojo
+C 0x4596 y el azul
+C 0x45A4 el azul
+C 0x45A6 28
+C 0x45A8 A por L, en DE
+C 0x45AB lo claro que se ve el color
+C 0x45AF el rojo
+C 0x45B8 77
+C 0x45BA A por L, en DE
+C 0x45BD lo claro que se ve el color
+C 0x45C1 lo claro que se ve el color
+C 0x45C4 el verde
+C 0x45C9 151
+C 0x45CB A por L, en DE
+C 0x45CE lo claro que se ve el color
+C 0x45D2 lo claro que se ve el color
+C 0x45DA donde quedan
+C 0x45DE dieciseis colores
+C 0x45E0 lo claro que se ve
+C 0x45E3 de 0 a 7, segun lo claro que sea
+C 0x45E7 los tonos sepia
+C 0x45EE su turno
+C 0x45F3 su turno
+C 0x45FD las dos ultimas cifras
+C 0x4600 las cifras del numero
+C 0x4606 que hace el ordenador ante un si o no
+C 0x4609 el de «vacio»
+C 0x460C los nombres de los cuatro heroes
+C 0x460F los chips que ha encontrado
+C 0x4612 los colores que se estan viendo
+C 0x4621 1: hay colores que pasar al VDP
+C 0x4624 el programa de sonido de este disco
+C 0x4627 24 sectores
+C 0x4629 26 sectores
+C 0x462C las casillas de sucesos van con la partida
+C 0x4632 de 8000 a 0100, a la pagina 0
+C 0x4635 de 8000 a 0100
+C 0x4637 vuelve a poner la BIOS
+C 0x463B que mire que chips hay
+C 0x463F pone la RAM donde esta la BIOS
+C 0x4643 prepara el programa de sonido
+C 0x4647 la tabla de colores de los sprites
+C 0x464A por que sprite va
+C 0x464D de donde salen los colores
+C 0x4652 de donde salen los colores
+C 0x4655 por que sprite va
+C 0x4659 64 bytes
+C 0x465C igual, a la segunda mitad (10000 en adelante)
+C 0x465F por que sprite va
+C 0x4662 los sprites siguientes
+C 0x4664 por que sprite va
+C 0x466F cuantos dados
+C 0x4672 fuera los que hubiera
+C 0x4675 de 16 en 16 bytes
+C 0x4678 la ficha del dado
+C 0x467D sin dado
+C 0x4682 las fichas de los dados o de las estrellas
+C 0x4686 como sale cada dado: columna, linea, suelo y velocidades
+C 0x468A la forma de tirarlo de este dado
+C 0x4694 linea y columna de salida
+C 0x4695 su suelo
+C 0x469C velocidad de lado
+C 0x46A4 velocidad de arriba abajo
+C 0x46AA la ficha de un dado, al salir
+C 0x46AD la ficha del dado
+C 0x46B1 dieciseis bytes de ficha
+C 0x46B4 16 bytes
+C 0x46B6 la ficha del dado
+C 0x46B9 la ficha siguiente
+C 0x46BD la ficha del dado
+C 0x46C4 mezcla el azar con los cuadros que han pasado
+C 0x46C7 la semilla del azar
+C 0x46D0 ruido del dado
+C 0x46D2 toca lo que diga A y, si es musica, la apunta
+C 0x46DB las fichas de los dados o de las estrellas
+C 0x46E5 2: parado
+C 0x46EA el dado siguiente
+C 0x46EE las fichas de los dados o de las estrellas
+C 0x4700 la cara, de 0 a 11
+C 0x4703 las caras de 6 a 11 son las mismas con el dado girado
+C 0x4707 cada una vale uno mas
+C 0x470E lo que ha salido, o los pasos que quedan
+C 0x4741 veinticuatro puntos de ancho, seis por fila
+C 0x4746 de la pieza a su columna y su linea en la lamina
+C 0x4749 su linea
+C 0x474C la nariz
+C 0x474F las piezas de los ojos
+C 0x4752 el pelo o el gorro
+C 0x4753 la orden de la primera pieza de la cara
+C 0x4756 da al VDP la orden de 15 bytes de HL
+C 0x4760 de la pieza a su columna y su linea en la lamina
+C 0x476B las piezas de los ojos
+C 0x476E el pelo o el gorro
+C 0x476F la segunda pieza
+C 0x4772 da al VDP la orden de 15 bytes de HL
+C 0x477C de la pieza a su columna y su linea en la lamina
+C 0x4782 la nariz
+C 0x4785 las piezas de los ojos
+C 0x4788 el pelo o el gorro
+C 0x4789 la tercera
+C 0x478C da al VDP la orden de 15 bytes de HL
+C 0x4796 de la pieza a su columna y su linea en la lamina
+C 0x479C la nariz
+C 0x479F las piezas de los ojos
+C 0x47A2 la boca y la barba
+C 0x47A3 la cuarta
+C 0x47A6 da al VDP la orden de 15 bytes de HL
+C 0x47AC cabe en esta fila
+C 0x47AF una fila menos
+C 0x47B1 y una fila mas abajo en la lamina
+C 0x47B5 cabe en esta fila
+C 0x47B8 otra vez, por si era la tercera fila
+C 0x47BA y una fila mas abajo en la lamina
+C 0x47C1 por ocho
+C 0x47C6 y por tres
+C 0x47C9 por dos, cuatro veces
+C 0x47D7 la linea del dibujo en la lamina
+C 0x47DB la orden que cambia una cara
+C 0x47DE la mitad que toca
+C 0x47E1 la orden que cambia una cara
+C 0x47E4 la mitad de arriba
+C 0x47E9 la orden que cambia una cara
+C 0x47EE la mitad que toca
+C 0x47F1 la orden que cambia una cara
+C 0x47F4 da al VDP la orden de 15 bytes de HL
+C 0x47F7 pasa el dibujo que hay preparado a la ventana grande
+C 0x4845 que dia es
+C 0x4850 la ultima cifra
+C 0x485A HL entre DE: cociente en HL, resto en DE
+C 0x485D la cifra
+C 0x4866 las cinco cifras
+C 0x4869 los ceros de delante
+C 0x486C los ceros de delante
+C 0x4870 en blanco
+C 0x4875 ya solo quedan cifras de verdad
+C 0x4879 las cuatro ultimas cifras
+C 0x487C escribe el texto de HL en la columna E y la linea D
+C 0x4884 las tres ultimas cifras
+C 0x4887 escribe el texto de HL en la columna E y la linea D
+C 0x488F las dos ultimas cifras
+C 0x4892 escribe el texto de HL en la columna E y la linea D
+C 0x489A la ultima cifra
+C 0x489D escribe el texto de HL en la columna E y la linea D
+C 0x48A1 HL en cinco letras, sin ceros delante
+C 0x48AC la ficha del que juega: su turno, de 1 a 4
+C 0x48B2 la columna de cada cosa del marco
+C 0x48B6 la columna de la cara
+C 0x48B9 su columna
+C 0x48C1 que heroe es
+C 0x48C9 que heroe es
+C 0x48D1 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x48D4 bit 2: solo la primera historia lo usa
+C 0x48DE la orden que pinta lo que lleva
+C 0x48E1 da al VDP la orden de 15 bytes de HL
+C 0x48F3 los ocho huecos, en dos filas de cuatro
+C 0x48F8 A por L, en DE
+C 0x4906 la orden de medio nombre
+C 0x4909 da al VDP la orden de 15 bytes de HL
+C 0x490C la orden del otro medio nombre
+C 0x490F da al VDP la orden de 15 bytes de HL
+C 0x4914 a quien le toca, de 1 a 4
+C 0x4918 A por L, en DE
+C 0x4921 los hombres que puede llevar
+C 0x4927 sus hombres
+C 0x4930 sus MP
+C 0x4939 su dinero
+C 0x4942 los dados de su ataque
+C 0x494B los puntos fijos de su ataque
+C 0x4954 su DF
+C 0x495F A por L, en DE
+C 0x4963 la orden que pinta la cara
+C 0x4969 56 puntos cada uno
+C 0x496D el gesto de la cara
+C 0x4970 la orden que pinta la cara
+C 0x4973 da al VDP la orden de 15 bytes de HL
+C 0x4978 la columna del objeto
+C 0x497D la linea del objeto
+C 0x4980 del primero, el arma
+C 0x498C por ocho: su columna en la lamina
+C 0x498E el dibujo mide 8 puntos
+C 0x498F la orden que pinta un objeto
+C 0x4992 la orden que pinta un objeto
+C 0x4995 da al VDP la orden de 15 bytes de HL
+C 0x499E la columna del objeto
+C 0x49A3 la columna del objeto
+C 0x49AD la columna del objeto
+C 0x49B2 la linea del objeto
+C 0x4A03 cuantas salidas tiene la casilla
+C 0x4A09 mas de dos: es un cruce
+C 0x4A0C de donde venia
+C 0x4A10 hacia donde va
+C 0x4A13 arriba
+C 0x4A17 abajo
+C 0x4A1B izquierda: la opcion de antes
+C 0x4A1F derecha
+C 0x4A23 el centro de la ventana
+C 0x4A26 en que casilla esta
+C 0x4A29 un paso menos
+C 0x4A34 si esta enfermo, pierde un hombre
+C 0x4A37 si hay un jefe o alguien parado, se queda
+C 0x4A3A lo que ha salido, o los pasos que quedan
+C 0x4A3F casilla a casilla, mientras queden pasos
+C 0x4A46 una fila mas arriba
+C 0x4A66 las subranuras
+C 0x4A81 hacia donde va
+C 0x4A84 en que casilla esta
+C 0x4A88 trae del mapa las 7 por 7 casillas de alrededor de HL
+C 0x4A8B pinta las 7 por 7 baldosas de D6B0
+C 0x4A8E la ficha del que juega: su turno, de 1 a 4
+C 0x4A91 a quien no hay que pintar
+C 0x4A94 A cada uno, si cae dentro de la ventana
+C 0x4A97 los dos dibujos del muneco se turnan
+C 0x4A9E la ficha del que juega: su turno, de 1 a 4
+C 0x4AA5 1: sin animaciones (F2)
+C 0x4AAB a menos que haya prisa
+C 0x4AAD espera: A vale 256 menos los cuadros
+C 0x4AB0 la orden que ensena la ventana
+C 0x4AB3 da al VDP la orden de 15 bytes de HL
+C 0x4AB6 ruido del paso
+C 0x4AB8 toca lo que diga A y, si es musica, la apunta
+C 0x4ABB la casilla en la que esta: el centro de la ventana
+C 0x4ABE 02: una ciudad
+C 0x4AC3 el ordenador entra
+C 0x4AC5 en que casilla esta
+C 0x4AC8 la ultima ciudad en la que ha estado
+C 0x4ACC pero no en la que acaba de estar
+C 0x4AD3 su dinero
+C 0x4AD6 ni con menos de 200 monedas
+C 0x4AE1 lo que contestara el ordenador
+C 0x4AE4 texto 22: ¿Entras en la aldea?
+C 0x4AE6 escribe en el cuadro el texto A de la lista de A800
+C 0x4AE9 dijo que no
+C 0x4AF0 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4AF3 aviso 5: suceso ya visto
+C 0x4AF5 se le acaba el turno
+C 0x4AFA calla
+C 0x4AFD si no hay dibujos encima, ya esta en la memoria
+C 0x4B04 los generales se cargan donde la ciudad
+C 0x4B0B los cuatro que atienden y los monos
+C 0x4B0E 22 sectores
+C 0x4B10 B sectores desde el HL, a 8000
+C 0x4B13 la lista de los nombres de los generales
+C 0x4B19 descomprime HL en la VRAM, DE; primera mitad
+C 0x4B1C los voluntarios y los tres arboles
+C 0x4B1F 16 sectores
+C 0x4B21 B sectores desde el HL, a 8000
+C 0x4B24 la lista de los nombres de los generales
+C 0x4B2A descomprime HL en la VRAM, DE; primera mitad
+C 0x4B2D el programa
+C 0x4B30 10 sectores
+C 0x4B32 B sectores desde el HL, a 8000
+C 0x4B35 las subranuras
+C 0x4B38 que lamina hay cargada
+C 0x4B3D que textos hay cargados
+C 0x4B40 la ciudad
+C 0x4B43 los textos comunes
+C 0x4B4A que hace el ordenador ante un si o no
+C 0x4B4D el centro de la ventana
+C 0x4B50 en que casilla esta
+C 0x4B62 por 56: es lo que mide cada heroe en la lamina
+C 0x4B63 que heroe es
+C 0x4B6A que heroe
+C 0x4B6D la orden que pinta el muneco
+C 0x4B70 da al VDP la orden de 15 bytes de HL
+C 0x4B73 las fichas de los cuatro
+C 0x4B78 cuantos lleva
+C 0x4B7B 1: se esta mirando el mapa
+C 0x4B81 a quien no hay que pintar
+C 0x4B84 su turno
+C 0x4B89 en que casilla esta
+C 0x4B8C su casilla, el byte alto
+C 0x4B8F la esquina de la ventana
+C 0x4B96 la esquina de la ventana
+C 0x4B9C la fila de arriba
+C 0x4BA6 siete casillas a la derecha
+C 0x4BA9 la esquina de la ventana
+C 0x4BB4 una fila mas abajo
+C 0x4BBB la esquina de la ventana
+C 0x4BC6 cuantos lleva
+C 0x4BD2 la esquina de la ventana
+C 0x4BDA por 16: la columna en la pantalla
+C 0x4BE7 por 16: la linea
+C 0x4BEE que heroe es
+C 0x4BF3 que heroe es
+C 0x4BFD la orden que pinta el muneco de otro
+C 0x4C00 da al VDP la orden de 15 bytes de HL
+C 0x4C05 el centro
+C 0x4C08 03: la puerta de una muralla
+C 0x4C10 la de arriba
+C 0x4C18 la de abajo
+C 0x4C20 la de la izquierda
+C 0x4C28 la de la derecha
+C 0x4C31 los lados que tiene abiertos la casilla
+C 0x4C37 0A o mas no se pisa
+C 0x4C3A su bit
+C 0x4C3D y una salida mas
+C 0x4C3F en que casilla esta
+C 0x4C42 dos filas de 32
+C 0x4C46 en que casilla esta
+C 0x4C49 y de ahi sale hacia arriba
+C 0x4C4C los lados que tiene abiertos la casilla
+C 0x4C54 hay cruces en los que no se elige
+C 0x4C57 texto 21: El camino se bifurca. Tira el dado.
+C 0x4C59 escribe en el cuadro el texto A de la lista de A800
+C 0x4C5C con acarreo si el que juega ahora lo lleva el ordenador
+C 0x4C61 los 30 cuadros que el ordenador espera antes de contestar
+C 0x4C69 lo que se acaba de apretar
+C 0x4C6C la barra
+C 0x4C70 la orden que borra el cuadro de texto
+C 0x4C73 da al VDP la orden de 15 bytes de HL
+C 0x4C76 lo que ha salido, o los pasos que quedan
+C 0x4C79 los pasos que quedaban
+C 0x4C7C 1 dado
+C 0x4C81 hasta que se paren todos
+C 0x4C84 y otros que piden sacar un numero
+C 0x4C89 en una lista de tres bytes
+C 0x4C91 no ha llegado
+C 0x4C94 hacia donde va
+C 0x4C9E por donde se sigue si se ha sacado
+C 0x4CA3 los lados que tiene abiertos la casilla
+C 0x4CA9 hacia donde va
+C 0x4CAE si no, se quita ese lado
+C 0x4CB0 hacia donde va
+C 0x4CB6 las seis fichas de los dados, a cero
+C 0x4CB9 los pasos que quedaban
+C 0x4CBC lo que ha salido, o los pasos que quedan
+C 0x4CBF los lados que tiene abiertos la casilla
+C 0x4CC6 los cruces en los que no se elige
+C 0x4CCB en una lista de tres bytes
+C 0x4CCF hacia donde va
+C 0x4CD6 en que casilla esta
+C 0x4CDA la columna y la fila bajas
+C 0x4CDB el byte bajo
+C 0x4CDF y el byte alto
+C 0x4CE7 no esta: con acarreo
+C 0x4CEE su numero
+C 0x4CF0 las fichas de los cuatro
+C 0x4CF6 la ficha del que juega: su turno, de 1 a 4
+C 0x4CF9 su turno
+C 0x4CFE si ese esta retenido
+C 0x4D04 en que casilla esta
+C 0x4D07 esta en la misma casilla
+C 0x4D0A su casilla, el byte alto
+C 0x4D12 no se sigue andando
+C 0x4D15 lo que ha salido, o los pasos que quedan
+C 0x4D18 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4D1B aviso 5: suceso ya visto
+C 0x4D1D lo mismo que le pasa a el
+C 0x4D20 la rutina, el byte alto
+C 0x4D23 para llamar a la rutina que diga HL
+C 0x4D30 las casillas de los jefes
+C 0x4D33 en la lista
+C 0x4D37 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4D3A aviso 5: suceso ya visto
+C 0x4D3E como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x4D41 para llamar a la rutina que diga HL
+C 0x4D44 limpia el cuadro de texto
+C 0x4D48 lo que ha salido, o los pasos que quedan
+C 0x4D4C sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4D4F bit 1: enfermo
+C 0x4D52 sus hombres
+C 0x4D59 sus hombres
+C 0x4D5E sin hombres se acaba
+C 0x4D5F lo que ha salido, o los pasos que quedan
+C 0x4D62 musica de un golpe malo
+C 0x4D64 toca lo que diga A y, si es musica, la apunta
+C 0x4D6A sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4D6D aviso 5: suceso ya visto
+C 0x4D73 un cuadro
+C 0x4D76 lo que contestara el ordenador
+C 0x4D79 arriba
+C 0x4D7D bit 1: que diga que no
+C 0x4D81 un numero al azar de 0 a 255, en A
+C 0x4D84 si no hay orden, a cara o cruz
+C 0x4D8A da por contestado el si o no
+C 0x4D8D la respuesta: 0 si, 1 no
+C 0x4D92 ruido de mover la flecha
+C 0x4D94 toca lo que diga A y, si es musica, la apunta
+C 0x4D9A la flecha del SI
+C 0x4D9F la flecha del NO
+C 0x4DA5 escribe el texto de HL en la columna E y la linea D
+C 0x4DA8 los 30 cuadros que el ordenador espera antes de contestar
+C 0x4DAB da por contestado el si o no
+C 0x4DDF lo que contestara el ordenador
+C 0x4DE2 que pasa en cada casilla
+C 0x4DE5 en la lista
+C 0x4DE9 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4DEC aviso 5: suceso ya visto
+C 0x4DEF salta ahi
+C 0x4DF0 en que casilla esta
+C 0x4DF4 0: no hay mas
+C 0x4DF9 la rutina
+C 0x4DFD cuantas casillas lleva
+C 0x4DFF la columna y la fila bajas
+C 0x4E00 el byte bajo
+C 0x4E04 y el alto
+C 0x4E12 cuantas quedan
+C 0x4E17 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4E1A aviso 5: suceso ya visto
+C 0x4E1E bit 3: alguien le ha preparado una emboscada
+C 0x4E24 lo que ha salido, o los pasos que quedan
+C 0x4E30 para poder borrarla despues
+C 0x4E36 la escena 2 de esta historia
+C 0x4E38 el dibujo 2, con los textos comunes
+C 0x4E3E pasa el dibujo que hay preparado a la ventana grande
+C 0x4E41 texto 00: Más adelante hay un bosque de ciruelos. «¡Oh! ¡Vamos a poder comer...
+C 0x4E42 escribe en el cuadro el texto A de la lista de A800
+C 0x4E45 el ordenador solo hace una pausa
+C 0x4E48 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4E4B bit 4: el que tiene el libro de medicina. Nadie lo pone nunca
+C 0x4E4F un numero al azar de 0 a 255, en A
+C 0x4E52 al azar, de 0 a 3
+C 0x4E5E 0 y 3: los hombres comen y siguen
+C 0x4E60 escribe en el cuadro el texto A de la lista de A800
+C 0x4E63 el ordenador solo hace una pausa
+C 0x4E66 escribe en el cuadro el texto A de la lista de A800
+C 0x4E69 musica de un golpe malo
+C 0x4E6B toca lo que diga A y, si es musica, la apunta
+C 0x4E6E pierde un turno
+C 0x4E70 turnos que descansa, y lo que gana
+C 0x4E73 el ordenador solo hace una pausa
+C 0x4E76 texto 02: «¡Bien! Dad ciruelas a los heridos.» Los soldados comen las ciruelas y...
+C 0x4E78 escribe en el cuadro el texto A de la lista de A800
+C 0x4E7B musica de alegria
+C 0x4E7D toca lo que diga A y, si es musica, la apunta
+C 0x4E80 todos los hombres
+C 0x4E83 sus hombres
+C 0x4E86 el ordenador solo hace una pausa
+C 0x4E89 la lamina 0
+C 0x4E8A el dibujo 0, con los textos comunes
+C 0x4E90 pasa el dibujo que hay preparado a la ventana grande
+C 0x4E93 texto 04: El dios del río está de mal humor: baja revuelto y no parece que se...
+C 0x4E95 escribe en el cuadro el texto A de la lista de A800
+C 0x4E98 el ordenador solo hace una pausa
+C 0x4E9B 1 dado
+C 0x4EA0 hasta que se paren todos
+C 0x4EA3 limpia el cuadro de texto
+C 0x4EB2 lo que ha salido, o los pasos que quedan
+C 0x4EB5 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4EB8 bit 0: se queda aqui
+C 0x4EBA en el proximo turno, lo mismo
+C 0x4EBD la rutina que lo retiene
+C 0x4EC0 musica de un golpe malo
+C 0x4EC2 toca lo que diga A y, si es musica, la apunta
+C 0x4EC5 texto 06: «¡Nada! La oración no llega.» [héroe] tendrá que quedarse aquí un tiempo.
+C 0x4ECA las seis fichas de los dados, a cero
+C 0x4ECD las once casillas de rio: la que se cruza deja de serlo
+C 0x4ED5 y suelta a los que esten esperando en ella
+C 0x4EDA y anda dos pasos
+C 0x4EDD texto 05: «¡Bien! El río se ha calmado.» [héroe] construye balsas y cruza.
+C 0x4EE2 las seis fichas de los dados, a cero
+C 0x4EE5 la lamina 0
+C 0x4EE6 el dibujo 1, con los textos comunes
+C 0x4EEC pasa el dibujo que hay preparado a la ventana grande
+C 0x4EEF sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x4EF2 bit 1: enfermo
+C 0x4EF4 musica de un golpe malo
+C 0x4EF6 toca lo que diga A y, si es musica, la apunta
+C 0x4EF9 texto 07: Uno cayó enfermo, y el mal se extiende entre los soldados en un abrir y...
+C 0x4EFE la lamina 4
+C 0x4F00 el dibujo 0, con los textos comunes
+C 0x4F06 pasa el dibujo que hay preparado a la ventana grande
+C 0x4F09 musica de un golpe malo
+C 0x4F0B toca lo que diga A y, si es musica, la apunta
+C 0x4F0E texto 08: «¡Mirad eso!» Una nube de langostas que tapa el cielo se come todo lo...
+C 0x4F10 escribe en el cuadro el texto A de la lista de A800
+C 0x4F13 sus hombres
+C 0x4F16 la mitad de los hombres
+C 0x4F18 sus hombres
+C 0x4F1E el ordenador solo hace una pausa
+C 0x4F24 la escena de Hua Tuo
+C 0x4F26 el dibujo 2, con los textos comunes
+C 0x4F2C pasa el dibujo que hay preparado a la ventana grande
+C 0x4F2F +9: la fama
+C 0x4F34 texto 09: «¿Ese que pasa es el ejército del general [héroe]?» «Así es, como...
+C 0x4F39 cada casilla vale una vez
+C 0x4F3C calla
+C 0x4F3F la lamina 3
+C 0x4F41 el dibujo 0, con los textos comunes
+C 0x4F47 pasa el dibujo que hay preparado a la ventana grande
+C 0x4F4A musica de los encargos
+C 0x4F4C toca lo que diga A y, si es musica, la apunta
+C 0x4F4F el ordenador acepta con 25 hombres o mas
+C 0x4F58 lo que contestara el ordenador
+C 0x4F5B texto 0A: Al pasar por una aldea, los aldeanos acuden con una petición. «Os lo...
+C 0x4F5D escribe en el cuadro el texto A de la lista de A800
+C 0x4F60 la respuesta: 0 si, 1 no
+C 0x4F66 +6: la virtud
+C 0x4F68 no baja de 0
+C 0x4F6B texto 0E: «Somos un ejército de voluntarios que quiere devolver la paz al mundo...
+C 0x4F73 texto 0B: «Dejadlo de nuestra cuenta: ante mi ejército, un tigre no es nada que...
+C 0x4F78 contra Tigre devorador de hombres
+C 0x4F7D como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x4F80 bit 2: ha perdido
+C 0x4F84 +8: la fuerza
+C 0x4F89 texto 0C: Tras un duro combate, [héroe] y los suyos matan al tigre. La fuerza de...
+C 0x4F91 cada casilla vale una vez
+C 0x4F94 texto 0D: «¡No hay quien pueda con ese monstruo!» Los soldados huyen a cuál más...
+C 0x4F9C calla
+C 0x4F9F la lamina 3
+C 0x4FA1 el dibujo 0, con los textos comunes
+C 0x4FA7 pasa el dibujo que hay preparado a la ventana grande
+C 0x4FAA musica de los encargos
+C 0x4FAC toca lo que diga A y, si es musica, la apunta
+C 0x4FAF con acarreo si el que juega ahora lo lleva el ordenador
+C 0x4FB4 su dinero
+C 0x4FB7 el ordenador, con 700 monedas
+C 0x4FC1 lo que contestara el ordenador
+C 0x4FC4 texto 0F: A la orilla del gran río se acercan unos aldeanos. «¡E-esperad, por...
+C 0x4FC6 escribe en el cuadro el texto A de la lista de A800
+C 0x4FC9 la respuesta: 0 si, 1 no
+C 0x4FCF su dinero
+C 0x4FD2 las 500 que cuesta
+C 0x4FDA su dinero
+C 0x4FDD texto 10: «Entendido. No puedo quedarme mirando las penas del pueblo. Os haré el...
+C 0x4FDF escribe en el cuadro el texto A de la lista de A800
+C 0x4FE2 +7: la inteligencia
+C 0x4FEA cada casilla vale una vez
+C 0x4FED el ordenador solo hace una pausa
+C 0x4FF3 +9: la fama
+C 0x4FF5 no baja de 0
+C 0x4FF8 texto 11: «Hum... Me gustaría echaros una mano, pero tenemos prisa. Pedídselo...
+C 0x5000 la lamina 2
+C 0x5002 el dibujo 1, con los textos comunes
+C 0x5008 pasa el dibujo que hay preparado a la ventana grande
+C 0x500B texto 12: Entre la niebla de las montañas aparece, no se sabe de dónde, un...
+C 0x500D escribe en el cuadro el texto A de la lista de A800
+C 0x5010 la respuesta: 0 si, 1 no
+C 0x5016 dos turnos, y un punto
+C 0x5018 turnos que descansa, y lo que gana
+C 0x501B en la cualidad 6: la virtud
+C 0x501D que cualidad gana
+C 0x5020 texto 13: «Tenéis razón: quien quiere estar por encima de los hombres necesita la...
+C 0x5025 cada casilla vale una vez
+C 0x502A no baja de 0
+C 0x502D texto 14: «¡Déjate de bromas! ¿Quién va a ser discípulo de un hechicero? No me...
+C 0x5032 la lamina 1
+C 0x5034 el dibujo 0, con los textos comunes
+C 0x503A pasa el dibujo que hay preparado a la ventana grande
+C 0x503D texto 15: Una ventisca cierra el paso a [héroe]. «¡Maldita sea! Así no hay manera...
+C 0x503F escribe en el cuadro el texto A de la lista de A800
+C 0x5042 el ordenador solo hace una pausa
+C 0x5045 1 dado
+C 0x504A hasta que se paren todos
+C 0x504D limpia el cuadro de texto
+C 0x5050 con otro numero, se queda
+C 0x5058 lo que ha salido, o los pasos que quedan
+C 0x505B sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x505E bit 0: se queda aqui
+C 0x5060 en el proximo turno, lo mismo
+C 0x5063 la rutina que lo retiene
+C 0x5066 musica de un golpe malo
+C 0x5068 toca lo que diga A y, si es musica, la apunta
+C 0x506B texto 17: «¡Hum! La ventisca va a más.» [héroe] tendrá que esperar aquí a que amaine.
+C 0x5070 las seis fichas de los dados, a cero
+C 0x5073 la casilla de nieve
+C 0x507B A los que esten en esta misma casilla
+C 0x5080 lo que ha salido, o los pasos que quedan
+C 0x5083 texto 16: «¡Oh! Ya nieva menos. ¡Todos deprisa, a cruzar la montaña!» [héroe]...
+C 0x5088 las seis fichas de los dados, a cero
+C 0x508B la escena de Hua Tuo
+C 0x508D el dibujo 1, con los textos comunes
+C 0x5093 pasa el dibujo que hay preparado a la ventana grande
+C 0x5096 el texto 18
+C 0x509B cada casilla vale una vez
+C 0x509E la lamina 1
+C 0x50A0 el dibujo 1, con los textos comunes
+C 0x50A6 pasa el dibujo que hay preparado a la ventana grande
+C 0x50A9 los que caen
+C 0x50AC el texto 19
+C 0x50AE escribe en el cuadro el texto A de la lista de A800
+C 0x50B1 musica de un golpe malo
+C 0x50B3 toca lo que diga A y, si es musica, la apunta
+C 0x50B6 los que quedan
+C 0x50B9 el ordenador solo hace una pausa
+C 0x50BF sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x50C2 ya no hay emboscada
+C 0x50C4 la lamina 0
+C 0x50C5 el dibujo 2, con los textos comunes
+C 0x50CB pasa el dibujo que hay preparado a la ventana grande
+C 0x50CE los hombres que cuesta
+C 0x50D4 musica de un golpe malo
+C 0x50D6 toca lo que diga A y, si es musica, la apunta
+C 0x50D9 texto 1A: «¡Aaaah!» «¡E-e-es una emboscada! ¡Todos a luchar!» En el ataque por...
+C 0x50DB escribe en el cuadro el texto A de la lista de A800
+C 0x50DE sus hombres
+C 0x50E1 los hombres que le costara la emboscada
+C 0x50E7 no baja de cero
+C 0x50E8 sus hombres
+C 0x50EC los hombres que le costara la emboscada
+C 0x50F2 el ordenador solo hace una pausa
+C 0x50F5 sus hombres
+C 0x50F8 le quedan hombres
+C 0x50FA los textos comunes
+C 0x50FE musica de un golpe malo
+C 0x5100 toca lo que diga A y, si es musica, la apunta
+C 0x5103 vuelve a la ultima ciudad
+C 0x5106 limpia el cuadro de texto
+C 0x5109 calla la musica
+C 0x510C la lamina 1
+C 0x510E el dibujo 2, con los textos comunes
+C 0x5114 pasa el dibujo que hay preparado a la ventana grande
+C 0x5117 musica de encargo
+C 0x5119 toca lo que diga A y, si es musica, la apunta
+C 0x511C al azar
+C 0x511F de 0 a 9
+C 0x5123 mas once
+C 0x5129 los hombres que puede llevar
+C 0x512C sus hombres
+C 0x512F los que le caben
+C 0x5134 no pasa de los que puede llevar
+C 0x5138 HL en cinco letras, sin ceros delante
+C 0x513B el texto 1B
+C 0x513D escribe en el cuadro el texto A de la lista de A800
+C 0x5143 el ordenador solo hace una pausa
+C 0x5149 la lamina 11
+C 0x514B el dibujo 0, con los textos de la historia
+C 0x5151 pasa el dibujo que hay preparado a la ventana grande
+C 0x5154 el texto 0
+C 0x5155 escribe en el cuadro el texto A de la lista de A800
+C 0x5158 calla
+C 0x515B la lamina 8
+C 0x515D el dibujo 0 de los enemigos, con los textos de la historia
+C 0x5163 musica de combate
+C 0x5165 toca lo que diga A y, si es musica, la apunta
+C 0x5168 el texto 1
+C 0x516A escribe en el cuadro el texto A de la lista de A800
+C 0x516F como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5172 contra Han De
+C 0x5174 el enemigo 15 (hex.)
+C 0x5177 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x517A ha perdido
+C 0x517D los textos de la historia
+C 0x5182 calla
+C 0x5185 musica del mapa
+C 0x5187 toca lo que diga A y, si es musica, la apunta
+C 0x518F la lamina 11
+C 0x5191 el dibujo 1, con los textos de la historia
+C 0x5197 pasa el dibujo que hay preparado a la ventana grande
+C 0x519A el texto 4
+C 0x519C escribe en el cuadro el texto A de la lista de A800
+C 0x519F calla
+C 0x51A2 la lamina 8
+C 0x51A4 el dibujo 1 de los enemigos, con los textos de la historia
+C 0x51AA musica de combate
+C 0x51AC toca lo que diga A y, si es musica, la apunta
+C 0x51AF texto 05: «¡Oh! No hace falta que me lo digas. Lucharé cara a cara.»
+C 0x51B1 escribe en el cuadro el texto A de la lista de A800
+C 0x51B6 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x51B9 el enemigo 16 (hex.)
+C 0x51BE como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x51C1 ha perdido
+C 0x51C4 los textos de la historia
+C 0x51C9 calla
+C 0x51CC musica del mapa
+C 0x51CE toca lo que diga A y, si es musica, la apunta
+C 0x51D1 texto 06: «¡Ma Zun, prepárate!» «Aagh... Qué... vergüenza...» «¡Bien! ¡Ahora, al...
+C 0x51D3 escribe en el cuadro el texto A de la lista de A800
+C 0x51D6 el texto 3: un punto en cada cualidad
+C 0x51DB su virtud
+C 0x51E0 hasta 15
+C 0x51E3 cada casilla vale una vez
+C 0x51E7 la lamina 11
+C 0x51E9 el dibujo 2, con los textos de la historia
+C 0x51EF pasa el dibujo que hay preparado a la ventana grande
+C 0x51F2 texto 07: «Si cae este, el castillo de Nan'an queda cerca. ¡Id con cuidado!»
+C 0x51F4 escribe en el cuadro el texto A de la lista de A800
+C 0x51F9 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x51FC el enemigo 17 (hex.)
+C 0x5201 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5204 ha perdido
+C 0x5207 los textos de la historia
+C 0x520C calla
+C 0x520F musica del mapa
+C 0x5211 toca lo que diga A y, si es musica, la apunta
+C 0x5219 que general es
+C 0x521F su nombre, lo que suma y lo que pide
+C 0x5226 la lamina 12
+C 0x5228 el dibujo 0, con los textos de la historia
+C 0x522E pasa el dibujo que hay preparado a la ventana grande
+C 0x5231 texto 09: «Un castillo de provincias como este se aplasta de una vez.»
+C 0x5233 escribe en el cuadro el texto A de la lista de A800
+C 0x5236 calla
+C 0x5239 la lamina 8
+C 0x523B el dibujo 3 de los enemigos, con los textos de la historia
+C 0x5241 musica de combate
+C 0x5243 toca lo que diga A y, si es musica, la apunta
+C 0x5246 texto 0A: «¡Esperad! No va a ser como creéis. ¡Mientras esté Jiang Wei, Boyue, no...
+C 0x5248 escribe en el cuadro el texto A de la lista de A800
+C 0x524D como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5250 el enemigo 18 (hex.)
+C 0x5255 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5258 ha perdido
+C 0x525B los textos de la historia
+C 0x5260 calla
+C 0x5263 musica del mapa
+C 0x5265 toca lo que diga A y, si es musica, la apunta
+C 0x5268 texto 0B: «Hum... Qué vergüenza.» «Jiang Wei, eres un joven que promete. ¿No...
+C 0x526A escribe en el cuadro el texto A de la lista de A800
+C 0x526D 5D: Jiang Wei, el 94 de la lista
+C 0x5272 limpia el cuadro de texto
+C 0x5275 los textos de la historia
+C 0x527D la lamina 12
+C 0x527F el dibujo 1, con los textos de la historia
+C 0x5285 pasa el dibujo que hay preparado a la ventana grande
+C 0x5288 texto 0C: «Sin tomar esto no se puede aspirar a las llanuras centrales. Tomadlo...
+C 0x528A escribe en el cuadro el texto A de la lista de A800
+C 0x528D calla
+C 0x5290 la escena 9: los otros jefes
+C 0x5292 el dibujo 0 de los enemigos, con los textos de la historia
+C 0x5298 musica de combate
+C 0x529A toca lo que diga A y, si es musica, la apunta
+C 0x529D texto 0D: «¡Ya estáis aquí, paletos! Por el honor de los Cao, Xiahou Mao no os...
+C 0x529F escribe en el cuadro el texto A de la lista de A800
+C 0x52A4 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x52A7 el enemigo 19 (hex.)
+C 0x52AC como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x52AF ha perdido
+C 0x52B2 los textos de la historia
+C 0x52B7 calla
+C 0x52BA musica del mapa
+C 0x52BC toca lo que diga A y, si es musica, la apunta
+C 0x52C4 la lamina 12
+C 0x52C6 el dibujo 2, con los textos de la historia
+C 0x52CC pasa el dibujo que hay preparado a la ventana grande
+C 0x52CF texto 0F: «Mi señor, ha aparecido Zhang He, la vanguardia de Sima Yi.» «Hum...
+C 0x52D1 escribe en el cuadro el texto A de la lista de A800
+C 0x52D6 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x52D9 el enemigo 1A (hex.)
+C 0x52DE como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x52E1 ha perdido
+C 0x52E4 los textos de la historia
+C 0x52E9 calla
+C 0x52EC musica del mapa
+C 0x52EE toca lo que diga A y, si es musica, la apunta
+C 0x52F6 calla
+C 0x52F9 la lamina 13
+C 0x52FB el dibujo 0, con los textos de la historia
+C 0x5301 pasa el dibujo que hay preparado a la ventana grande
+C 0x5304 texto 11: «¿Q-qué es ese vehículo? ¡No he visto nada igual!»
+C 0x5306 escribe en el cuadro el texto A de la lista de A800
+C 0x5309 calla
+C 0x530C la lamina 9
+C 0x530E la escena 9: el carro
+C 0x5314 musica de combate
+C 0x5316 toca lo que diga A y, si es musica, la apunta
+C 0x5319 texto 12: «Somos soldados del país de Xiqiang. Venimos a ayudar por encargo del...
+C 0x531B escribe en el cuadro el texto A de la lista de A800
+C 0x5320 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5323 el enemigo 1B (hex.)
+C 0x5328 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x532B ha perdido
+C 0x532E calla
+C 0x5331 los textos de la historia
+C 0x5336 musica del mapa
+C 0x5338 toca lo que diga A y, si es musica, la apunta
+C 0x533B el texto 13, y la casilla sigue valiendo
+C 0x5340 la lamina 13
+C 0x5342 el dibujo 1, con los textos de la historia
+C 0x5348 pasa el dibujo que hay preparado a la ventana grande
+C 0x534B texto 14: «¡Oh! ¿No es aquel el grueso de Xiqiang? Bien, arreglemos cuentas con...
+C 0x534D escribe en el cuadro el texto A de la lista de A800
+C 0x5350 calla
+C 0x5353 la lamina 9
+C 0x5355 el dibujo 3 de los enemigos, con los textos de la historia
+C 0x535B musica de combate
+C 0x535D toca lo que diga A y, si es musica, la apunta
+C 0x5360 texto 15: «¿Y vosotros quiénes sois? Ah, vosotros sois las ratas que amenazan a...
+C 0x5362 escribe en el cuadro el texto A de la lista de A800
+C 0x5367 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x536A el enemigo 1C (hex.)
+C 0x536F como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5372 ha perdido
+C 0x5375 calla
+C 0x5378 los textos de la historia
+C 0x537D musica del mapa
+C 0x537F toca lo que diga A y, si es musica, la apunta
+C 0x5382 borra las siete casillas de los carros
+C 0x5388 catorce bytes
+C 0x5394 la lamina 13
+C 0x5396 el dibujo 2, con los textos de la historia
+C 0x539C pasa el dibujo que hay preparado a la ventana grande
+C 0x539F texto 17: «¡Oh! ¿Cuándo han levantado un castillo así?»
+C 0x53A1 escribe en el cuadro el texto A de la lista de A800
+C 0x53A4 calla
+C 0x53A7 la lamina 10
+C 0x53A9 el dibujo 0 de los enemigos, con los textos de la historia
+C 0x53AF musica de combate
+C 0x53B1 toca lo que diga A y, si es musica, la apunta
+C 0x53B4 texto 18: «Soy Hao Zhao, el que guarda el castillo de Chencang. ¡Si queréis Wei...
+C 0x53B6 escribe en el cuadro el texto A de la lista de A800
+C 0x53BB como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x53BE el enemigo 1D (hex.)
+C 0x53C3 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x53C6 ha perdido
+C 0x53C9 calla
+C 0x53CC los textos de la historia
+C 0x53D1 musica del mapa
+C 0x53D3 toca lo que diga A y, si es musica, la apunta
+C 0x53DB la lamina 14
+C 0x53DD el dibujo 0, con los textos de la historia
+C 0x53E3 texto 1A: «Hoy acamparemos aquí, en Jieting.» El ejército de [héroe] monta el...
+C 0x53E5 escribe en el cuadro el texto A de la lista de A800
+C 0x53E8 pasa el dibujo que hay preparado a la ventana grande
+C 0x53EB texto 1B: «¡M-mi señor, algo grave! ¡El ejército de Wei ha rodeado el pie del...
+C 0x53ED escribe en el cuadro el texto A de la lista de A800
+C 0x53F0 el ordenador solo hace una pausa
+C 0x53F3 un dado
+C 0x53F8 hasta que se paren todos
+C 0x53FB limpia el cuadro de texto
+C 0x540A lo que ha salido, o los pasos que quedan
+C 0x540D bit 0: se queda aqui
+C 0x5410 aviso 0: retenido
+C 0x5415 la rutina que lo retiene
+C 0x5418 en el proximo turno, lo mismo
+C 0x541A toca lo que diga A y, si es musica, la apunta
+C 0x541D texto 1D: El ejército de [héroe] baja del monte con un ímpetu tremendo. «Je, je...
+C 0x541F escribe en el cuadro el texto A de la lista de A800
+C 0x5422 las seis fichas de los dados, a cero
+C 0x5425 el fuego
+C 0x5427 el dibujo 1, con los textos de la historia
+C 0x542D pasa el dibujo que hay preparado a la ventana grande
+C 0x5430 texto 1E: «¡Aaah! ¡N-no puede ser! ¡Atrás todos!» [héroe] vuelve como puede a lo...
+C 0x5432 escribe en el cuadro el texto A de la lista de A800
+C 0x5435 la casilla de Jieting
+C 0x543D A los que esten en esta misma casilla
+C 0x5440 y anda un paso
+C 0x5442 lo que ha salido, o los pasos que quedan
+C 0x5445 texto 1C: El ejército de [héroe] baja del monte con un ímpetu tremendo y rompe el...
+C 0x5447 escribe en el cuadro el texto A de la lista de A800
+C 0x544A las seis fichas de los dados, a cero
+C 0x544D calla
+C 0x5450 la lamina 14
+C 0x5452 el dibujo 2, con los textos de la historia
+C 0x5458 pasa el dibujo que hay preparado a la ventana grande
+C 0x545B la lamina 10
+C 0x545D el dibujo 1 de los enemigos, con los textos de la historia
+C 0x5463 musica de combate
+C 0x5465 toca lo que diga A y, si es musica, la apunta
+C 0x5468 texto 1F: «¿Tú eres Cao Zhen?» «El mismo: del clan de los Cao y general en jefe...
+C 0x546A escribe en el cuadro el texto A de la lista de A800
+C 0x546F como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5472 el enemigo 1E (hex.)
+C 0x5477 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x547A ha perdido
+C 0x547D calla
+C 0x5480 los textos de la historia
+C 0x5485 musica del mapa
+C 0x5487 toca lo que diga A y, si es musica, la apunta
+C 0x548F la lamina 15
+C 0x5491 el dibujo 0, con los textos de la historia
+C 0x5497 pasa el dibujo que hay preparado a la ventana grande
+C 0x549A texto 21: «Por fin hemos llegado. Esta será seguramente la mayor batalla. Luchad...
+C 0x549C escribe en el cuadro el texto A de la lista de A800
+C 0x549F calla
+C 0x54A2 la lamina 10
+C 0x54A4 el dibujo 2 de los enemigos, con los textos de la historia
+C 0x54AA musica de combate
+C 0x54AC toca lo que diga A y, si es musica, la apunta
+C 0x54AF texto 22: «¿Con qué derecho invadís Wei?» «¡Calla! El emperador de Wei es el gran...
+C 0x54B1 escribe en el cuadro el texto A de la lista de A800
+C 0x54B6 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x54B9 el enemigo 1F (hex.)
+C 0x54BE como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x54C1 ha perdido
+C 0x54C4 calla
+C 0x54C7 los textos de la historia
+C 0x54CC el dibujo de Sima Yi vencido
+C 0x54CE el dibujo 1, con los textos de la historia
+C 0x54D4 pasa el dibujo que hay preparado a la ventana grande
+C 0x54D7 musica del mapa
+C 0x54D9 toca lo que diga A y, si es musica, la apunta
+C 0x54E1 la lamina 15
+C 0x54E3 el dibujo 2, con los textos de la historia
+C 0x54E9 pasa el dibujo que hay preparado a la ventana grande
+C 0x54EC texto 24: «¡Mirad, aquello es la capital, Chang'an! En cuanto caiga, Wei será...
+C 0x54EE escribe en el cuadro el texto A de la lista de A800
+C 0x54F1 calla
+C 0x54F4 la lamina 10
+C 0x54F6 el dibujo 3 de los enemigos, con los textos de la historia
+C 0x54FC musica de combate
+C 0x54FE toca lo que diga A y, si es musica, la apunta
+C 0x5501 texto 25: «¡Espera! ¡No va a ser tan fácil!» «¡Somos los hermanos Sima Shi y Sima...
+C 0x5503 escribe en el cuadro el texto A de la lista de A800
+C 0x5508 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x550B el enemigo 20 (hex.)
+C 0x5510 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5513 ha perdido
+C 0x5516 y el 21 (hex.)
+C 0x551B como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x551E ha perdido
+C 0x5521 calla
+C 0x5524 el dibujo de la escena 10 (hex.)
+C 0x5526 el dibujo 0, con los textos de la historia
+C 0x552C pasa el dibujo que hay preparado a la ventana grande
+C 0x552F musica del mapa
+C 0x5531 toca lo que diga A y, si es musica, la apunta
+C 0x5534 texto 26: «Aagh... Perdonad, majestad... Perdonad que los Sima, sin fuerzas para...
+C 0x5536 escribe en el cuadro el texto A de la lista de A800
+C 0x5539 FF: ha ganado la partida
+C 0x553B como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x553F 15 es lo mas que hay
+C 0x5549 un numero al azar de 0 a 255, en A
+C 0x554C al azar, entre tres
+C 0x5550 +6, +7 o +8
+C 0x5553 la ficha
+C 0x5555 la ficha del que juega: su turno, de 1 a 4
+C 0x5558 el sitio de la cualidad
+C 0x555A 15 es lo mas que hay
+C 0x555F entre 10
+C 0x5561 L entre H: queda el cociente en L y el resto en H
+C 0x5565 un numero al azar de 0 a 255, en A
+C 0x5568 al azar: 1, 2 o 3 veces
+C 0x5569 al azar, de 0 a 3
+C 0x5583 HL en cinco letras, sin ceros delante
+C 0x5588 sus hombres
+C 0x558B la decima parte de sus hombres, por 1, 2 o 3
+C 0x558E sus hombres
+C 0x5592 no baja de cero
+C 0x5594 sus hombres
+C 0x5599 sus hombres
+C 0x559D escribe en el cuadro el texto A de la lista de A800
+C 0x55A0 el ordenador solo hace una pausa
+C 0x55A3 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x55AB lo que se acaba de apretar
+C 0x55AE la barra
+C 0x55B2 limpia el cuadro de texto
+C 0x55B5 los 30 cuadros que el ordenador espera antes de contestar
+C 0x55B8 limpia el cuadro de texto
+C 0x55BB las fichas de los cuatro
+C 0x55C1 bit 0: retenido
+C 0x55C7 en que casilla esta
+C 0x55CA esta en la misma casilla
+C 0x55CD su casilla, el byte alto
+C 0x55D5 ya puede seguir
+C 0x55D9 48 bytes por ficha
+C 0x55E0 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x55E3 aviso 0: retenido
+C 0x55E6 la casilla del suceso en la lista
+C 0x55EF la casilla de la lista
+C 0x55F4 en que casilla esta
+C 0x55F8 es donde esta?
+C 0x5602 el byte alto, a cero
+C 0x5605 y el bajo
+C 0x5608 que lamina hay cargada
+C 0x560B es la que esta puesta
+C 0x5614 que dibujo de la lamina
+C 0x561A que lamina hay cargada
+C 0x561D que dibujo de la lamina
+C 0x5622 tres bytes cada una: sector y cuantos
+C 0x5629 los sectores de cada lamina
+C 0x5633 B sectores desde el HL, a 8000
+C 0x5636 quita la interrupcion de cuadro en R#1
+C 0x5639 la lista de los nombres de los generales
+C 0x563F a la VRAM
+C 0x5642 la vuelve a poner
+C 0x564B que textos hay cargados
+C 0x5657 que dibujo de la lamina
+C 0x565B bit 4: es un enemigo
+C 0x5660 56 lineas cada uno
+C 0x5662 A por L, en DE
+C 0x566A la orden que coloca un dibujo de 112 por 112
+C 0x566D la mitad de arriba o la de abajo
+C 0x5670 la orden que coloca un dibujo de 112 por 112
+C 0x5673 la mitad de arriba
+C 0x5678 la orden que coloca un dibujo de 112 por 112
+C 0x567D la mitad de arriba o la de abajo
+C 0x5680 la orden que coloca un dibujo de 112 por 112
+C 0x5683 y la de abajo
+C 0x5688 bit 2: la segunda fila
+C 0x5692 88 lineas cada fila
+C 0x5697 56 puntos cada uno
+C 0x569B la columna del enemigo en la lamina
+C 0x569E la columna del enemigo en la lamina
+C 0x56A1 da al VDP la orden de 15 bytes de HL
+C 0x56A4 calla
+C 0x56A7 musica del mapa
+C 0x56A9 toca lo que diga A
+C 0x56AC que textos hay cargados
+C 0x56BB el sector que se lee
+C 0x56BE vuelve a poner la BIOS
+C 0x56C1 el sector que se lee
+C 0x56C4 a A800
+C 0x56C7 11 sectores
+C 0x56CA lee B sectores desde el HL en DE
+C 0x56CF pone la RAM donde esta la BIOS
+C 0x56D2 la ficha
+C 0x56D4 la ficha del que juega: su turno, de 1 a 4
+C 0x56D7 el sitio de la cualidad
+C 0x56D9 15 es lo mas que hay
+C 0x56E0 la ficha del que juega: su turno, de 1 a 4
+C 0x5879 que enemigo es
+C 0x587C donde esta su dibujo
+C 0x587D el dibujo de cada enemigo: lamina y sitio
+C 0x5886 los cuatro bits de abajo: el sitio
+C 0x5889 bit 4: es un enemigo
+C 0x588C los de arriba: la lamina
+C 0x5898 los textos comunes
+C 0x589C sus numeros
+C 0x589F su DF
+C 0x58A2 la DF de ahora: una tactica la sube solo para este combate
+C 0x58A5 calla
+C 0x58A8 musica del ultimo combate
+C 0x58AA como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x58AD el ultimo combate
+C 0x58B1 musica de combate
+C 0x58B3 contra un jefe
+C 0x58B7 musica de jefe
+C 0x58B9 toca lo que diga A y, si es musica, la apunta
+C 0x58BC que heroe es
+C 0x58C0 cara de combate
+C 0x58C5 limpia el cuadro de texto
+C 0x58C8 «Aparece n1»
+C 0x58CB escribe el texto de HL en el cuadro
+C 0x58CE los 30 cuadros que el ordenador espera antes de contestar
+C 0x58D1 limpia el cuadro de texto
+C 0x58D6 a quien le toca pegar: 0 el jugador
+C 0x58D9 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x58DC dentro de un combate
+C 0x58DE como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x58E1 vuelve a contar la DF del enemigo
+C 0x58E3 a quien le toca pegar: 0 el jugador
+C 0x58E6 uno cada vez
+C 0x58E8 a quien le toca pegar: 0 el jugador
+C 0x58EE texto 24: Luchar / Táctica / Objeto / Huir
+C 0x58F0 escribe en el cuadro el texto A de la lista de A800
+C 0x58F3 donde va la flecha de cada orden
+C 0x58FB con acarreo si el que juega ahora lo lleva el ordenador
+C 0x5900 que piense el ordenador
+C 0x5903 ruido de aceptar
+C 0x5905 toca lo que diga A y, si es musica, la apunta
+C 0x590D 1: se ha dejado el menu
+C 0x5913 limpia el cuadro de texto
+C 0x5916 la opcion senalada
+C 0x5919 que hace cada orden del combate
+C 0x591C HL = la entrada A de la lista de direcciones DE
+C 0x591F salta ahi
+C 0x5920 texto 26: ¡[héroe] ataca!
+C 0x5922 escribe en el cuadro el texto A de la lista de A800
+C 0x5925 los 30 cuadros que el ordenador espera antes de contestar
+C 0x5928 los dados del ataque
+C 0x592B los puntos fijos de su ataque
+C 0x592F «nD+n =»
+C 0x5932 los puntos fijos de su ataque
+C 0x5935 los puntos fijos
+C 0x5938 los dados de su ataque
+C 0x593B los dados, mas los puntos fijos
+C 0x593E su DF
+C 0x5941 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5944 bit 1: las tacticas no miran la DF
+C 0x5948 sin DF
+C 0x594A la DF que queda por quitar
+C 0x5950 texto 27: DF de [rival] = [n]
+C 0x5958 los 30 cuadros que el ordenador espera antes de contestar
+C 0x595B las seis fichas de los dados, a cero
+C 0x595F los hombres que ha quitado
+C 0x5962 primero la DF y luego los hombres
+C 0x5965 limpia el cuadro de texto
+C 0x5968 los hombres del enemigo
+C 0x596B le quedan hombres
+C 0x5971 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5974 sin contar la DF
+C 0x5976 el dinero que da
+C 0x5979 el dinero, sin ceros delante
+C 0x597C las cuatro ultimas cifras
+C 0x597F las cifras del numero
+C 0x5982 texto 2C: ¡[rival] ha caído! Consigues [n] monedas
+C 0x5984 escribe en el cuadro el texto A de la lista de A800
+C 0x5987 calla
+C 0x598A musica de victoria
+C 0x598C toca lo que diga A y, si es musica, la apunta
+C 0x598F que heroe es
+C 0x5993 cara contenta
+C 0x5995 cara contenta
+C 0x5998 los combates que lleva ganados
+C 0x599D cada tres, un punto mas en una cualidad
+C 0x59A3 virtud, inteligencia o fuerza
+C 0x59A6 las dos ultimas cifras
+C 0x59A9 las cifras del numero
+C 0x59AC el dinero que da
+C 0x59AF su dinero
+C 0x59B4 nunca mas de 9999
+C 0x59C0 su dinero
+C 0x59C7 la orden que borra la ventana de la derecha
+C 0x59CA da al VDP la orden de 15 bytes de HL
+C 0x59D0 los 30 cuadros que el ordenador espera antes de contestar
+C 0x59D3 la DF, como estaba
+C 0x59D6 su DF
+C 0x59DD lo que ha salido, o los pasos que quedan
+C 0x59E0 limpia el cuadro de texto
+C 0x59E6 hasta que se paren todos
+C 0x59EC lo que se suma aparte
+C 0x59F0 lo que ha salido, o los pasos que quedan
+C 0x59F7 las dos ultimas cifras
+C 0x59FD escribe el texto de HL en la columna E y la linea D
+C 0x5A00 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x5A05 1: sin animaciones (F2)
+C 0x5A0B tres cuadros por punto
+C 0x5A0D espera: A vale 256 menos los cuadros
+C 0x5A10 un ruido por punto
+C 0x5A12 toca lo que diga A y, si es musica, la apunta
+C 0x5A15 lo que ha salido, o los pasos que quedan
+C 0x5A1C un punto menos de golpe
+C 0x5A24 la DF que queda por quitar
+C 0x5A2B un punto menos de golpe
+C 0x5A2D la columna donde se ha escrito el numero
+C 0x5A38 los hombres del enemigo
+C 0x5A3E a quien le toca
+C 0x5A44 sus hombres
+C 0x5A53 los hombres que ha quitado
+C 0x5A59 los hombres que ha quitado
+C 0x5A65 a quien le toca pegar: 0 el jugador
+C 0x5A74 los 30 cuadros que el ordenador espera antes de contestar
+C 0x5A7B limpia el cuadro de texto
+C 0x5A7E como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5A82 dentro del combate hay siete
+C 0x5A85 texto 25: Viento Divino / Fuego / Dragón de Agua / Minas / Rito de las Siete...
+C 0x5A87 escribe en el cuadro el texto A de la lista de A800
+C 0x5A8A ninguna elegida todavia
+C 0x5A8C la tactica elegida
+C 0x5A92 «MP:»
+C 0x5A95 escribe el texto de HL en la columna E y la linea D
+C 0x5A98 con seis filas
+C 0x5A9A cuantas tacticas
+C 0x5A9D menu de las tacticas
+C 0x5AA5 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x5AA8 el ordenador elige la suya
+C 0x5AAE las dos tacticas del mapa
+C 0x5AB1 escribe el texto de HL en el cuadro
+C 0x5AB7 «MP:»
+C 0x5ABA escribe el texto de HL en la columna E y la linea D
+C 0x5ABD la primera cuesta 15
+C 0x5AC7 cuantas tacticas
+C 0x5ACA donde va la flecha de cada orden
+C 0x5AD2 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x5AD7 que piense el ordenador
+C 0x5ADA lo que quiere hacer el ordenador
+C 0x5ADD con pocos hombres, la que cura
+C 0x5AE6 los 30 cuadros que el ordenador espera antes de contestar
+C 0x5AE9 ruido de aceptar
+C 0x5AEB toca lo que diga A y, si es musica, la apunta
+C 0x5AF9 lo que se acaba de apretar
+C 0x5AFC SHIFT: fuera
+C 0x5B01 la barra: tira
+C 0x5B07 la opcion senalada
+C 0x5B0B los MP de las dos tacticas del mapa
+C 0x5B0E lo que cuesta
+C 0x5B12 sus MP
+C 0x5B18 no llega
+C 0x5B1A toca lo que diga A y, si es musica, la apunta
+C 0x5B1F sus MP
+C 0x5B22 ruido de aceptar
+C 0x5B24 toca lo que diga A y, si es musica, la apunta
+C 0x5B2A «Tactica del Atajo»
+C 0x5B2D la opcion senalada
+C 0x5B33 «Tactica de los Siete Astros»
+C 0x5B36 el nombre de la tactica
+C 0x5B39 limpia el cuadro de texto
+C 0x5B3C texto 2D: ¡¡[táctica]!!
+C 0x5B3E escribe en el cuadro el texto A de la lista de A800
+C 0x5B41 los 30 cuadros que el ordenador espera antes de contestar
+C 0x5B44 la opcion senalada
+C 0x5B4B limpia el cuadro de texto
+C 0x5B4E 1 dado
+C 0x5B53 hasta que se paren todos
+C 0x5B59 lo que salga, por dos
+C 0x5B5D lo que ha salido, o los pasos que quedan
+C 0x5B6C la barra
+C 0x5B6F la barra
+C 0x5B73 SHIFT
+C 0x5B79 ruido de no
+C 0x5B7B toca lo que diga A y, si es musica, la apunta
+C 0x5B7E limpia el cuadro de texto
+C 0x5B84 la tactica elegida
+C 0x5B88 los MP que cuesta cada tactica
+C 0x5B8B lo que cuesta cada una
+C 0x5B8F sus MP
+C 0x5B95 no le llega
+C 0x5B97 toca lo que diga A y, si es musica, la apunta
+C 0x5B9C sus MP
+C 0x5B9F ruido de aceptar
+C 0x5BA1 toca lo que diga A y, si es musica, la apunta
+C 0x5BA7 limpia el cuadro de texto
+C 0x5BAA la lista de las tacticas
+C 0x5BAE la tactica elegida
+C 0x5BB1 HL = la entrada A de la lista de direcciones DE
+C 0x5BB4 el nombre de la tactica
+C 0x5BB7 texto 2D: ¡¡[táctica]!!
+C 0x5BB9 escribe en el cuadro el texto A de la lista de A800
+C 0x5BBC la tactica elegida
+C 0x5BBF la quinta cura
+C 0x5BC4 la septima sube la DF
+C 0x5BC6 solo hasta que acabe el combate
+C 0x5BC9 la tactica elegida
+C 0x5BCD cuantos dados tira cada una
+C 0x5BD7 «nD+n =»
+C 0x5BDB los puntos fijos
+C 0x5BDE como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5BE1 sin contar la DF
+C 0x5BE7 cincuenta hombres
+C 0x5BEE sus hombres
+C 0x5BF5 texto 2E: ¡Se recuperan [n] soldados!
+C 0x5C00 los 30 cuadros que el ordenador espera antes de contestar
+C 0x5C03 limpia el cuadro de texto
+C 0x5C06 las seis fichas de los dados, a cero
+C 0x5C0C como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5C0F bit 7: dentro de un combate
+C 0x5C14 la orden que borra la ventana de la derecha
+C 0x5C17 da al VDP la orden de 15 bytes de HL
+C 0x5C1D texto 33: Pero no pasa nada.
+C 0x5C25 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5C28 dentro de un combate
+C 0x5C2C los 30 cuadros que el ordenador espera antes de contestar
+C 0x5C2F limpia el cuadro de texto
+C 0x5C35 sus hombres
+C 0x5C38 los que caben
+C 0x5C44 no mas de los que caben
+C 0x5C47 los que faltaban
+C 0x5C4F su DF
+C 0x5C5D la tactica elegida
+C 0x5C60 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5C66 las dos del mapa
+C 0x5C69 la opcion senalada
+C 0x5C7B texto 30: ¡[héroe] huye!
+C 0x5C7D escribe en el cuadro el texto A de la lista de A800
+C 0x5C80 los 30 cuadros que el ordenador espera antes de contestar
+C 0x5C83 contra un jefe no se puede
+C 0x5C86 contra un jefe
+C 0x5C8A una de las siete, al azar, menos la que cura
+C 0x5C8F al azar, de 0 a 127
+C 0x5C91 su ataque: dados y puntos
+C 0x5C94 tiene que ser mas que el ataque del enemigo
+C 0x5C95 al huir y al caer
+C 0x5C98 texto 31: ¡Pero [rival] le corta el paso!
+C 0x5CA3 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5CA6 ha perdido
+C 0x5CA8 un numero al azar de 0 a 255, en A
+C 0x5CAB virtud, inteligencia o fuerza
+C 0x5CAF +6, +7 o +8
+C 0x5CB2 la ficha
+C 0x5CB4 la ficha del que juega: su turno, de 1 a 4
+C 0x5CB7 el sitio de la cualidad
+C 0x5CC6 la barra
+C 0x5CC9 la barra
+C 0x5CCD SHIFT
+C 0x5CD5 1: se ha dejado el menu
+C 0x5CD8 ruido de no
+C 0x5CDA toca lo que diga A y, si es musica, la apunta
+C 0x5CDE 1: se ha dejado el menu
+C 0x5CE1 ruido de aceptar
+C 0x5CE3 toca lo que diga A y, si es musica, la apunta
+C 0x5CE6 lo que se acaba de apretar
+C 0x5CE9 arriba
+C 0x5CED abajo
+C 0x5CF1 izquierda: la opcion de antes
+C 0x5CF5 derecha
+C 0x5CFA la fila de arriba
+C 0x5CFD las opciones del menu
+C 0x5D04 la fila de abajo
+C 0x5D07 las opciones del menu
+C 0x5D0F no pasa de la ultima
+C 0x5D12 la opcion senalada
+C 0x5D1A la opcion senalada
+C 0x5D1F las opciones del menu
+C 0x5D27 la opcion senalada
+C 0x5D2E ruido de mover la flecha
+C 0x5D30 toca lo que diga A y, si es musica, la apunta
+C 0x5D36 la opcion senalada
+C 0x5D39 donde va la flecha en cada opcion
+C 0x5D3D HL = la entrada A de la lista de direcciones DE
+C 0x5D41 la columna de la flecha
+C 0x5D45 la linea de la flecha
+C 0x5D4E si se pinta o se borra
+C 0x5D51 la orden que pinta la flecha
+C 0x5D54 da al VDP la orden de 15 bytes de HL
+C 0x5D57 la orden que pinta la flecha
+C 0x5D5A las opciones del menu
+C 0x5D5F donde va la flecha en cada opcion
+C 0x5D63 la columna de la flecha
+C 0x5D68 la linea de la flecha
+C 0x5D6E la opcion senalada
+C 0x5D72 que enemigo es
+C 0x5D75 su nombre
+C 0x5D79 HL = la entrada A de la lista de direcciones DE
+C 0x5D7C el nombre del otro
+C 0x5D7F que enemigo es
+C 0x5D82 siete bytes cada uno
+C 0x5D84 A por L, en DE
+C 0x5D87 los numeros de los enemigos
+C 0x5D8B los hombres del enemigo
+C 0x5D91 7 bytes
+C 0x5D96 el nombre del otro
+C 0x5D99 escribe el texto de HL en la columna E y la linea D
+C 0x5D9F su nombre, a la derecha
+C 0x5DA2 escribe el texto de HL en la columna E y la linea D
+C 0x5DA8 los hombres del enemigo
+C 0x5DB2 la ultima cifra
+C 0x5DB5 «nD+n =»
+C 0x5DBC la ultima cifra
+C 0x5DBF los puntos fijos, en letras
+C 0x5DC2 «nD+n =»
+C 0x5DC8 escribe el texto de HL en la columna E y la linea D
+C 0x5DCB los 30 cuadros que el ordenador espera antes de contestar
+C 0x5DCF lo que quiere hacer el ordenador
+C 0x5DD2 los dados de su ataque
+C 0x5DD5 el minimo que quita: un dado por tres
+C 0x5DD7 A por L, en DE
+C 0x5DDA los puntos fijos de su ataque
+C 0x5DDF si con eso cae, que pegue
+C 0x5DE5 los hombres que puede llevar
+C 0x5DEA la cuarta parte de sus hombres
+C 0x5DEC sus hombres
+C 0x5DF6 su DF
+C 0x5DFC un numero al azar de 0 a 255, en A
+C 0x5DFF a veces, una tactica
+C 0x5E06 un numero al azar de 0 a 255, en A
+C 0x5E10 sus MP
+C 0x5E1B lo que quiere hacer el ordenador
+C 0x5E1E que se cure con un objeto
+C 0x5E20 sus siete objetos
+C 0x5E27 un hechizo o una pildora
+C 0x5E2F el hueco siguiente
+C 0x5E33 sus MP
+C 0x5E36 40 MP para la que cura; pero solo la usa si tiene 40 justos
+C 0x5E3A como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5E3D contra un jefe
+C 0x5E41 sus MP
+C 0x5E47 un numero al azar de 0 a 255, en A
+C 0x5E50 lo que quiere hacer el ordenador
+C 0x5E5F un numero al azar de 0 a 255, en A
+C 0x5E62 la mitad de las veces, se queda
+C 0x5E6E los 30 cuadros que el ordenador espera antes de contestar
+C 0x5E74 los 30 cuadros que el ordenador espera antes de contestar
+C 0x5E77 contra un jefe no se puede
+C 0x5E7A que se cure con un objeto
+C 0x5E7E una de las siete, al azar, menos la que cura
+C 0x5E8E los MP que cuesta cada tactica
+C 0x5E94 lo que cuesta
+C 0x5E95 sus MP
+C 0x5E98 si no le llega, otra
+C 0x5EA2 los 30 cuadros que el ordenador espera antes de contestar
+C 0x5EAC un numero al azar de 0 a 255, en A
+C 0x5EAF 32 de 256
+C 0x5EB4 cual de los cinco de la zona
+C 0x5EC7 cuatro zonas, segun la fila
+C 0x5ECA en que casilla esta
+C 0x5ED8 16 filas mas arriba
+C 0x5EDB los cinco de la siguiente
+C 0x5EE3 un numero al azar de 0 a 255, en A
+C 0x5EE6 36 de 256
+C 0x5EEC empieza por la zona de abajo
+C 0x5EEF en que casilla esta
+C 0x5EFD en la zona del norte llega a 3, y la lista solo tiene tres entradas, de la 0 a la 2
+C 0x5F01 los generales de cada zona
+C 0x5F04 HL = la entrada A de la lista de direcciones DE
+C 0x5F08 un numero al azar de 0 a 255, en A
+C 0x5F0E uno al azar
+C 0x5F16 los dos ultimos, Lu Bu y Jiang Wei, no salen asi
+C 0x5F1C los que ya estan con alguien
+C 0x5F25 ni los que lleve cualquiera de los cuatro
+C 0x5F2F los cinco de este jugador
+C 0x5F33 ya lo tiene alguien
+C 0x5F37 la ficha siguiente
+C 0x5F3B que general es
+C 0x5F3E la lamina 2
+C 0x5F40 el dibujo 0, con los textos comunes
+C 0x5F46 pasa el dibujo que hay preparado a la ventana grande
+C 0x5F49 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x5F4E cuantos generales tiene
+C 0x5F51 si ya lleva cinco, el ordenador lo deja
+C 0x5F57 si no, dice que si
+C 0x5F59 lo que contestara el ordenador
+C 0x5F5C texto 1C: Tienes delante a alguien que parece un guerrero sin señor. ¿Le saludas?
+C 0x5F5E escribe en el cuadro el texto A de la lista de A800
+C 0x5F61 limpia el cuadro de texto
+C 0x5F64 la respuesta: 0 si, 1 no
+C 0x5F69 los generales, a 8000
+C 0x5F6C su nombre, lo que suma y lo que pide
+C 0x5F6F texto 1D: «¿No sois el señor [héroe]? Me llamo [rival] y vivo por aquí. No...
+C 0x5F71 escribe en el cuadro el texto A de la lista de A800
+C 0x5F74 el ordenador solo hace una pausa
+C 0x5F77 con acarreo si basta una de las cuatro cualidades
+C 0x5F7C «debo servir a otro»
+C 0x5F7E escribe en el cuadro el texto A de la lista de A800
+C 0x5F81 el ordenador solo hace una pausa
+C 0x5F84 texto 1E: «¡Que me toméis a mí, tan torpe como soy...! Yo, [rival], daré la vida...
+C 0x5F86 escribe en el cuadro el texto A de la lista de A800
+C 0x5F89 que general es
+C 0x5F8D cuantos generales tiene
+C 0x5F92 con cinco hay que echar a uno
+C 0x5F94 sus hombres, AT, DF y MP, a los del heroe
+C 0x5F97 cuantos generales tiene
+C 0x5F9B el ordenador solo hace una pausa
+C 0x5F9E los textos comunes
+C 0x5FA2 ventana de los generales
+C 0x5FA4 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5FAB como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x5FAF que general es
+C 0x5FB2 la lista de los nombres de los generales
+C 0x5FB6 HL = la entrada A de la lista de direcciones DE
+C 0x5FB9 el nombre del otro
+C 0x5FBC su nombre
+C 0x5FBF que general es
+C 0x5FC2 ocho bytes cada uno
+C 0x5FC4 A por L, en DE
+C 0x5FC7 los numeros de los generales
+C 0x5FCB los numeros del general
+C 0x5FCE los cuatro ultimos: lo que pide
+C 0x5FD2 los generales de la lista
+C 0x5FD8 4 bytes
+C 0x5FDA dos de lo que pide el general
+C 0x5FE0 el orden de los dos del medio va cambiado
+C 0x5FE4 los generales de la lista
+C 0x5FE7 su virtud
+C 0x5FEA las cuatro
+C 0x5FEC 0: eso le da igual
+C 0x5FED 0: eso le da igual
+C 0x5FF1 con cumplir una basta
+C 0x5FFE 1: en 8000 estan los generales y no la ciudad
+C 0x6001 sector 08E
+C 0x6004 4 sectores
+C 0x6006 B sectores desde el HL, a 8000
+C 0x6052 limpia el cuadro de texto
+C 0x6055 texto 3D: Objeto / Táctica / Ver los vasallos / Ver el mapa
+C 0x6057 escribe en el cuadro el texto A de la lista de A800
+C 0x605A donde va la flecha de cada orden
+C 0x6062 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x6067 que piense el ordenador
+C 0x606A ruido de aceptar
+C 0x606C toca lo que diga A y, si es musica, la apunta
+C 0x606F lo que quiere hacer el ordenador
+C 0x6072 que use la tactica que cura
+C 0x6077 la segunda opcion
+C 0x607C los 30 cuadros que el ordenador espera antes de contestar
+C 0x607F ruido de aceptar
+C 0x6081 toca lo que diga A y, si es musica, la apunta
+C 0x608A 1: se ha dejado el menu
+C 0x6090 la opcion senalada
+C 0x60A0 con las flechas se pasea por todo el mapa
+C 0x60A3 limpia el cuadro de texto
+C 0x60A6 ruido de no
+C 0x60A8 toca lo que diga A y, si es musica, la apunta
+C 0x60AE menu de los objetos
+C 0x60B6 limpia el cuadro de texto
+C 0x60C1 ninguno elegido
+C 0x60C4 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x60D5 la barra
+C 0x60D8 la barra
+C 0x60DC SHIFT
+C 0x60E3 que objeto es
+C 0x60E9 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x60EC en combate solo valen los tres primeros
+C 0x60F4 ruido de no
+C 0x60F6 toca lo que diga A y, si es musica, la apunta
+C 0x60FB el cuarto es para guardarlo
+C 0x60FF las armas tampoco se usan
+C 0x6103 ruido de aceptar
+C 0x6105 toca lo que diga A y, si es musica, la apunta
+C 0x610B la orden que borra la descripcion
+C 0x610E da al VDP la orden de 15 bytes de HL
+C 0x6111 que objeto es
+C 0x6115 su nombre
+C 0x6119 HL = la entrada A de la lista de direcciones DE
+C 0x611C el nombre del objeto
+C 0x611F texto 34: ¡[héroe] usa [objeto]!
+C 0x6121 escribe en el cuadro el texto A de la lista de A800
+C 0x6124 los 30 cuadros que el ordenador espera antes de contestar
+C 0x6127 que objeto es
+C 0x612B que hace cada objeto
+C 0x612E HL = la entrada A de la lista de direcciones DE
+C 0x6131 salta ahi
+C 0x6135 ruido de no
+C 0x6137 toca lo que diga A y, si es musica, la apunta
+C 0x613A la orden que borra la descripcion
+C 0x613D da al VDP la orden de 15 bytes de HL
+C 0x6140 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x6143 dentro de un combate
+C 0x614B cien hombres
+C 0x614F cincuenta
+C 0x6153 veinte
+C 0x615B sus hombres
+C 0x6162 las cifras del numero
+C 0x6166 las cifras del numero
+C 0x6169 texto 2E: ¡Se recuperan [n] soldados!
+C 0x6174 las cifras del numero
+C 0x6178 las cifras del numero
+C 0x617B los de detras se corren un sitio
+C 0x617E los ocho huecos, en dos filas de cuatro
+C 0x6184 que objeto es
+C 0x6187 la roja no quita la enfermedad
+C 0x618C sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x618F bit 1: enfermo
+C 0x6194 curado
+C 0x6196 «La enfermedad se ha curado»
+C 0x619C escribe el texto de HL en la columna E y la linea D
+C 0x61A1 la opcion senalada
+C 0x61A4 que objeto era
+C 0x61A7 texto 35: Elige un general.
+C 0x61B1 la columna de la cara
+C 0x61B4 su columna
+C 0x61BC 1: sin animaciones (F2)
+C 0x61CA lo que se acaba de apretar
+C 0x61CD izquierda
+C 0x61D1 derecha
+C 0x61D5 la barra
+C 0x61D9 SHIFT
+C 0x61DF en que casilla esta
+C 0x61E2 trae del mapa las 7 por 7 casillas de alrededor de HL
+C 0x61E5 pinta las 7 por 7 baldosas de D6B0
+C 0x61E8 la ficha del que juega: su turno, de 1 a 4
+C 0x61EB a quien no hay que pintar
+C 0x61EE la ficha del que juega: su turno, de 1 a 4
+C 0x61F5 pasa el dibujo que hay preparado a la ventana grande
+C 0x61F8 limpia el cuadro de texto
+C 0x61FB la orden que borra la ventana de la derecha
+C 0x61FE da al VDP la orden de 15 bytes de HL
+C 0x6201 como estaba la F2
+C 0x6204 1: sin animaciones (F2)
+C 0x620A cuantos quedan
+C 0x6211 el de la izquierda
+C 0x6213 el orden de los cuatro
+C 0x621A se salta a si mismo
+C 0x6220 a si mismo no
+C 0x6226 cuantos quedan
+C 0x622E el de la derecha
+C 0x6230 el orden de los cuatro
+C 0x6237 se salta a si mismo
+C 0x6243 como estaba la F2
+C 0x6246 1: sin animaciones (F2)
+C 0x6249 que objeto es
+C 0x624C 5: la carta secreta
+C 0x624E la carta secreta
+C 0x6251 ruido de aceptar
+C 0x6253 toca lo que diga A y, si es musica, la apunta
+C 0x6258 un dado
+C 0x625D hasta que se paren todos
+C 0x6263 por cinco
+C 0x6265 A por L, en DE
+C 0x626A los hombres que le costara la emboscada
+C 0x626D se suma a lo que ya le esperase
+C 0x6272 bit 3: tiene una emboscada
+C 0x6275 aviso 3: le espera una emboscada
+C 0x627A HL en cinco letras, sin ceros delante
+C 0x6280 las dos ultimas cifras
+C 0x6283 escribe el texto de HL en la columna E y la linea D
+C 0x6286 los de detras se corren un sitio
+C 0x6289 los ocho huecos, en dos filas de cuatro
+C 0x6292 su turno
+C 0x6295 a quien no hay que pintar
+C 0x6298 en que casilla esta
+C 0x629B donde esta
+C 0x629E trae del mapa las 7 por 7 casillas de alrededor de HL
+C 0x62A1 pinta las 7 por 7 baldosas de D6B0
+C 0x62A4 A cada uno, si cae dentro de la ventana
+C 0x62A7 que heroe es
+C 0x62AD pasa el dibujo que hay preparado a la ventana grande
+C 0x62B0 que heroe es
+C 0x62B7 que heroe es
+C 0x62BD con acarreo si el que juega ahora lo lleva el ordenador
+C 0x62C3 lo que quiere hacer el ordenador
+C 0x62C6 ya tiene a quien
+C 0x62CB al que vaya mas adelantado
+C 0x62CE cuantos quedan
+C 0x62D1 su ficha
+C 0x62D3 A por L, en DE
+C 0x62D6 las fichas de los cuatro
+C 0x62DD las fichas de los cuatro
+C 0x62E7 que heroe es
+C 0x62EA que heroe es
+C 0x62F6 cuantos quedan
+C 0x6300 los de detras se corren un sitio
+C 0x6303 los ocho huecos, en dos filas de cuatro
+C 0x6306 los 30 cuadros que el ordenador espera antes de contestar
+C 0x6309 limpia el cuadro de texto
+C 0x630C dos dados
+C 0x6314 la ficha del que juega: su turno, de 1 a 4
+C 0x6319 la opcion senalada
+C 0x6322 el ultimo de sus objetos
+C 0x632A el hueco
+C 0x632E desde el de despues
+C 0x6330 la opcion senalada
+C 0x6334 cuantos hay detras
+C 0x6338 todos un sitio
+C 0x633E la opcion senalada
+C 0x6341 cual se ha descrito
+C 0x6348 su arma
+C 0x634E 0: hueco vacio
+C 0x6351 que objeto es
+C 0x6354 la orden que borra la descripcion
+C 0x6357 da al VDP la orden de 15 bytes de HL
+C 0x635A que objeto es
+C 0x635E su nombre
+C 0x6362 HL = la entrada A de la lista de direcciones DE
+C 0x6365 escribe el texto de HL en el cuadro
+C 0x6368 que objeto es
+C 0x636B la orden que borra la descripcion
+C 0x636E da al VDP la orden de 15 bytes de HL
+C 0x6374 los 30 cuadros que el ordenador espera antes de contestar
+C 0x6377 lo que quiere hacer el ordenador
+C 0x637B 3: la carta secreta
+C 0x637F que se cure con un objeto
+C 0x6383 su arma
+C 0x6389 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x638C aviso 1: enfermo
+C 0x6391 un hechizo o una pildora
+C 0x6399 el hueco siguiente
+C 0x63A4 los 30 cuadros que el ordenador espera antes de contestar
+C 0x63B2 su arma
+C 0x63B8 es el que busca
+C 0x63BB el hueco siguiente
+C 0x63BF no lo tiene: usa el que caiga
+C 0x63C2 su arma
+C 0x63D8 su arma
+C 0x63E0 lo que quiere hacer el ordenador
+C 0x63E3 ya tiene a quien
+C 0x63E7 las fichas de los cuatro
+C 0x63EB en que casilla esta
+C 0x63F3 la ficha del que juega: su turno, de 1 a 4
+C 0x63F6 su turno
+C 0x63FB lo que quiere hacer el ordenador
+C 0x6402 cuantos generales tiene
+C 0x6408 lee dos veces el mismo byte: la fila sale mal
+C 0x640B en que casilla esta
+C 0x6411 si no va mas adelantado, el siguiente
+C 0x6415 la ficha siguiente
+C 0x641D un numero al azar de 0 a 255, en A
+C 0x6420 uno de los cuatro
+C 0x6422 cuantos quedan
+C 0x6427 A por L, en DE
+C 0x642A las fichas de los cuatro
+C 0x642E la ficha del que juega: su turno, de 1 a 4
+C 0x6434 lo que quiere hacer el ordenador
+C 0x6447 cuantos generales tiene
+C 0x644E limpia el cuadro de texto
+C 0x6451 ruido de no
+C 0x6453 toca lo que diga A y, si es musica, la apunta
+C 0x6456 texto 36: No tienes vasallos.
+C 0x6458 escribe en el cuadro el texto A de la lista de A800
+C 0x645B los 30 cuadros que el ordenador espera antes de contestar
+C 0x645E SHIFT
+C 0x6464 bit 3: solo mirar
+C 0x6466 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x6469 la vuelve a poner
+C 0x646F limpia el cuadro de texto
+C 0x6473 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x6479 cuantos generales tiene
+C 0x6481 1: sin animaciones (F2)
+C 0x6484 ruido de no
+C 0x6486 toca lo que diga A y, si es musica, la apunta
+C 0x6489 texto 36: No tienes vasallos.
+C 0x6491 los 30 cuadros que el ordenador espera antes de contestar
+C 0x6496 la linea del cuadro
+C 0x649B el alto del cuadro
+C 0x649E limpia el cuadro de texto
+C 0x64A3 la linea del cuadro
+C 0x64A8 el alto del cuadro
+C 0x64AE cuantos generales hay en la lista
+C 0x64B3 ruido de aceptar
+C 0x64B5 toca lo que diga A y, si es musica, la apunta
+C 0x64BA la ficha del otro
+C 0x64C3 los generales del otro
+C 0x64C7 los generales del otro
+C 0x64CA los generales de la lista
+C 0x64CD sus cinco
+C 0x64D0 5 bytes
+C 0x64D2 pasa la ventana de la derecha, columna a columna
+C 0x64D5 limpia el cuadro de texto
+C 0x64D8 texto 37: ¿A quién te quieres llevar?
+C 0x64DA escribe en el cuadro el texto A de la lista de A800
+C 0x64E4 el general que se mira
+C 0x64E7 la cara y los numeros
+C 0x64EF ruido de no
+C 0x64F1 toca lo que diga A y, si es musica, la apunta
+C 0x64F4 limpia el cuadro de texto
+C 0x64F9 1: sin animaciones (F2)
+C 0x64FC pasa la ventana de la derecha, columna a columna
+C 0x64FF texto 34: ¡[héroe] usa [objeto]!
+C 0x6501 escribe en el cuadro el texto A de la lista de A800
+C 0x6504 texto 35: Elige un general.
+C 0x650F el nombre del otro
+C 0x6512 su nombre
+C 0x6515 la opcion senalada
+C 0x6518 en que sitio de la lista esta
+C 0x651F que general es
+C 0x6522 el objeto que se usa
+C 0x6525 la opcion senalada
+C 0x6528 los de detras se corren un sitio
+C 0x652B los ocho huecos, en dos filas de cuatro
+C 0x652E texto 38: [héroe] envía a [rival]: [objeto].
+C 0x6536 tres de cada ocho veces, acepta
+C 0x653F texto 39: [rival] no acepta cambiar de señor.
+C 0x6541 escribe en el cuadro el texto A de la lista de A800
+C 0x654C su turno
+C 0x6550 A por L, en DE
+C 0x6559 los hombres que puede llevar
+C 0x655F texto 3A: [rival] entra al servicio de [héroe].
+C 0x6561 escribe en el cuadro el texto A de la lista de A800
+C 0x6564 cuantos generales tiene
+C 0x656D sus hombres, AT, DF y MP, a los del heroe
+C 0x6573 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x657B la ficha del otro
+C 0x657E el otro, guardado
+C 0x6581 los generales del otro
+C 0x6584 sus generales, guardado
+C 0x6587 limpia el cuadro de texto
+C 0x658A texto 3B: [héroe] ya no puede tener más vasallos. ¿A quién despides?
+C 0x658C escribe en el cuadro el texto A de la lista de A800
+C 0x658F pasa la ventana de la derecha, columna a columna
+C 0x6592 la ficha del que juega: su turno, de 1 a 4
+C 0x6596 cuantos generales tiene
+C 0x6599 cuantos generales hay en la lista
+C 0x659C las casillas de sucesos van con la partida
+C 0x659F los generales de la lista
+C 0x65A5 5 bytes
+C 0x65AB el general que se mira
+C 0x65AE la cara y los numeros
+C 0x65B6 la opcion senalada
+C 0x65B9 en que sitio de la lista esta
+C 0x65BC la ficha del que juega: su turno, de 1 a 4
+C 0x65BF la ficha del otro
+C 0x65C2 sus cinco generales
+C 0x65C5 los generales del otro
+C 0x65CB que general es
+C 0x65D1 A por L, en DE
+C 0x65D4 los numeros de los generales
+C 0x65D8 los numeros del general
+C 0x65DB cuantos generales tiene
+C 0x65E2 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x65E5 solo mira a sus generales
+C 0x65E8 limpia el cuadro de texto
+C 0x65EB su nombre
+C 0x65EE el nombre del otro
+C 0x65F1 texto 3C: ¿Dejas sin contratar a [rival]?
+C 0x65F3 escribe en el cuadro el texto A de la lista de A800
+C 0x65F6 la respuesta: 0 si, 1 no
+C 0x6600 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x6608 cuantos generales hay en la lista
+C 0x660C cuantos generales
+C 0x660F menu de los generales
+C 0x661C con acarreo si el que juega ahora lo lleva el ordenador
+C 0x662A la barra
+C 0x662D la barra
+C 0x6631 SHIFT
+C 0x6639 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x663C solo mira a sus generales
+C 0x6642 la opcion senalada
+C 0x6645 el general que se mira
+C 0x664B la cara y los numeros
+C 0x664E los 30 cuadros que el ordenador espera antes de contestar
+C 0x6651 los generales de la lista
+C 0x6661 el mas bajo hasta ahora
+C 0x6665 la opcion senalada
+C 0x666E los 30 cuadros que el ordenador espera antes de contestar
+C 0x6671 ruido de aceptar
+C 0x6673 toca lo que diga A y, si es musica, la apunta
+C 0x6678 los numeros del general
+C 0x667E a que casillas de la ficha se suman
+C 0x6681 a que casilla de la ficha
+C 0x6685 se suma
+C 0x668E su ataque
+C 0x6691 el ataque, entre 6: los dados
+C 0x6693 L entre H: queda el cociente en L y el resto en H
+C 0x669D no mas de 6 dados
+C 0x66A1 los dados de su ataque
+C 0x66A4 lo que sobra, mas lo del arma
+C 0x66AC no mas de 9
+C 0x66AE los puntos fijos de su ataque
+C 0x66B4 en su ficha, el primer sitio libre
+C 0x66BF que general es
+C 0x66C3 y en la lista de los que ya no salen
+C 0x66CE que general es
+C 0x66D3 los generales de la lista
+C 0x66D6 en que sitio de la lista esta
+C 0x66DD vuelve a poder salir
+C 0x66EA los generales de la lista
+C 0x66EF en que sitio de la lista esta
+C 0x66F2 la opcion senalada
+C 0x66F9 el ultimo general de la lista
+C 0x6704 los generales de la lista
+C 0x6707 los generales del otro
+C 0x670B lo que sumaba, fuera
+C 0x670E 5 bytes
+C 0x6710 la ficha del otro
+C 0x6714 un general menos
+C 0x6717 los numeros del general
+C 0x671A los hombres que puede llevar
+C 0x671F los hombres que puede llevar
+C 0x6722 su ataque
+C 0x6727 su ataque
+C 0x672A su DF
+C 0x672F su DF
+C 0x6732 los MP que puede llevar
+C 0x6736 los MP que puede llevar
+C 0x6739 su ataque
+C 0x673C el ataque, entre 6: los dados
+C 0x673E L entre H: queda el cociente en L y el resto en H
+C 0x6746 los dados de su ataque
+C 0x674A lo que suma su arma
+C 0x6753 los puntos fijos de su ataque
+C 0x6756 los hombres no pasan de los que caben
+C 0x6759 sus hombres
+C 0x675E sus hombres
+C 0x6761 los MP que puede llevar
+C 0x6764 sus MP
+C 0x6768 sus MP
+C 0x6770 los generales de la lista
+C 0x6776 el numero que va delante del nombre
+C 0x677B la linea del nombre
+C 0x677E su nombre, en la lista
+C 0x677F su turno
+C 0x6783 la lista de los nombres de los generales
+C 0x6787 HL = la entrada A de la lista de direcciones DE
+C 0x678A el nombre del otro
+C 0x678D el numero que va delante del nombre
+C 0x6790 el general que se mira
+C 0x6796 escribe el texto de HL en la columna E y la linea D
+C 0x6799 ocho lineas mas abajo
+C 0x679F el numero siguiente
+C 0x67A0 el numero que va delante del nombre
+C 0x67AA «NAME»
+C 0x67B0 escribe el texto de HL en la columna E y la linea D
+C 0x67B6 la lista de los nombres de los generales
+C 0x67BA HL = la entrada A de la lista de direcciones DE
+C 0x67BD el nombre del otro
+C 0x67C3 escribe el texto de HL en la columna E y la linea D
+C 0x67CC cuatro piezas por cara
+C 0x67CE las caras de los generales
+C 0x67D4 la cara de un general son cuatro piezas
+C 0x67DC A por L, en DE
+C 0x67DF los numeros de los generales
+C 0x67E3 los numeros del general
+C 0x67E6 los numeros del general
+C 0x67ED sus hombres, en letras
+C 0x67F6 sus MP, en letras
+C 0x67FF su ataque, en letras
+C 0x6808 su DF, en letras
+C 0x680E los cuatro numeros del general
+C 0x6814 escribe el texto de HL en la columna E y la linea D
+C 0x681C las dos ultimas cifras
+C 0x6824 el general que se mira
+C 0x6828 los generales de la lista
+C 0x68AF a quien le toca pegar: 0 el jugador
+C 0x68B2 texto 32: ¡[rival] ataca!
+C 0x68B4 escribe en el cuadro el texto A de la lista de A800
+C 0x68B7 los 30 cuadros que el ordenador espera antes de contestar
+C 0x68BA los dados de su hechizo
+C 0x68C0 un numero al azar de 0 a 255, en A
+C 0x68C3 al azar, de 0 a 63
+C 0x68C6 cada cuanto usa el hechizo
+C 0x68CE los dados del hechizo; pero lo siguiente que hace es cargar otra cosa encima
+C 0x68D1 siempre el ataque normal: el hechizo no llega a usarse nunca
+C 0x68D5 los dados, en los cuatro bits de arriba
+C 0x68DC cuantos dados
+C 0x68E0 y los puntos, en los de abajo
+C 0x68E3 los puntos fijos
+C 0x68E6 «nD+n =»
+C 0x68E9 cuantos dados
+C 0x68EC los dados, mas los puntos fijos
+C 0x68EF su DF
+C 0x68F3 la DF que queda por quitar
+C 0x68F9 texto 28: DF de [héroe] = [n]
+C 0x6901 los 30 cuadros que el ordenador espera antes de contestar
+C 0x6904 las seis fichas de los dados, a cero
+C 0x6908 los hombres que ha quitado
+C 0x690B primero la DF y luego los hombres
+C 0x690E limpia el cuadro de texto
+C 0x6911 sus hombres
+C 0x6914 le quedan hombres
+C 0x6918 como va el combate: 0 jefe, 1 sin DF, 2 perdido, 3 solo mirar, 6 el ultimo, 7 en combate
+C 0x691B ha perdido
+C 0x691D calla
+C 0x6920 musica de un golpe malo
+C 0x6922 toca lo que diga A y, si es musica, la apunta
+C 0x6928 al huir y al caer
+C 0x692B los textos comunes
+C 0x692F que heroe es
+C 0x6933 cara de vencido
+C 0x6938 texto 3E: [héroe] cae sin haber cumplido su sueño.
+C 0x693A escribe en el cuadro el texto A de la lista de A800
+C 0x693D sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x6940 bits 0 y 1: ni retenido ni enfermo
+C 0x6942 aviso 0: retenido
+C 0x6944 sesenta cuadros
+C 0x6946 espera: A vale 256 menos los cuadros
+C 0x6949 donde esta la ultima ciudad
+C 0x694C en que casilla esta
+C 0x694F por donde llego a ella
+C 0x6952 hacia donde va
+C 0x6955 los hombres que puede llevar
+C 0x6958 sus hombres
+C 0x695B todos los hombres
+C 0x695E sus MP
+C 0x6A4C 1: aun no ha sonado
+C 0x6A4F las fichas de los dados o de las estrellas
+C 0x6A52 las seis fichas
+C 0x6A54 cuantos quedan
+C 0x6A57 bit 0: rueda
+C 0x6A5E el dado que se mueve
+C 0x6A61 la ficha del dado que toca
+C 0x6A65 dieciseis bytes de ficha
+C 0x6A68 16 bytes
+C 0x6A6A la ficha del dado que toca
+C 0x6A6D la ficha siguiente
+C 0x6A72 cuantos quedan
+C 0x6A7B 1: hay dados que pintar
+C 0x6A7F la ficha del dado que toca
+C 0x6A82 el dado que se mueve
+C 0x6A88 16 bytes
+C 0x6A93 su velocidad de lado
+C 0x6A96 sigue moviendose?
+C 0x6AA1 2: parado
+C 0x6AA3 el dado que se mueve
+C 0x6AA6 un numero al azar de 0 a 255, en A
+C 0x6AAB una de las doce caras
+C 0x6AB1 la cara del dado
+C 0x6AB4 1: aun no ha sonado
+C 0x6ABB ruido del dado que bota
+C 0x6ABD toca lo que diga A y, si es musica, la apunta
+C 0x6AC0 cuantos botes lleva
+C 0x6AC6 si cae o sube
+C 0x6ACC su linea, el byte alto
+C 0x6ACF si aun no toca el suelo
+C 0x6AD4 ruido del rebote
+C 0x6AD6 toca lo que diga A y, si es musica, la apunta
+C 0x6AD9 cuantos botes lleva
+C 0x6AE0 la linea del suelo
+C 0x6AE5 la linea del suelo
+C 0x6AE8 un numero al azar de 0 a 255, en A
+C 0x6AED con que fuerza, al azar
+C 0x6AF0 HL = la entrada A de la lista de direcciones DE
+C 0x6AF3 su velocidad hacia abajo
+C 0x6AF8 cuantos botes lleva
+C 0x6AFE cuantos botes lleva
+C 0x6B04 su velocidad hacia abajo
+C 0x6B08 uno menos
+C 0x6B0A y del reves, los dos bytes
+C 0x6B10 su velocidad de lado
+C 0x6B17 la columna, mas la velocidad
+C 0x6B1B la columna del dado
+C 0x6B1E cuantos botes lleva
+C 0x6B25 pierde fuerza
+C 0x6B2B su velocidad de lado
+C 0x6B34 su velocidad hacia abajo
+C 0x6B3B la columna, mas la velocidad
+C 0x6B3F la linea del dado
+C 0x6B43 la gravedad
+C 0x6B46 cuantos botes lleva
+C 0x6B4D cada vez cae mas deprisa
+C 0x6B4E su velocidad hacia abajo
+C 0x6B5A un numero al azar de 0 a 255, en A
+C 0x6B5F la cara del dado
+C 0x6B6F 1: hay dados que pintar
+C 0x6B72 las fichas de los dados o de las estrellas
+C 0x6B78 1: son estrellas y no dados
+C 0x6B81 seis dados
+C 0x6B86 que mitad de la VRAM
+C 0x6B89 la tabla de sprites
+C 0x6B8C la tabla de sprites
+C 0x6B8F 0 no hay, 1 en marcha, 2 parado
+C 0x6B93 hay algo que pintar
+C 0x6B95 la ficha siguiente
+C 0x6B9A cuantos quedan
+C 0x6BA0 D8: de aqui en adelante, nada
+C 0x6BA7 que dibujo ensena
+C 0x6BAD que dibujo lleva cada cara
+C 0x6BB2 la linea
+C 0x6BB7 lo mismo, el byte alto
+C 0x6BBD D8 acabaria la lista de sprites: se queda en D7
+C 0x6BC1 la linea, en la lista de sprites
+C 0x6BC4 la columna
+C 0x6BCD cuatro dibujos por sprite
+C 0x6BCF cuatro dibujos por sprite
+C 0x6BD0 y el color, aparte
+C 0x6BD2 el color va aparte
+C 0x6BD5 1: son estrellas y no dados
+C 0x6BD9 las estrellas son de un solo sprite
+C 0x6BE3 otro sprite encima, para los puntos
+C 0x6C03 los colores de la partida
+C 0x6C06 baja los colores de HL hasta el negro
+C 0x6C09 los chips que ha encontrado
+C 0x6C0C los dibujos de las estrellas, para los sprites
+C 0x6C15 igual, a la segunda mitad (10000 en adelante)
+C 0x6C18 y sus colores
+C 0x6C1D prepara los colores de los sprites
+C 0x6C20 la orden que coloca el dibujo del final, y la que lo borra a cuadritos
+C 0x6C23 da al VDP la orden de 15 bytes de HL
+C 0x6C26 el dibujo, en su sitio
+C 0x6C29 el ancho
+C 0x6C2C el alto
+C 0x6C2F que heroe es
+C 0x6C32 el dibujo del final de cada heroe
+C 0x6C35 HL = la entrada A de la lista de direcciones DE
+C 0x6C41 1: sin animaciones (F2)
+C 0x6C44 pasa el dibujo que hay preparado a la ventana grande
+C 0x6C47 los creditos: sectores 342 y 343 del disco
+C 0x6C4A 2 sectores
+C 0x6C4C B sectores desde el HL, a 8000
+C 0x6C4F borra las dos paginas del texto
+C 0x6C52 da al VDP la orden de 15 bytes de HL
+C 0x6C57 que pagina
+C 0x6C5A colores, poco a poco
+C 0x6C5D da al VDP la orden de 15 bytes de HL
+C 0x6C60 dieciseis sprites en vez de seis
+C 0x6C62 1: son estrellas y no dados
+C 0x6C68 el texto 27 (hex.) y siguientes
+C 0x6C6D los textos: primero, la lista
+C 0x6C71 HL = la entrada A de la lista de direcciones DE
+C 0x6C77 que heroe es
+C 0x6C7B hasta donde sube cada texto
+C 0x6C81 hasta donde sube este texto
+C 0x6C84 puerto de escritura del VDP
+C 0x6C8A registro 0: modo de pantalla
+C 0x6C8E registro 19: en que linea salta el aviso
+C 0x6C93 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x6C96 el final malo, si ha ganado el ordenador
+C 0x6C9A si ha ganado el ordenador, no hay creditos
+C 0x6C9C si no es 0, ha ganado el ordenador
+C 0x6C9F toca lo que diga A y, si es musica, la apunta
+C 0x6CA2 que la interrupcion parta la pantalla
+C 0x6CA4 1: la interrupcion parte la pantalla
+C 0x6CA7 los colores de la partida
+C 0x6CAA los colores, poco a poco
+C 0x6CAD un cuadro
+C 0x6CB0 las estrellas
+C 0x6CB3 cambios que faltan del fundido
+C 0x6CB6 el fundido
+C 0x6CB7 un paso del fundido, sin parar lo demas
+C 0x6CBA 0: los creditos ya han empezado
+C 0x6CBE el dibujo se va a trozos de 8 por 8, en el orden de una lista
+C 0x6CC1 por donde sube el texto
+C 0x6CC5 hasta donde sube este texto
+C 0x6CC8 el texto ya ha llegado arriba
+C 0x6CCB por donde sube el texto
+C 0x6CCE 28 (dec.): un punto cada nueve cuadros
+C 0x6CD2 por donde sube el texto
+C 0x6CD5 hasta donde sube este texto
+C 0x6CDC mas despacio
+C 0x6CDE cada cuantos cuadros cambia
+C 0x6CE1 el dibujo se queda en sepia
+C 0x6CEA el ordenador se queda aqui para siempre
+C 0x6CF1 480 cuadros de espera
+C 0x6CF9 cuadros de espera con el texto quieto
+C 0x6CFF la linea donde se corta la pantalla
+C 0x6D03 BC: ya no queda sitio
+C 0x6D0A puerto de escritura del VDP
+C 0x6D13 registro 19: en que linea salta el aviso
+C 0x6D1B puerto de escritura del VDP
+C 0x6D20 copia del registro 0 del VDP
+C 0x6D28 registro 0: modo de pantalla
+C 0x6D2E 1: la interrupcion parte la pantalla
+C 0x6D33 cuadros hasta el cuadrito siguiente
+C 0x6D39 cuadros hasta el cuadrito siguiente
+C 0x6D40 uno cada dos cuadros
+C 0x6D42 por donde va la lista
+C 0x6D46 FF: no queda ninguno
+C 0x6D4C por donde va el orden de los cuadritos
+C 0x6D50 los cuatro bits de arriba: la linea
+C 0x6D56 el dibujo empieza en la 48 (hex.)
+C 0x6D5A los de abajo: la columna
+C 0x6D61 la columna
+C 0x6D64 la orden que coloca el dibujo del final, y la que lo borra a cuadritos
+C 0x6D67 da al VDP la orden de 15 bytes de HL
+C 0x6D6D por donde sube la pantalla
+C 0x6D6F la primera
+C 0x6D72 cada cuatro cuadros, un paso del fundido
+C 0x6D74 cada cuantos cuadros cambia
+C 0x6D77 los colores de la partida
+C 0x6D7A los colores, poco a poco
+C 0x6D80 las estrellas
+C 0x6D83 cambios que faltan del fundido
+C 0x6D86 el fundido, si queda
+C 0x6D87 solo si queda fundido por hacer
+C 0x6D8A lo que toque escribir de la linea siguiente
+C 0x6D8D por donde van los creditos
+C 0x6D90 FF: ya no quedan; la pantalla se para
+C 0x6D95 lo que ha subido la pantalla en los creditos
+C 0x6D98 32 (dec.): un punto cada ocho cuadros
+C 0x6D9C lo que ha subido la pantalla en los creditos
+C 0x6DA2 lo mismo, el byte alto
+C 0x6DA5 la ultima linea escrita
+C 0x6DA9 solo si la pantalla ha subido un punto
+C 0x6DAB la ultima linea escrita
+C 0x6DAE cuatro letras
+C 0x6DB0 las letras que faltan esta vez
+C 0x6DB3 1: el resto de la linea va en blanco
+C 0x6DB6 el resto de la linea, en blanco
+C 0x6DBA por donde van los creditos
+C 0x6DC2 por donde van los creditos
+C 0x6DC5 63 (c): fin de linea
+C 0x6DC9 40 (@): tambien
+C 0x6DD3 las japonesas, 20 mas abajo
+C 0x6DDB la orden que pinta una letra de los creditos
+C 0x6DDF y la fila
+C 0x6DE5 su linea en la lamina
+C 0x6DED las letras que faltan esta vez
+C 0x6DF4 1: el resto de la linea va en blanco
+C 0x6DFE las letras que faltan esta vez
+C 0x6E08 las letras que faltan esta vez
+C 0x6E12 las letras que faltan esta vez
+C 0x6E1D letra o blanco
+C 0x6E20 las letras que faltan esta vez
+C 0x6E24 la orden que pinta una letra de los creditos
+C 0x6E27 da al VDP la orden de 15 bytes de HL
+C 0x6E2A la columna donde va
+C 0x6E2D ocho puntos a la derecha
+C 0x6E2F la columna donde va
+C 0x6E35 la linea donde va
+C 0x6E38 la columna, otra vez al principio
+C 0x6E3A la linea donde va
+C 0x6E3D ya se sabe que la linea esta entera
+C 0x6E42 no vuelve a donde se escribia
+C 0x6E5B copia del registro 0 del VDP
+C 0x6E62 copia del registro 0 del VDP
+C 0x6E69 copia del registro 0 del VDP
+C 0x6E6F puerto de escritura del VDP
+C 0x6E7A por donde va el texto
+C 0x6E7E la columna donde va
+C 0x6E81 la segunda pagina
+C 0x6E82 en que pagina
+C 0x6E85 empieza en la linea 200
+C 0x6E87 la linea donde va
+C 0x6E8A por donde va el texto
+C 0x6E93 por donde va el texto
+C 0x6E96 @: linea nueva
+C 0x6EA1 las japonesas, 20 mas abajo
+C 0x6EA9 la orden que pinta una letra: su columna en la lamina
+C 0x6EAD y la fila
+C 0x6EB3 su linea en la lamina
+C 0x6EBF la columna de la letra anterior
+C 0x6EC2 la columna donde va
+C 0x6EC5 la linea de la letra anterior
+C 0x6EC8 la linea donde va
+C 0x6ED1 D0: copia por bytes; 98: sin tapar
+C 0x6ED4 la orden que pinta una letra: su columna en la lamina
+C 0x6ED7 da al VDP la orden de 15 bytes de HL
+C 0x6EDA la linea donde va
+C 0x6EDD la linea de la letra anterior
+C 0x6EE0 la columna donde va
+C 0x6EE3 la columna de la letra anterior
+C 0x6EE8 la columna donde va
+C 0x6EEE la columna donde va
+C 0x6EFC las fichas de los dados o de las estrellas
+C 0x6F02 cuantos quedan
+C 0x6F05 0 no hay, 1 en marcha, 2 parado
+C 0x6F0E 16 bytes cada una
+C 0x6F13 cuantos quedan
+C 0x6F17 las dieciseis
+C 0x6F1A que la interrupcion las pinte
+C 0x6F1C 1: hay dados que pintar
+C 0x6F20 cada cinco cuadros gira un poco
+C 0x6F25 cuadros hasta el cambio
+C 0x6F29 hacia donde sale
+C 0x6F2C una de 32 direcciones
+C 0x6F2F hacia donde sale
+C 0x6F32 la cuenta larga
+C 0x6F37 y cada veinte, va mas rapida
+C 0x6F3B lo rapida que va
+C 0x6F3E hacia donde sale
+C 0x6F44 la columna, con su fraccion
+C 0x6F47 la columna
+C 0x6F4A la velocidad de lado
+C 0x6F4D la velocidad de lado, el byte alto
+C 0x6F51 se ha movido
+C 0x6F54 la columna
+C 0x6F58 al salir por la izquierda
+C 0x6F5C el borde de la izquierda
+C 0x6F5E y el de la derecha
+C 0x6F60 la linea, con su fraccion
+C 0x6F63 la linea
+C 0x6F66 la velocidad hacia abajo
+C 0x6F69 la velocidad hacia abajo, el byte alto
+C 0x6F6D se ha movido
+C 0x6F70 la linea
+C 0x6F73 al llegar abajo
+C 0x6F78 el borde de abajo
+C 0x6F7C que dibujo ensena
+C 0x6F80 1: la interrupcion parte la pantalla
+C 0x6F85 detras del dibujo no se ve
+C 0x6F95 que dibujo ensena
+C 0x6F9A un numero al azar de 0 a 255, en A
+C 0x6F9D una de 32 direcciones
+C 0x6F9F hacia donde sale
+C 0x6FA2 lo rapida que va
+C 0x6FA9 columna 7C
+C 0x6FAD linea 60
+C 0x6FB1 cuadros hasta el cambio
+C 0x6FB5 la cuenta larga
+C 0x6FB9 que dibujo ensena
+C 0x6FBE las dieciseis fichas, a cero
+C 0x6FC9 las dieciseis fichas, a cero
+C 0x6FCB las fichas de los dados o de las estrellas
+C 0x6FCE por que sprite va
+C 0x6FD3 la ficha de una estrella, al empezar
+C 0x6FD8 un numero al azar de 0 a 255, en A
+C 0x6FDB lo rapida que sale: de 1 a 4
+C 0x6FDE lo rapida que va
+C 0x6FE1 un numero al azar de 0 a 255, en A
+C 0x6FE6 hacia donde sale
+C 0x6FEC la columna
+C 0x6FF0 la linea
+C 0x6FF4 cuadros hasta el cambio
+C 0x6FF8 la cuenta larga
+C 0x6FFC que dibujo ensena
+C 0x7000 la ficha de una estrella, al empezar
+C 0x7003 por que sprite va
+C 0x7007 dieciseis bytes de ficha
+C 0x700A 16 bytes
+C 0x700C por que sprite va
+C 0x700F la ficha siguiente
+C 0x7013 por que sprite va
+C 0x701A los colores a los que se va
+C 0x701D 32 bytes de colores
+C 0x7020 32 bytes
+C 0x7022 primero, el verde
+C 0x7024 primero, el verde
+C 0x7027 21 cambios
+C 0x7029 cambios que faltan del fundido
+C 0x702C cada cuatro cuadros
+C 0x702E cuadros hasta el cambio siguiente
+C 0x7032 1: hay colores que pasar al VDP
+C 0x7036 los colores anteriores aun no estan puestos
+C 0x7039 aun no toca
+C 0x703C aun no toca
+C 0x703E cada cuantos cuadros cambia
+C 0x7042 cambios que faltan del fundido
+C 0x7046 los colores que se estan viendo
+C 0x7049 los colores a los que se va
+C 0x704C que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+C 0x704F bit 0: el verde
+C 0x7054 bit 1: el rojo
+C 0x7059 bit 2: el azul
+C 0x7065 el que tiene que haber
+C 0x7069 y el que hay
+C 0x7080 que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+C 0x7085 1: hay colores que pasar al VDP
+C 0x708D el que tiene que haber
+C 0x7091 y el que hay
+C 0x70AF que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+C 0x70B4 1: hay colores que pasar al VDP
+C 0x70BC el que tiene que haber
+C 0x70C0 y el que hay
+C 0x70DC que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+C 0x70DF 1: hay colores que pasar al VDP
+C 0x70E5 cuatro bytes cada direccion
+C 0x70E9 la tabla, en 713D
+C 0x70F1 lo que anda hacia abajo
+C 0x70F6 lo que anda de lado
+C 0x70F9 lo rapida que va
+C 0x70FC bit 6: cinco veces mas
+C 0x710F bit 5: el doble
+C 0x7117 bit 7: ocho veces mas
+C 0x711F y los cinco de abajo, cuantas veces
+C 0x7129 la velocidad hacia abajo
+C 0x712C la velocidad hacia abajo, el byte alto
+C 0x7136 la velocidad de lado
+C 0x7139 la velocidad de lado, el byte alto
+C 0x7487 bits 7 y 5
+C 0x748B con acarreo si no hay
+C 0x7491 bit 7
+C 0x7497 el letrero que hay que buscar
+C 0x74A7 el letrero que hay que buscar: «OPLL»
+C 0x74B6 el cartucho hay que encenderlo
+C 0x74C2 que ranuras estan partidas
+C 0x74C8 bit 7: tiene subranuras
+C 0x74D3 la primera subranura
+C 0x74D6 bit 7: es una ranura partida
+C 0x74D9 ahi estaba
+C 0x74DA la segunda
+C 0x74E1 la tercera
+C 0x74E8 la cuarta
+C 0x74EF la ranura siguiente
+C 0x74F2 solo hay cuatro
+C 0x74F6 sin acarreo: no esta
+C 0x74FF lee un byte de otra ranura
+C 0x7503 0 no hay, 1 en marcha, 2 parado
+C 0x751C bit 0: hay BIOS ampliada
+C 0x7523 los dos ganchos, guardados
+C 0x7526 gancho del cuadro
+C 0x752C un `ret` en cada uno mientras pregunta
+C 0x752F gancho del cuadro
+C 0x753C en que pagina esta la pila
+C 0x754F y en que ranura
+C 0x7551 que ranuras estan partidas
+C 0x756D aparato 0A: el MSX-AUDIO
+C 0x7573 BIOS ampliada
+C 0x7578 si ha escrito algo, es que esta
+C 0x757F gancho de la interrupcion
+C 0x7583 gancho del cuadro

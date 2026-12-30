@@ -1,0 +1,95 @@
+# Que hay en cada tramo del disco 1: sector, donde empieza dentro del sector, bytes que ocupa, que es. Lo escribe tools/plano.py.
+000+000     512  programa  src/arranque1.asm: arranque del disco 1 (se ejecuta en C000)
+001+000     512  marca     principio de una FAT: F9 FF FF, y un fichero de dos trozos. El directorio no esta
+002+000     512  relleno   00
+003+000    1536  programa  src/disco.asm: lectura y grabacion de sectores (se ejecuta en C100)
+006+000     512  resto     nadie lo lee: lo mismo que desde el sector 003 del disco 1 (src/disco.asm: lectura y grabacion de sectores (se ejecuta en C100))
+007+000     512  resto     nadie lo lee: un arranque de antes. Se llama «compile2» y carga la partida, del sector 10, sin titulo
+008+000    2560  programa  src/rutinas.asm: biblioteca (se ejecuta en C800)
+00D+000     512  relleno   00
+00E+000    1024  resto     nadie lo lee: los numeros del 0 al 7, de dos en dos bytes, una y otra vez
+010+000   16384  programa  src/juego1.asm: la partida, disco 1 (se ejecuta en 4000)
+030+000    3584  resto     nadie lo lee: trozo de un dibujo comprimido, sin el principio
+037+000     512  resto     nadie lo lee: lo mismo que desde el sector 043 del disco 1 (partida: las piezas de las caras de los generales)
+038+000    4096  resto     nadie lo lee: lo mismo que desde el sector 135 del disco 1 (titulo: las letras)
+040+000     512  resto     nadie lo lee: trozo de un dibujo comprimido
+041+000    6083  dibujo    partida: las piezas de las caras de los generales; 6083 bytes que dan 14336
+04C+1C3      61  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+04D+000    8490  dibujo    partida: el marco; 8490 bytes que dan 24576
+05D+12A     214  cola      00, hasta el final del sector
+05E+000    9429  dibujo    partida: las baldosas del mapa; 9429 bytes que dan 12288
+070+0D5     299  cola      00, hasta el final del sector
+071+000    2048  mapa      partida: el mapa, un byte por casilla, por pantallas de 16 por 16; 64 filas de 32
+075+000    4901  textos    los textos comunes, y los nombres y numeros de tacticas, objetos y enemigos
+07E+125     219  cola      se lee detras, y ya no es nada
+07F+000     512  relleno   E5
+080+000   14440  dibujo    partida, lamina 0: rio, enfermedad y emboscada; 14440 bytes que dan 21504
+09C+068     408  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+09D+000   14767  dibujo    partida, lamina 1: nieve, campo de batalla y voluntarios; 14767 bytes que dan 21504
+0B9+1AF      81  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+0BA+000    2048  generales los 94 generales: nombre, lo que suman, lo que piden y su cara
+0BE+000    4669  textos    los textos de la historia
+0C7+03D     451  cola      se lee detras, y ya no es nada
+0C8+000   13020  dibujo    partida, lamina 2: langostas, Hua Tuo y edicto; 13020 bytes que dan 21504
+0E1+0DC     292  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+0E2+000   13312  programa  src/musica1.asm: motor de sonido y musica del disco 1 (se ejecuta en 0100)
+0FC+000    2048  relleno   E5
+100+000   13287  dibujo    partida: los heroes 1 y 2, cuatro gestos cada uno; 13287 bytes que dan 14336
+119+1E7      25  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+11A+000   13062  dibujo    partida: los heroes 3 y 4; 13062 bytes que dan 14336
+133+106     250  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+134+000     512  resto     nadie lo lee: trozo de un dibujo comprimido
+135+000    4630  dibujo    titulo: las letras; 4630 bytes que dan 7168
+13E+016     490  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+13F+000     512  resto     nadie lo lee: lo mismo que desde el sector 13E del disco 1 (titulo: las letras)
+140+000   11203  dibujo    ciudad: los que atienden y los monos; 11203 bytes que dan 14336
+155+1C3      61  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+156+000    8043  dibujo    ciudad: los voluntarios y los tres arboles; 8043 bytes que dan 14336
+165+16B     149  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+166+000    5120  programa  src/ciudad1.asm: la ciudad (se ejecuta en 8000)
+170+000    1536  relleno   E5
+173+000   16335  dibujo    partida, lamina 3: general sin senor, ermitano y ciruelos; 16335 bytes que dan 21504
+192+1CF      49  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+193+000    4705  dibujo    partida, lamina 4: aldeanos; 4705 bytes que dan 7168
+19C+061     415  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+19D+000   15561  dibujo    partida, lamina 5: enemigos: demonios y el esqueleto; 15561 bytes que dan 22528
+1BB+0C9     311  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+1BC+000     512  resto     nadie lo lee: lo mismo que desde el sector 19D del disco 1 (partida, lamina 5: enemigos: demonios y el esqueleto)
+1BD+000   10341  dibujo    partida, lamina 6: enemigos: hechicero, zorro y otros; 10341 bytes que dan 22528
+1D1+065     411  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+1D2+000    8585  dibujo    partida, lamina 7: enemigos: bandidos, lobo y tigre; 8585 bytes que dan 22528
+1E2+189     119  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+1E3+000   14344  dibujo    partida, lamina 8: Qingzhou, Tiemen y Sishui; 14344 bytes que dan 21504
+1FF+008     504  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+200+000   15398  dibujo    partida, lamina 9: jefes; 15398 bytes que dan 22528
+21E+026     474  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+21F+000   14747  dibujo    partida, lamina 10: Hulao y la casa de Wang Yun; 14747 bytes que dan 21504
+23B+19B     101  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+23C+000   12421  dibujo    partida, lamina 11: Luoyang ardiendo y Wang Yun; 12421 bytes que dan 21504
+254+085     379  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+255+000   13066  dibujo    partida, lamina 12: Chang'an, Dong Zhuo y sus tropas; 13066 bytes que dan 21504
+26E+10A     246  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+26F+000    9168  dibujo    partida, lamina 13: finales de Liu Bei y Cao Cao; 9168 bytes que dan 14336
+280+1D0      48  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+281+000    9283  dibujo    partida, lamina 14: finales de Sun Jian y Yuan Shao; 9283 bytes que dan 14336
+293+043     445  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+294+000   55296  relleno   E5
+300+000   16384  programa  src/titulo.asm: titulo (se ejecuta en 4000)
+320+000   15165  dibujo    titulo: los tres hermanos; 15165 bytes que dan 24576
+33D+13D     195  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+33E+000   13913  dibujo    titulo: el fuego de detras; 13913 bytes que dan 24576
+359+059     423  cola      00, hasta el final del sector
+35A+000    3072  relleno   E5
+360+000    3152  dibujo    titulo: las casillas de los menus; 3152 bytes que dan 8192
+366+050     432  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+367+000    3947  dibujo    titulo: el paisaje; 3947 bytes que dan 12288
+36E+16B     149  cola      00, hasta el final del sector
+36F+000    3783  dibujo    titulo: el cartel; 3783 bytes que dan 8192
+376+0C7     313  cola      00, hasta el final del sector
+377+000     965  dibujo    titulo: «Rune Master», para encima del cartel; 965 bytes que dan 8192
+378+1C5      59  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+379+000     449  dibujo    titulo: el rotulo de Compile; 449 bytes que dan 2048
+379+1C1      63  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+37A+000  273920  relleno   E5
+591+000    1024  partida   sitio para la partida guardada; aqui, E5: nunca se guardo nada
+593+000    6656  relleno   E5

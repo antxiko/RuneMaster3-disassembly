@@ -1,0 +1,526 @@
+# Notas de Rune Master III, disco. L nombre, C comentario, D datos
+D 0xC148 0xC156 la_fecha_89_10_13_pochi_13 La fecha: «89/10/13-pochi», 13 de octubre de 1989
+D 0xC22A 0xC22C la_direccion_que_se_le_da_al La direccion que se le da al DOS para los errores: C22C
+D 0xC69A 0xC700 lo_que_habia_en_la_memoria_al Lo que habia en la memoria al grabar: otro trozo de este mismo programa
+L 0xC100 v_avisos Con acarreo, HL = a donde ir si falla el disco; sin el, que no avise
+L 0xC103 v_lee B sectores desde HL en DE; A = unidad, 0 la de ahora
+L 0xC106 v_escribe
+L 0xC109 v_lee_en_otra_ranura Igual, y C = ranura de la memoria
+L 0xC10C v_escribe_desde_otra_ranura
+L 0xC10F v_elige_unidad
+L 0xC112 v_que_unidad
+L 0xC115 v_reinicia_el_disco
+L 0xC118 v_que_unidades_hay
+L 0xC11B v_forma_del_disco
+L 0xC11E v_sin_comprobacion
+L 0xC121 v_con_comprobacion
+L 0xC124 v_ranura_de_ahora
+L 0xC127 v_ranura_de_la_direccion
+L 0xC12A v_copia_a_otra_ranura
+L 0xC12D v_copia_desde_otra_ranura
+L 0xC130 v_nada
+L 0xC133 v_al_dos
+L 0xC136 v_apaga_el_motor
+L 0xC139 v_nada_2
+L 0xC13C v_pone_una_ranura
+L 0xC13F v_llama_a_otra_ranura IY = ranura, IX = direccion. Con ella se llama a la musica
+L 0xC142 v_sector_de_paso
+L 0xC145 v_sin_rutina Apunta a donde solo hay ceros
+L 0xC156 pone_la_ranura_2 A = ranura, H = pagina: lo que hace ENASLT, sin la BIOS
+L 0xC174 corre_dos_bits
+L 0xC179 pagina_siguiente
+L 0xC18F pone_la_ranura
+L 0xC199 llama_a_otra_ranura Lo que hace CALSLT, con la ranura en IY
+L 0xC1BC salta_a_IX
+L 0xC1BE que_ranura_hay La de la pagina donde cae A
+L 0xC1CA corre_dos_bits_2
+L 0xC1CC su_ranura
+L 0xC1E5 corre_dos_bits_2_2
+L 0xC1E7 su_subranura_2
+L 0xC1F0 ya_esta
+L 0xC1F1 vacia_las_teclas Lee teclas hasta que no quede ninguna, tres veces seguidas
+L 0xC1F4 llama_al_DOS
+L 0xC20D ha_fallado
+L 0xC22C ha_fallado_el_disco
+L 0xC24A avisa_y_reintenta
+L 0xC256 guarda_los_registros
+L 0xC26E reintenta
+L 0xC277 el_disco_otra_vez
+L 0xC289 escribe_sectores
+L 0xC2A1 un_trozo_de_escribir
+L 0xC2AB un_sector_o_dos
+L 0xC2EF lee_en_otra_ranura
+L 0xC307 un_trozo_de_leer
+L 0xC32E nada
+L 0xC32F lee_un_sector
+L 0xC339 un_sector_solo
+L 0xC34A al_sector_siguiente
+L 0xC35F apunta_a_la_vram
+L 0xC37E lee_directo
+L 0xC38B lee_sin_mirar
+L 0xC3A5 escribe_sectores_2
+L 0xC3B2 escribe_sin_mirar
+L 0xC3CD reinicia_el_disco
+L 0xC3D0 disco_nuevo
+L 0xC3DE nada_3
+L 0xC3DF elige_unidad
+L 0xC3EE que_unidad
+L 0xC3FC con_comprobacion
+L 0xC403 sin_comprobacion
+L 0xC408 comprobar_o_no
+L 0xC40E forma_del_disco
+L 0xC411 elige_la_unidad
+L 0xC41E unidad_o_la_de_ahora
+L 0xC423 la_unidad_de_ahora
+L 0xC42F pon_el_aviso_de_error
+L 0xC435 pon_el_aviso
+L 0xC47E empieza_a_reintentar
+L 0xC489 repone_las_ranuras
+L 0xC49A copia_desde_otra_ranura
+L 0xC4A7 copia_a_otra_ranura
+L 0xC4B2 copia_de_golpe
+L 0xC4DA para_el_motor
+L 0xC4E8 limpia_los_errores
+L 0xC514 un_segundo_de_espera
+L 0xC517 ranura_propia
+L 0xC51F ranura_propia_2
+L 0xC521 ranura_propia_3
+L 0xC52F la_guarda
+L 0xC541 espera_la_interrupcion
+L 0xC565 ganchos_del_juego
+L 0xC56C ganchos_del_disco
+L 0xC57C cambia_el_gancho
+L 0xC588 ranura_de_la_direccion
+L 0xC598 pagina_2
+L 0xC59C pagina_1
+L 0xC5A0 fin_de_la_copia
+L 0xC5A4 nada_4
+L 0xC5A5 busca_la_RAM En las cuatro paginas
+L 0xC5C7 ram_en_la_pagina
+L 0xC5D3 sin_partir
+L 0xC5DD corre_dos_bits_3
+L 0xC5E9 su_subranura
+L 0xC5F4 lleva_subranuras
+L 0xC608 esta_vale
+L 0xC60D ranura_sin_partir
+L 0xC614 es_RAM
+L 0xC62D prueba_a_escribir
+L 0xC62F prueba_un_byte
+L 0xC645 no_es_ram
+C 0xC100 pon el aviso de error
+C 0xC103 lee directo
+C 0xC106 escribe sectores 2
+C 0xC10C escribe sectores
+C 0xC10F elige unidad
+C 0xC112 que unidad
+C 0xC115 reinicia el disco
+C 0xC118 nada 3
+C 0xC11B forma del disco
+C 0xC11E sin comprobacion
+C 0xC121 con comprobacion
+C 0xC124 la de la pagina donde cae A
+C 0xC127 ranura de la direccion
+C 0xC12A copia a otra ranura
+C 0xC12D copia desde otra ranura
+C 0xC130 nada 4
+C 0xC133 lee teclas hasta que no quede ninguna, tres veces seguidas
+C 0xC136 para el motor
+C 0xC139 nada
+C 0xC13C A = ranura, H = pagina: lo que hace ENASLT, sin la BIOS
+C 0xC13F lo que hace CALSLT, con la ranura en IY
+C 0xC142 en las cuatro paginas
+C 0xC145 a dice la unidad
+C 0xC159 sin interrupciones mientras cambian las ranuras
+C 0xC15C los dos bits de abajo de la ranura: la ranura
+C 0xC15D la pagina, de la direccion que venga en H
+C 0xC15F la ranura, aqui
+C 0xC160 los dos siguientes: la subranura
+C 0xC161 entre 4
+C 0xC163 y la subranura
+C 0xC166 la pagina, de los dos bits altos de la direccion
+C 0xC169 los dos bits de abajo
+C 0xC16D la mascara de los dos bits de esa pagina
+C 0xC16F donde guarda la BIOS las subranuras
+C 0xC172 empieza a contar por la mascara
+C 0xC174 una pagina mas: dos bits mas alla
+C 0xC179 y el siguiente, hasta que no quede ninguno
+C 0xC17C quita la que hubiera en esa pagina
+C 0xC17E no esta partida en cuatro
+C 0xC182 la copia de la subranura elegida
+C 0xC186 el registro de subranuras se lee al reves
+C 0xC189 el registro de subranuras se lee al reves
+C 0xC18C las subranuras
+C 0xC18F las ranuras de ahora
+C 0xC191 lo mismo en el registro de ranuras
+C 0xC192 y las ranuras
+C 0xC193 cambia las ranuras
+C 0xC199 los otros registros
+C 0xC19A los otros registros
+C 0xC19B los registros del que llama, en los otros
+C 0xC1A0 la de la pagina donde cae A
+C 0xC1A3 la guarda para despues
+C 0xC1AA A = ranura, H = pagina: lo que hace ENASLT, sin la BIOS
+C 0xC1AD los otros registros
+C 0xC1AE los otros registros
+C 0xC1AF la rutina
+C 0xC1B2 los otros registros
+C 0xC1B3 los otros registros
+C 0xC1B6 y se repone la pagina
+C 0xC1B9 los otros registros
+C 0xC1BA los otros registros
+C 0xC1BC salta ahi
+C 0xC1BE los dos bits altos dicen la pagina
+C 0xC1C0 los dos bits de abajo
+C 0xC1C3 sin que se cuele una interrupcion en medio
+C 0xC1C4 las ranuras de ahora
+C 0xC1CA a su sitio
+C 0xC1CB la pagina, a los bits de abajo
+C 0xC1CC corre la pagina que toca
+C 0xC1CE la ranura
+C 0xC1D3 las ranuras, si llevan otras dentro
+C 0xC1D6 a la entrada que toca
+C 0xC1D8 bit 7: lleva subranuras
+C 0xC1DB no tiene subranuras
+C 0xC1DD cuatro mas alla, lo que hay en ellas
+C 0xC1DE cuatro mas alla estan las subranuras
+C 0xC1E5 a su sitio
+C 0xC1E6 la pagina, a los bits de abajo
+C 0xC1E7 corre hasta la pagina que toca
+C 0xC1E9 los dos bits de abajo
+C 0xC1EB a su sitio en el byte
+C 0xC1ED bit 7: con subranura
+C 0xC1EF avisa de que hay subranura
+C 0xC1F1 guarda los registros
+C 0xC1F6 si ha habido error
+C 0xC1F9 los ganchos de la interrupcion que quiere el disco
+C 0xC1FD el DOS
+C 0xC201 si ha habido error
+C 0xC204 el salto de error lo habra cambiado
+C 0xC205 ha saltado el error critico
+C 0xC207 y los del juego
+C 0xC20B Z: ha ido bien
+C 0xC20D sus ranuras
+C 0xC210 ganchos del juego
+C 0xC213 gancho del programa
+C 0xC216 guardado: la pila
+C 0xC21A guardado: A
+C 0xC21D guardado: BC
+C 0xC221 guardado: DE
+C 0xC225 guardado: HL
+C 0xC228 C: ha fallado
+C 0xC22F viene del DOS: C dice que error es
+C 0xC234 ya se habia fallado
+C 0xC238 que error ha dado
+C 0xC239 sin el bit de lectura o escritura
+C 0xC23B 1: protegido
+C 0xC23D 0: protegido
+C 0xC240 2: no esta el disco
+C 0xC242 que clase de error, de 1 a 4
+C 0xC245 de ahi en adelante, los datos
+C 0xC249 80 o mas: la tabla del disco
+C 0xC24C el aviso del programa
+C 0xC252 que lo vuelva a intentar
+C 0xC256 guardado: A
+C 0xC259 guardado: BC
+C 0xC25D guardado: DE
+C 0xC261 guardado: HL
+C 0xC264 la direccion a la que volver
+C 0xC265 guardado: la pila
+C 0xC26A guardado: HL
+C 0xC26E los otros registros
+C 0xC26F si ha habido error
+C 0xC273 la vez anterior fallo
+C 0xC275 los otros registros
+C 0xC277 los otros registros
+C 0xC27C olvida el disco que habia
+C 0xC27F sigue el mismo trabajo, con el dato siguiente
+C 0xC281 y mira como es el que hay ahora
+C 0xC289 guarda los registros
+C 0xC28C reintenta
+C 0xC28F la unidad de disco
+C 0xC293 cuantos sectores quedan
+C 0xC297 en que ranura se deja
+C 0xC29A donde se deja
+C 0xC29D el sector siguiente
+C 0xC2A1 de uno en uno
+C 0xC2A3 cuantos quedan
+C 0xC2A8 queda alguno
+C 0xC2AB cuantos se leen de una vez
+C 0xC2B3 el sector pasa por aqui: el disco no ve todas las ranuras
+C 0xC2B6 donde se deja
+C 0xC2B9 en que ranura se deja
+C 0xC2BC copia desde otra ranura
+C 0xC2BF donde se deja
+C 0xC2C2 cuantos sectores quedan
+C 0xC2C6 el sector siguiente
+C 0xC2CD la unidad de disco
+C 0xC2D0 escribe directo sin guardar
+C 0xC2D3 el siguiente
+C 0xC2D6 cuantos se leen de una vez
+C 0xC2DC a la entrada que toca
+C 0xC2DD el sector siguiente
+C 0xC2E0 cuantos sectores quedan
+C 0xC2E3 uno menos
+C 0xC2E4 cuantos sectores quedan
+C 0xC2E7 quedan
+C 0xC2EB limpia los errores
+C 0xC2EF reintenta
+C 0xC2F2 una operacion mas
+C 0xC2F5 la unidad de disco
+C 0xC2F9 cuantos sectores quedan
+C 0xC2FD en que ranura se deja
+C 0xC300 donde se deja
+C 0xC304 el sector siguiente
+C 0xC307 a su propia memoria
+C 0xC30A lo mismo al leer
+C 0xC30E 512 bytes por sector
+C 0xC315 donde se deja
+C 0xC319 en que ranura se deja
+C 0xC31C y de ahi a donde sea
+C 0xC31F donde se deja
+C 0xC323 al sector siguiente
+C 0xC326 quedan
+C 0xC32A limpia los errores
+C 0xC32F de uno en uno
+C 0xC331 cuantos quedan
+C 0xC336 queda alguno
+C 0xC339 cuantos se leen de una vez
+C 0xC340 el sector siguiente
+C 0xC343 la unidad de disco
+C 0xC346 lee directo sin guardar
+C 0xC34A por que sector iba
+C 0xC354 el sector siguiente
+C 0xC357 cuantos sectores quedan
+C 0xC35A cuantos faltan
+C 0xC35B cuantos sectores quedan
+C 0xC363 bits 0 a 6 en el primer byte
+C 0xC365 y para escribir
+C 0xC367 los tres de arriba, a R#14
+C 0xC371 registro 14
+C 0xC37A el byte alto, para escribir
+C 0xC37E guarda los registros
+C 0xC381 reintenta
+C 0xC384 el motor, en marcha
+C 0xC387 pone los ganchos y para lo que haga falta
+C 0xC38B la unidad de disco
+C 0xC390 adonde
+C 0xC392 llama y mira el error
+C 0xC397 la unidad de disco
+C 0xC39A unidad o la de ahora
+C 0xC39D L es la unidad
+C 0xC39E funcion 2F: leer
+C 0xC3A0 llama y mira el error
+C 0xC3A3 NC: bien
+C 0xC3A5 guarda los registros
+C 0xC3A8 reintenta
+C 0xC3AB escribe sin mirar
+C 0xC3AE limpia los errores
+C 0xC3B2 la unidad de disco
+C 0xC3B5 HL y DE al reves que al leer
+C 0xC3B8 funcion 1A: de donde
+C 0xC3BA llama y mira el error
+C 0xC3BF la unidad de disco
+C 0xC3C2 unidad o la de ahora
+C 0xC3C5 L es la unidad
+C 0xC3C6 funcion 30: escribir
+C 0xC3C8 llama y mira el error
+C 0xC3CB Z: ha ido bien
+C 0xC3CD guarda los registros
+C 0xC3D0 el disco puede ser otro
+C 0xC3D2 llama y mira el error
+C 0xC3D8 funcion 1A: a donde se lee
+C 0xC3DA llama y mira el error
+C 0xC3DF guarda los registros
+C 0xC3E2 la unidad de disco
+C 0xC3E5 el DOS cuenta desde 0
+C 0xC3E7 funcion 0E: elige unidad
+C 0xC3E9 llama y mira el error
+C 0xC3EE guarda los registros
+C 0xC3F1 funcion 19: cual es
+C 0xC3F3 llama y mira el error
+C 0xC3F6 de 1 en adelante, que 0 es la de ahora
+C 0xC3F7 la unidad de disco
+C 0xC3FC guarda los registros
+C 0xC3FF con comprobacion
+C 0xC403 guarda los registros
+C 0xC406 sin ella
+C 0xC408 funcion 2E: si se comprueba lo escrito
+C 0xC40A llama y mira el error
+C 0xC40E guarda los registros
+C 0xC411 la unidad de disco
+C 0xC414 la unidad
+C 0xC415 FF si no se ha podido
+C 0xC417 llama y mira el error
+C 0xC41A FF: no hay tal unidad
+C 0xC41C C: mal
+C 0xC41E cero: la de ahora
+C 0xC421 el DOS cuenta desde 0
+C 0xC426 funcion 19: cual es
+C 0xC428 llama y mira el error
+C 0xC42C sigue el mismo trabajo, con el dato siguiente
+C 0xC42F un RET, si no hay que avisar
+C 0xC433 o un JP, si si
+C 0xC435 el salto al aviso de cambio de disco
+C 0xC438 adonde salta ese aviso
+C 0xC43B donde guarda el DOS la direccion de los errores
+C 0xC43E sin que se cuele una interrupcion en medio
+C 0xC444 unidad de disco
+C 0xC447 la primera vez se buscan las ranuras
+C 0xC448 ranura que se prueba es 0: por otro lado
+C 0xC44A guardado: DE
+C 0xC44E la rutina de error, a la suya
+C 0xC452 y busca donde hay RAM
+C 0xC456 unidad de disco
+C 0xC459 si la ranura esta partida
+C 0xC45F donde esta la RAM que se ve en la pagina 1
+C 0xC465 guarda los ganchos que pusieron las ROM
+C 0xC46B 5 bytes
+C 0xC46E 5 bytes
+C 0xC470 si la ranura esta partida
+C 0xC475 la BIOS, otra vez en la pagina 0
+C 0xC478 donde guarda la BIOS los puertos del VDP
+C 0xC47E bits 0 y 1: parar el motor y esperar
+C 0xC486 si ha habido error
+C 0xC48E la BIOS, en la pagina 0
+C 0xC496 y la memoria, en la 1
+C 0xC499 sigue el mismo trabajo, con el dato siguiente
+C 0xC49A IY, la ficha
+C 0xC49B la ranura en la que se deja
+C 0xC49D FF: la de la RAM
+C 0xC49F FF: donde este la RAM
+C 0xC4A2 ranura de la direccion
+C 0xC4A5 sigue el mismo trabajo, con el dato siguiente
+C 0xC4AA FF: la de la RAM
+C 0xC4AF ranura de la direccion
+C 0xC4B3 los registros que quiere `ldir`
+C 0xC4BA la pagina de donde sale
+C 0xC4BB la que hay puesta en esa pagina
+C 0xC4BE ranura de la musica
+C 0xC4C4 pone la otra
+C 0xC4C8 los otros registros
+C 0xC4CC y copia
+C 0xC4D0 los otros registros
+C 0xC4D1 ranura de la musica
+C 0xC4D4 A = ranura, H = pagina: lo que hace ENASLT, sin la BIOS
+C 0xC4E1 limpia los errores
+C 0xC4F0 ganchos del disco
+C 0xC4F4 bit 0: parar el motor con la ROM del disco
+C 0xC4FE lo que hace CALSLT, con la ranura en IY
+C 0xC502 bit 1
+C 0xC504 un segundo de espera
+C 0xC508 bit 2
+C 0xC509 ranura propia 2
+C 0xC50C y al salir, los del juego
+C 0xC514 espera un segundo antes de apagar el motor
+C 0xC516 sesenta cuadros
+C 0xC519 espera la interrupcion
+C 0xC51C un cuadro
+C 0xC51F 240 vueltas del reloj del disco
+C 0xC522 la guarda
+C 0xC52C y el siguiente, hasta que no quede ninguno
+C 0xC533 el puerto de los registros: el de datos mas uno
+C 0xC536 copia del registro 1 del VDP
+C 0xC539 sin interrupcion de cuadro mientras se espera
+C 0xC53B sin que se cuele una interrupcion en medio
+C 0xC545 el puerto de los registros: el de datos mas uno
+C 0xC546 registro 1
+C 0xC548 la copia de R#1
+C 0xC54B con interrupcion de cuadro
+C 0xC54D sin que se cuele una interrupcion en medio
+C 0xC552 la copia de R#1
+C 0xC555 la copia de R#0
+C 0xC55A copia del registro 0
+C 0xC55F registro 0: modo de pantalla
+C 0xC563 ya puede haber interrupciones
+C 0xC565 los otros registros
+C 0xC566 los otros registros
+C 0xC56A el del programa
+C 0xC56C los otros registros
+C 0xC56D guarda los del juego
+C 0xC56E H.KEYI, el gancho de la interrupcion
+C 0xC574 cinco bytes
+C 0xC577 8 bytes
+C 0xC57C gancho de la interrupcion
+C 0xC57F cinco bytes
+C 0xC582 sin que se cuele una interrupcion en medio
+C 0xC583 copia 5 bytes
+C 0xC585 sin tocar ningun registro
+C 0xC586 los otros registros
+C 0xC588 pagina 0
+C 0xC58A pagina 0
+C 0xC58C pagina 1
+C 0xC58E pagina 1
+C 0xC590 pagina 2
+C 0xC592 pagina 2
+C 0xC594 la ranura de la pagina 3
+C 0xC598 la ranura de la pagina 2
+C 0xC59C donde esta la RAM que se ve en la pagina 1
+C 0xC5A0 donde esta la RAM que se ve en la pagina 0
+C 0xC5A7 ram en la pagina
+C 0xC5AA donde esta la RAM que se ve en la pagina 0
+C 0xC5AF ram en la pagina
+C 0xC5B2 donde esta la RAM que se ve en la pagina 1
+C 0xC5B5 las otras dos ya las puso el DOS
+C 0xC5B7 la de la pagina donde cae A
+C 0xC5BA la ranura de la pagina 2
+C 0xC5BF la de la pagina donde cae A
+C 0xC5C2 la ranura de la pagina 3
+C 0xC5C5 sin carry: las cuatro
+C 0xC5C7 ranura de la musica
+C 0xC5CA la de ahora, para volver a ponerla
+C 0xC5CD se guarda la ranura que habia
+C 0xC5CE de la 3-3 hacia atras
+C 0xC5D0 unidad de disco
+C 0xC5D3 lleva subranuras
+C 0xC5D8 se puede escribir?
+C 0xC5DD unidad de disco
+C 0xC5E0 la siguiente
+C 0xC5E2 la ranura anterior
+C 0xC5E3 unidad de disco
+C 0xC5E6 sin partir
+C 0xC5EA unidad de disco
+C 0xC5ED A = ranura, H = pagina: lo que hace ENASLT, sin la BIOS
+C 0xC5F0 unidad de disco
+C 0xC5F3 la ranura encontrada
+C 0xC5F4 unidad de disco
+C 0xC5F8 la ranura
+C 0xC5FD las ranuras, si llevan otras dentro
+C 0xC600 a la entrada que toca
+C 0xC601 el bit 7 dice si esta partida
+C 0xC602 no lleva subranuras
+C 0xC606 bit 7: si
+C 0xC608 unidad de disco
+C 0xC60E solo existe la subranura 0
+C 0xC610 la 0 vale siempre
+C 0xC612 las demas no existen
+C 0xC614 unidad de disco
+C 0xC617 la pone un momento
+C 0xC61A unidad de disco
+C 0xC61D A = ranura, H = pagina: lo que hace ENASLT, sin la BIOS
+C 0xC620 las letras AB son de un cartucho
+C 0xC622 AB: es un cartucho, ni tocarlo
+C 0xC62D a saltos de 4 KB
+C 0xC630 lo escribe del reves
+C 0xC633 y se deja como estaba
+C 0xC635 sigue el mismo trabajo, con el dato siguiente
+C 0xC636 ha cambiado?
+C 0xC637 no cambia: no es RAM
+C 0xC63E 4 KB mas alla
+C 0xC641 y el siguiente, hasta que no quede ninguno
+C 0xC643 NC: si lo es
+C 0xC645 C: no
+C 0xC647 lo que sigue sobra: es un trozo repetido de mas arriba, al grabar los sectores
+C 0xC64A guardado: DE
+C 0xC64E la rutina de error
+C 0xC652 en las cuatro paginas
+C 0xC659 la ranura de la BIOS
+C 0xC65F la ranura de la RAM de la pagina 1
+C 0xC665 el gancho de la interrupcion, guardado
+C 0xC66B 5 bytes
+C 0xC66E 5 bytes
+C 0xC670 la ranura de la BIOS
+C 0xC678 puerto del VDP para leer
+C 0xC684 marca de que hay error por mirar
+C 0xC686 si ha habido error
+C 0xC689 las ranuras, como estaban
+C 0xC68E sigue el mismo trabajo, con el dato siguiente

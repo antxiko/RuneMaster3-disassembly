@@ -1,0 +1,8 @@
+0x4000
+!tabla 0x4C12 3   # segun la era: 0x4C08
+0x47BE   # rutinas de despues de cargar: 0x47B6
+0x47C6
+0x48A2
+0x48A8
+0x5CFD   # interrupcion: la pone 0x4020 en 0038
+0x4665  # se copia a 8000 y se ejecuta alli

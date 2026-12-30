@@ -1,0 +1,15 @@
+titulo|53B6|Elige la historia.|Choose a scenario.
+titulo|53C7|Mete el DISCO 1.|Please insert DISK 1.
+titulo|53D9|Mete el DISCO 2.|Please insert DISK 2.
+titulo|53EB|Mete el DISCO 3.|Please insert DISK 3.
+juego1|6A16|¿Guardas la partida?|SAVE the game?
+juego1|6A21|Quita la protección contra escritura y aprieta la barra.|Remove the write protection and press the space bar.
+juego1|6A45|Mete el DISCO 1 y aprieta la barra.|Insert DISK 1 and press the space bar.
+juego1|64A5|¡Los soldados se han curado!|The soldiers' illness is cured!
+juego1|6589|Atajo / Rito de las Siete Estrellas|Shortcut / Rite of the Seven Stars
+juego1|6625|¡Aparece [rival]!|[other] appears!
+juego1|6462|NAME|NAME
+juego1|6B3E|Vacío|Empty
+aviso2|43CA|Esto es el DISCO 2.|This is DISK 2.
+aviso2|43D8|Mete el DISCO 1 y reinicia.|Insert DISK 1 and reset.
+aviso3|43B9|Esto es el DISCO 3.|This is DISK 3.

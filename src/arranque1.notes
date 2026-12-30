@@ -1,0 +1,49 @@
+# Notas de Rune Master III, arranque1. L nombre, C comentario, D datos
+D 0xC000 0xC01E el_nombre_del_disco_r31_y_lo El nombre del disco, «r31», y lo que el DOS espera en el primer sector: 720 KB, 9 sectores por pista, dos caras
+D 0xC099 0xC09B la_direccion_que_se_le_da_al La direccion que se le da al DOS para los errores: C09B
+D 0xC0CB 0xC0F5 boot_error_y_que_se_meta_el «boot error», y que se meta el disco y se apriete una tecla
+D 0xC0F5 0xC200 lo_que_habia_en_la_memoria_el Lo que habia en la memoria: el resto de un sector de arranque para un 8086. Nadie lo lee
+L 0xC01E arranca El DOS lo carga en C000 y entra aqui dos veces: la primera, sin acarreo, se va
+L 0xC086 apaga_el_barrido
+L 0xC09B error_de_disco Escribe el numero del error, espera una tecla y vuelve a empezar
+L 0xC0B5 numero_en_hexadecimal
+L 0xC0BE una_cifra
+C 0xC022 donde guarda el DOS la direccion de los errores de disco
+C 0xC02A los errores, a C09B
+C 0xC02F la pila que deja el DOS
+C 0xC033 funcion 0D: olvida lo leido
+C 0xC035 el DOS: funcion C
+C 0xC03A funcion 1B: como es el disco
+C 0xC03C el DOS: funcion C
+C 0xC042 funcion 1A: donde se lee
+C 0xC044 el DOS: funcion C
+C 0xC047 funcion 19: que unidad es
+C 0xC049 el DOS: funcion C
+C 0xC052 funcion 2F: lee sectores
+C 0xC054 el DOS: funcion C
+C 0xC057 que busque la RAM
+C 0xC05D a donde ir si falla la lectura
+C 0xC060 pone el aviso de errores
+C 0xC063 sin interrupcion de cuadro
+C 0xC066 sector 8
+C 0xC069 la biblioteca, a C800
+C 0xC06C cinco sectores
+C 0xC06F la unidad de ahora
+C 0xC072 sector 300
+C 0xC07C lee sectores en la ranura que diga C
+C 0xC080 pone o quita el aviso de errores del disco
+C 0xC086 copia del registro 1 del VDP
+C 0xC089 bit 5: la interrupcion de cuadro
+C 0xC08C puerto de escritura del VDP
+C 0xC093 registro 1
+C 0xC09B aqui el DOS pone la direccion de su rutina de errores
+C 0xC09F el numero, dentro del texto
+C 0xC0A5 «boot error», y que se meta el disco y se apriete una tecla
+C 0xC0A8 funcion 09: escribe un texto
+C 0xC0AA el DOS: funcion C
+C 0xC0AD funcion 07: espera una tecla
+C 0xC0AF el DOS: funcion C
+C 0xC0B6 los cuatro bits de arriba
+C 0xC0BD y los de abajo
+C 0xC0C4 de la A a la F
+C 0xC0C6 la letra

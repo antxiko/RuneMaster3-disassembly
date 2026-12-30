@@ -1,0 +1,625 @@
+# Notas de Rune Master III, rutinas. L nombre, C comentario, D datos
+D 0xCF37 0xCF38 la_musica_que_suena La musica que suena
+D 0xCF38 0xCF48 que_mitad_de_la_vram Que mitad de la VRAM
+D 0xCF48 0xCF49 lo_que_esta_apretado Lo que esta apretado
+D 0xCF49 0xCF4A lo_que_se_acaba_de_apretar Lo que se acaba de apretar
+D 0xCF4A 0xCF4B lo_que_estaba_apretado_en_el_cuadro Lo que estaba apretado en el cuadro anterior
+D 0xCF4B 0xCF4D los_colores_a_los_que_hay_que Los colores a los que hay que llegar
+D 0xCF4D 0xCF4E 1_hay_colores_que_pasar_al_vdp 1: hay colores que pasar al VDP
+D 0xCF4E 0xCF4F que_color_toca_en_el_fundido_1 Que color toca en el fundido: 1 verde, 2 rojo, 4 azul
+D 0xCF4F 0xCF50 cambios_que_faltan_del_fundido Cambios que faltan del fundido
+D 0xCF50 0xCF51 cuadros_hasta_el_cambio_siguiente Cuadros hasta el cambio siguiente
+D 0xCF51 0xCF52 las_dos_cuentas_del_fundido Las dos cuentas del fundido
+D 0xCF52 0xCF53 pasos_que_faltan_del_fundido Pasos que faltan del fundido
+D 0xCF53 0xCF54 cuenta_de_cuadros Cuenta de cuadros
+D 0xCF54 0xCF55 la_interrupcion_la_pone_a_0 La interrupcion la pone a 0
+D 0xCF55 0xCF56 1_sin_animaciones_f2 1: sin animaciones (F2)
+D 0xCF56 0xCF57 como_estaba_la_f2 Como estaba la F2
+D 0xCF57 0xCF59 columnas_y_filas_que_faltan_de_la Columnas y filas que faltan de la ventana
+D 0xCF59 0xCF5B por_que_casilla_va Por que casilla va
+D 0xCF5B 0xCF5D la_esquina_de_la_ventana La esquina de la ventana
+D 0xCF5D 0xCF5F el_centro_de_la_ventana El centro de la ventana
+D 0xCF5F 0xCF61 la_orden_que_pinta_una_baldosa La orden que pinta una baldosa
+D 0xCF61 0xCF63 la_linea_de_la_baldosa_en_su La linea de la baldosa en su lamina
+D 0xCF63 0xCF65 la_columna_donde_va La columna donde va
+D 0xCF65 0xCF6E la_linea_donde_va La linea donde va
+D 0xCF6E 0xCF70 la_orden_de_la_cortina La orden de la cortina
+D 0xCF70 0xCF74 la_linea_de_donde_sale La linea de donde sale
+D 0xCF74 0xCF78 la_linea_a_donde_va La linea a donde va
+D 0xCF78 0xCF7C cuanto_coge_la_cortina Cuanto coge la cortina
+D 0xCF7C 0xCF7D la_columna_de_la_cortina La columna de la cortina
+D 0xCF7D 0xCF7E la_linea_de_arriba_de_la_cortina La linea de arriba de la cortina
+D 0xCF7E 0xCF7F la_linea_de_abajo_de_la_cortina La linea de abajo de la cortina
+D 0xCF7F 0xCF81 por_donde_va_el_texto Por donde va el texto
+D 0xCF81 0xCF83 por_donde_seguira_el_texto Por donde seguira el texto
+D 0xCF83 0xCF84 la_columna_de_la_letra_anterior La columna de la letra anterior
+D 0xCF84 0xCF85 la_linea_de_la_letra_anterior La linea de la letra anterior
+D 0xCF85 0xCF87 la_orden_que_pinta_una_letra_su La orden que pinta una letra: su columna en la lamina
+D 0xCF87 0xCF89 su_linea_en_la_lamina Su linea en la lamina
+D 0xCF89 0xCF8B la_columna_donde_va_CF89 La columna donde va
+D 0xCF8B 0xCF8C la_linea_donde_va_CF8B La linea donde va
+D 0xCF8C 0xCF93 en_que_pagina En que pagina
+D 0xCF93 0xCF94 como_se_pinta_tapando_o_sin_tapar Como se pinta: tapando o sin tapar
+D 0xCF94 0xCF9A la_orden_que_borra_el_cuadro_de La orden que borra el cuadro de texto
+D 0xCF9A 0xCF9E la_linea_del_cuadro La linea del cuadro
+D 0xCF9E 0xCFA3 el_alto_del_cuadro El alto del cuadro
+D 0xCFA3 0xCFA4 bit_0_el_texto_no_tiene_margen Bit 0: el texto no tiene margen derecho
+D 0xCFA4 0xCFA5 el_margen_izquierdo El margen izquierdo
+D 0xCFA5 0xCFA7 el_nombre_del_objeto El nombre del objeto
+D 0xCFA7 0xCFA9 el_nombre_de_la_tactica El nombre de la tactica
+D 0xCFA9 0xCFAB que_hace_el_ordenador_ante_un_si Que hace el ordenador ante un si o no
+D 0xCFAB 0xCFAC la_columna_donde_se_ha_escrito_el La columna donde se ha escrito el numero
+D 0xCFAC 0xCFAE la_semilla_del_azar La semilla del azar
+D 0xCFAE 0xCFB0 el_sector_que_se_lee El sector que se lee
+D 0xCFB0 0xCFB1 cuantos_sectores Cuantos sectores
+D 0xCFB1 0xCFB2 la_respuesta_0_si_1_no La respuesta: 0 si, 1 no
+D 0xCFB2 0xCFB5 la_flecha_del_si La flecha del SI
+D 0xCFB5 0xCFBA la_flecha_del_no La flecha del NO
+D 0xCFBA 0xCFBB que_heroe_juega Que heroe juega
+D 0xCFBB 0xCFBD el_nombre_del_otro El nombre del otro
+D 0xCFBD 0xCFBF los_nombres_de_los_cuatro_heroes Los nombres de los cuatro heroes
+D 0xCFBF 0xCFC2 las_cifras_del_numero Las cifras del numero
+D 0xCFC2 0xD000 lo_que_habia_en_la_memoria_al Lo que habia en la memoria al grabar: un trozo de este mismo programa
+D 0xD000 0xD0C0 lo_que_habia_en_la_memoria_al_D000 Lo que habia en la memoria al grabar: ceros. Al arrancar, aqui van las fichas
+D 0xD0C0 0xD0C1 la_ficha_del_que_juega_su_turno La ficha del que juega: su turno, de 1 a 4
+D 0xD0C1 0xD0C2 que_heroe_es Que heroe es
+D 0xD0C2 0xD0C3 sus_hombres Sus hombres
+D 0xD0C3 0xD0C4 sus_mp Sus MP
+D 0xD0C4 0xD0C5 su_ataque Su ataque
+D 0xD0C5 0xD0C6 su_df Su DF
+D 0xD0C6 0xD0C7 su_virtud Su virtud
+D 0xD0C7 0xD0C8 su_inteligencia Su inteligencia
+D 0xD0C8 0xD0C9 su_fuerza Su fuerza
+D 0xD0C9 0xD0CA su_fama Su fama
+D 0xD0CA 0xD0CC su_dinero Su dinero
+D 0xD0CC 0xD0D1 sus_cinco_generales Sus cinco generales
+D 0xD0D1 0xD0D2 su_arma Su arma
+D 0xD0D2 0xD0D8 sus_siete_objetos Sus siete objetos
+D 0xD0D8 0xD0D9 el_ultimo_de_sus_objetos El ultimo de sus objetos
+D 0xD0D9 0xD0DB en_que_casilla_esta En que casilla esta
+D 0xD0DB 0xD0DC hacia_donde_va Hacia donde va
+D 0xD0DC 0xD0DD los_hombres_que_puede_llevar Los hombres que puede llevar
+D 0xD0DD 0xD0DE los_mp_que_puede_llevar Los MP que puede llevar
+D 0xD0DE 0xD0DF los_dados_de_su_ataque Los dados de su ataque
+D 0xD0DF 0xD0E0 los_puntos_fijos_de_su_ataque Los puntos fijos de su ataque
+D 0xD0E0 0xD0E1 turnos_que_descansa_y_lo_que_gana Turnos que descansa, y lo que gana
+D 0xD0E1 0xD0E2 que_cualidad_gana Que cualidad gana
+D 0xD0E2 0xD0E3 sus_avisos_0_retenido_1_enfermo_2 Sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+D 0xD0E3 0xD0E5 la_rutina_que_lo_retiene La rutina que lo retiene
+D 0xD0E5 0xD0E6 los_hombres_que_le_costara_la_emboscad Los hombres que le costara la emboscada
+D 0xD0E6 0xD0E7 cuantos_generales_tiene Cuantos generales tiene
+D 0xD0E7 0xD0E8 lo_que_suma_su_arma Lo que suma su arma
+D 0xD0E8 0xD0EA la_ultima_ciudad_en_la_que_ha La ultima ciudad en la que ha estado
+D 0xD0EA 0xD0EB por_donde_llego_a_ella Por donde llego a ella
+D 0xD0EB 0xD0EC combates_ganados_de_tres_en_tres Combates ganados, de tres en tres
+D 0xD0EC 0xD0EF cuantas_veces_ha_ido_a_la_cabana Cuantas veces ha ido a la cabana de Kongming
+D 0xD0EF 0xD0F0 lo_de_antes_de_las_personas_que Lo de antes de las personas que juegan
+D 0xD0F0 0xD0F1 cuantas_personas_juegan Cuantas personas juegan
+D 0xD0F1 0xD0F2 a_quien_le_toca_de_1_a A quien le toca, de 1 a 4
+D 0xD0F2 0xD106 los_generales_que_ya_estan_con_alguien Los generales que ya estan con alguien
+D 0xD106 0xD108 que_dia_es Que dia es
+D 0xD108 0xD109 lo_que_se_guarda_de_las_casillas Lo que se guarda de las casillas
+D 0xD109 0xD200 las_casillas_de_sucesos_para_guardarla Las casillas de sucesos, para guardarlas
+L 0xC800 v_apaga_el_barrido Quita la interrupcion de cuadro en R#1
+L 0xC803 v_enciende_el_barrido La vuelve a poner
+L 0xC806 v_orden Da al VDP la orden de 15 bytes de HL
+L 0xC809 v_espera_orden Espera a que el VDP acabe la orden
+L 0xC80C v_lee_sectores B sectores desde el HL, a 8000
+L 0xC80F v_borra_el_cuadro Limpia el cuadro de texto
+L 0xC812 v_a_la_vram BC bytes de HL a la VRAM, DE; primera mitad
+L 0xC815 v_a_la_vram_alta Igual, a la segunda mitad (10000 en adelante)
+L 0xC818 v_de_la_vram BC bytes de la VRAM a la memoria
+L 0xC81B v_de_la_vram_alta Igual, desde la segunda mitad
+L 0xC81E v_apunta_para_leer Prepara la VRAM para leer desde HL
+L 0xC821 v_suelta Descomprime HL en la VRAM, DE; primera mitad
+L 0xC824 v_suelta_alta Descomprime en la segunda mitad
+L 0xC827 v_apunta_para_escribir Prepara la VRAM para escribir desde HL
+L 0xC82A v_mira_los_mandos Deja en CF48 lo apretado y en CF49 lo recien apretado
+L 0xC82D v_funde_a_negro Baja los colores de HL hasta el negro
+L 0xC830 v_sube_los_colores Sube los colores desde lo que haya hasta los de HL
+L 0xC833 v_pone_colores Pone de golpe los 32 bytes de colores de HL
+L 0xC836 v_colores_al_vdp Pasa al VDP los colores de D670
+L 0xC839 v_espera_cuadros Espera: A vale 256 menos los cuadros
+L 0xC83C v_pinta_la_ventana Pinta las 7 por 7 baldosas de D6B0
+L 0xC83F v_lee_la_ventana Trae del mapa las 7 por 7 casillas de alrededor de HL
+L 0xC842 v_divide_corto L entre H: queda el cociente en L y el resto en H
+L 0xC845 v_divide HL entre DE: cociente en HL, resto en DE
+L 0xC848 v_multiplica HL por DE
+L 0xC84B v_multiplica_corto A por L, en DE
+L 0xC84E v_azar Un numero al azar de 0 a 255, en A
+L 0xC851 v_escribe Escribe el texto de HL en el cuadro
+L 0xC854 v_escribe_en Escribe el texto de HL en la columna E y la linea D
+L 0xC857 v_cortina_de_lado Pasa la ventana de la derecha, columna a columna
+L 0xC85A v_cortina Pasa el dibujo que hay preparado a la ventana grande
+L 0xC85D v_ram_en_la_pagina_0 Pone la RAM donde esta la BIOS
+L 0xC860 v_bios_en_la_pagina_0 Vuelve a poner la BIOS
+L 0xC863 v_contesta Da por contestado el si o no
+L 0xC866 v_de_la_lista HL = la entrada A de la lista de direcciones DE
+L 0xC869 v_salta_a_hl Para llamar a la rutina que diga HL
+L 0xC86C v_es_el_ordenador Con acarreo si el que juega ahora lo lleva el ordenador
+L 0xC86F v_pausa_del_ordenador Los 30 cuadros que el ordenador espera antes de contestar
+L 0xC872 v_suena Toca lo que diga A y, si es musica, la apunta
+L 0xC875 salta_a_hl Se llama aqui para saltar a donde diga HL
+L 0xC876 suena Toca lo que diga A y, si es musica, la apunta en CF37
+L 0xC883 lee_sectores B sectores desde el HL, a 8000. Si falla, insiste
+L 0xC8A0 apaga_el_barrido
+L 0xC8A7 enciende_el_barrido
+L 0xC8AE escribe_r1
+L 0xC8BF escribe_r8 Nadie la llama
+L 0xC8C7 orden Quince bytes de HL a R#32 y siguientes: de donde, a donde, cuanto y que hacer
+L 0xC8DB espera_orden
+L 0xC8F9 a_la_vram
+L 0xC8FC a_la_vram_alta
+L 0xC8FE copia_a_la_vram
+L 0xC932 de_la_vram
+L 0xC935 de_la_vram_alta
+L 0xC937 copia_de_la_vram
+L 0xC94C apunta_para_leer
+L 0xC96F suelta
+L 0xC972 suelta_alta
+L 0xC974 descomprime Lo comprimido: 80 a FF, uno repetido; 01 a 7F, otros tantos tal cual; 00, final
+L 0xC996 apunta_para_escribir
+L 0xC9BB mira_los_mandos Bits: 0 arriba, 1 abajo, 2 izquierda, 3 derecha, 4 la barra, 5 SHIFT, 6 F1, 7 F2
+L 0xCA17 lee_una_fila A = fila del teclado
+L 0xCA24 escribe_el_psg A = registro, E = valor
+L 0xCA2D lee_el_psg A = registro
+L 0xCA35 funde_a_negro Diez y siete pasos, uno cada cuatro cuadros
+L 0xCA7C sube_los_colores
+L 0xCAD2 pone_colores
+L 0xCADD colores_al_vdp
+L 0xCAF6 espera_cuadros
+L 0xCAFF pinta_la_ventana Siete por siete baldosas de D6B0, en una pagina que no se ve
+L 0xCB53 lee_la_ventana
+L 0xCB91 cortina_de_lado Trae el dibujo preparado de la ventana estrecha, de dentro afuera
+L 0xCB96 cortina
+L 0xCBF3 cortina_grande
+L 0xCBFD divide_corto
+L 0xCC06 bit_6
+L 0xCC0E bit_5
+L 0xCC16 bit_4
+L 0xCC1E bit_3
+L 0xCC26 bit_2
+L 0xCC2E bit_1
+L 0xCC36 bit_0
+L 0xCC3E deja_el_resto
+L 0xCC40 divide
+L 0xCC57 divide_entre_cero Da 0
+L 0xCC5B ocho_bits_de_cociente Se llama una vez por byte
+L 0xCC65 bit_6_largo
+L 0xCC6F bit_5_largo
+L 0xCC79 bit_4_largo
+L 0xCC83 bit_3_largo
+L 0xCC8D bit_2_largo
+L 0xCC97 bit_1_largo
+L 0xCCA1 bit_0_largo
+L 0xCCAC multiplica
+L 0xCCB7 ocho_vueltas Una por bit, escritas seguidas
+L 0xCCE0 multiplica_corto
+L 0xCCF3 azar Mezcla la semilla con lo que haya en la memoria y con los cuadros que han pasado
+L 0xCD04 escribe Dentro del texto: @ linea nueva, ^ espera una tecla, * pregunta si o no, n0 y n1 nombres, k numero, i objeto, m tactica, FF fin
+L 0xCD07 pagina_nueva
+L 0xCD1F letra_a_letra
+L 0xCDAC linea_nueva
+L 0xCDC0 espera_una_tecla
+L 0xCDD9 parpadea_y_espera
+L 0xCDFD tecla_dada
+L 0xCE08 la_aprieta_el_ordenador
+L 0xCE0D escribe_en E = columna, D = linea. No salta de linea al llegar al borde
+L 0xCE25 un_cuadro
+L 0xCE2F pregunta Ensena SI y NO, y la flecha en el SI
+L 0xCE35 espera_la_respuesta
+L 0xCE52 contesta
+L 0xCE57 borra_el_cuadro
+L 0xCE5D marca_el_si
+L 0xCE63 marca_el_no
+L 0xCE68 pinta_la_respuesta
+L 0xCE86 nombre n0, el del que juega; n1, el otro
+L 0xCE9E escribe_y_sigue Escribe lo de dentro y sigue con el texto
+L 0xCEAD de_la_lista
+L 0xCEB7 numero
+L 0xCEC7 objeto
+L 0xCECD tactica
+L 0xCED3 es_el_ordenador
+L 0xCEE2 pausa_del_ordenador
+L 0xCEF1 ram_en_la_pagina_0
+L 0xCEF6 bios_en_la_pagina_0
+L 0xCEF9 pone_la_ranura
+C 0xC806 quince bytes de HL a R#32 y siguientes
+C 0xC80C B sectores desde el HL, a 8000
+C 0xC82A bits
+C 0xC82D diez y siete pasos, uno cada cuatro cuadros
+C 0xC83C siete por siete baldosas de D6B0, en una pagina que no se ve
+C 0xC851 dentro del texto
+C 0xC857 trae el dibujo preparado de la ventana estrecha, de dentro afuera
+C 0xC869 se llama aqui para saltar a donde diga HL
+C 0xC872 toca lo que diga A y, si es musica, la apunta en CF37
+C 0xC875 salta ahi
+C 0xC876 las musicas del mapa son las menores de 7
+C 0xC87A un efecto: se toca y ya esta
+C 0xC87D la musica que habra que volver a poner al acabar
+C 0xC880 toca lo que diga A
+C 0xC883 apunta el sector, por si hay que repetir
+C 0xC887 cuantos sectores
+C 0xC88A el disco necesita la BIOS
+C 0xC88D el sector que se lee
+C 0xC890 cuantos sectores
+C 0xC894 a 8000
+C 0xC897 la unidad de ahora
+C 0xC898 lee B sectores desde el HL en DE
+C 0xC89B si falla, otra vez, sin fin
+C 0xC8A0 copia del registro 1 del VDP
+C 0xC8A3 bit 5: la interrupcion de cuadro
+C 0xC8A7 copia del registro 1 del VDP
+C 0xC8AA bit 5: la interrupcion de cuadro
+C 0xC8AE registro 1
+C 0xC8B0 copia del registro 1 del VDP
+C 0xC8B4 puerto de escritura del VDP
+C 0xC8B8 el puerto de los registros
+C 0xC8B9 el valor
+C 0xC8BB y a que registro
+C 0xC8BF la copia de R#8
+C 0xC8C2 registro 8
+C 0xC8C7 la orden anterior puede seguir en marcha
+C 0xC8CB desde el registro 32
+C 0xC8CF registro 17: a cual se escribe, y que pase solo al siguiente
+C 0xC8D4 dos puertos mas alla: el de escribir registros seguidos
+C 0xC8D6 la orden entera
+C 0xC8D8 cada byte va a su registro
+C 0xC8DB el puerto de lectura del VDP
+C 0xC8E1 estado 2
+C 0xC8E3 estado 2: donde esta el bit de orden en marcha
+C 0xC8E5 registro 15: que estado se lee
+C 0xC8EB estado 0
+C 0xC8ED deja puesto el estado 0, el que mira la interrupcion
+C 0xC8EF registro 15: que estado se lee
+C 0xC8F3 bit 0: el VDP sigue con la orden
+C 0xC8F7 otra vez
+C 0xC8F9 primera mitad de la VRAM
+C 0xC8FC segunda mitad: el bit 16 de la direccion
+C 0xC8FE que mitad de la VRAM
+C 0xC903 el bit 14 y el 15 de la direccion
+C 0xC90B los dos bits altos de la direccion
+C 0xC90E que mitad de la VRAM
+C 0xC915 registro 14
+C 0xC91E bit 6: para escribir
+C 0xC920 y la direccion ya esta puesta
+C 0xC925 los bytes, de 256 en 256
+C 0xC928 si no hay un resto, no hace falta la vuelta de mas
+C 0xC92C el dato va por HL
+C 0xC937 que mitad de la VRAM
+C 0xC93A la VRAM, lista para leer
+C 0xC93E ahora, los bytes
+C 0xC946 de la VRAM a la memoria
+C 0xC94C sin interrupciones entre los dos bytes
+C 0xC94E puerto de escritura del VDP
+C 0xC954 los dos bits altos, a R#14
+C 0xC959 que mitad de la VRAM
+C 0xC95C CF38: 0 la primera mitad, 4 la segunda
+C 0xC960 registro 14: los bits altos de la direccion
+C 0xC967 sin el bit 6: para leer
+C 0xC974 que mitad de la VRAM
+C 0xC97D un 00 acaba
+C 0xC97E no hay mas
+C 0xC97F el bit 7 dice si es una repeticion
+C 0xC982 cuantas veces
+C 0xC985 el byte que se repite
+C 0xC987 el mismo byte, B veces
+C 0xC98B y sigue con el codigo siguiente
+C 0xC98F cuantos van tal cual
+C 0xC991 de la memoria a la VRAM
+C 0xC993 y sigue con el codigo siguiente
+C 0xC998 puerto de escritura del VDP
+C 0xC9A3 CF38: 0 la primera mitad, 4 la segunda
+C 0xC9AA registro 14: los bits altos de la direccion
+C 0xC9B3 bit 6: para escribir
+C 0xC9BB para saber que ha cambiado
+C 0xC9BE lo que habia en el cuadro anterior
+C 0xC9C1 registro 15 del PSG: que lea el mando 1
+C 0xC9C8 registro 14: el mando
+C 0xC9CD vienen al reves: 0 es apretado
+C 0xC9D0 lo del mando se queda; lo del teclado se le suma
+C 0xC9D3 fila 8: la barra y las flechas
+C 0xC9D9 lo que se acaba de apretar
+C 0xC9DC flecha arriba
+C 0xC9E0 arriba
+C 0xC9E2 flecha abajo
+C 0xC9E6 abajo
+C 0xC9E8 flecha izquierda
+C 0xC9EC izquierda
+C 0xC9EE flecha derecha
+C 0xC9F2 derecha
+C 0xC9F4 la barra
+C 0xC9F8 el primer boton
+C 0xC9FA fila 6: SHIFT y las teclas de funcion
+C 0xC9FF SHIFT, que hace de segundo boton
+C 0xCA03 el segundo boton
+C 0xCA06 F1 y F2
+C 0xCA08 van a los bits 6 y 7
+C 0xCA0C ahora mismo, lo del mando y lo del teclado
+C 0xCA0E lo que estaba apretado en el cuadro anterior
+C 0xCA12 lo que ha cambiado
+C 0xCA13 y ademas esta apretado: solo cuenta el momento de apretar
+C 0xCA19 el puerto C del 8255: los cuatro bits bajos son la fila
+C 0xCA20 la fila leida
+C 0xCA24 el puerto del numero de registro
+C 0xCA29 y el del valor
+C 0xCA2D el puerto del numero de registro
+C 0xCA31 y el de leer
+C 0xCA35 parte de los colores que le dan
+C 0xCA3B 32 bytes
+C 0xCA3D dieciseis colores y ocho pasos
+C 0xCA40 las dos cuentas del fundido
+C 0xCA43 los colores que se estan viendo
+C 0xCA46 cuadros hasta el cambio siguiente
+C 0xCA4C el rojo
+C 0xCA4E ya no tiene rojo
+C 0xCA50 un punto menos
+C 0xCA54 el azul
+C 0xCA5D el verde, en el otro byte
+C 0xCA62 el color siguiente
+C 0xCA65 que la interrupcion los pase al VDP
+C 0xCA67 1: hay colores que pasar al VDP
+C 0xCA6A cuatro cuadros por paso
+C 0xCA6F pasos que faltan del fundido
+C 0xCA73 ya esta en negro
+C 0xCA7C los colores a los que hay que llegar
+C 0xCA82 las dos cuentas del fundido
+C 0xCA85 los colores a los que hay que llegar
+C 0xCA89 los colores que se estan viendo
+C 0xCA8C cuadros hasta el cambio siguiente
+C 0xCA94 el rojo que se ve y el que toca
+C 0xCA99 ya es ese
+C 0xCA9C un punto mas
+C 0xCAA1 el azul que se ve y el que toca
+C 0xCAA8 ya es ese
+C 0xCAB0 el verde
+C 0xCAB3 ya es ese
+C 0xCAB9 el color siguiente
+C 0xCABD 1: hay colores que pasar al VDP
+C 0xCAC0 cuatro cuadros por paso
+C 0xCAC5 pasos que faltan del fundido
+C 0xCAD2 los colores que se estan viendo
+C 0xCAD8 32 bytes
+C 0xCADD puerto de escritura del VDP
+C 0xCAE1 empieza por el color 0
+C 0xCAE5 registro 16: que color
+C 0xCAEA dieciseis colores de dos bytes
+C 0xCAF2 1: hay colores que pasar al VDP
+C 0xCAF6 cuenta de cuadros
+C 0xCAF9 la interrupcion lo sube, y al dar la vuelta ha acabado
+C 0xCAFC mientras no llegue a 0
+C 0xCAFF siete filas de siete
+C 0xCB02 columnas y filas que faltan de la ventana
+C 0xCB05 las casillas que trajo CB53
+C 0xCB08 por que casilla va
+C 0xCB0B la columna donde empieza
+C 0xCB0D la columna donde va
+C 0xCB11 la linea donde empieza
+C 0xCB14 por que casilla va
+C 0xCB18 la fila de la baldosa en su lamina
+C 0xCB1A la lamina empieza en la linea 70
+C 0xCB1C la linea de la baldosa en su lamina
+C 0xCB20 la casilla siguiente
+C 0xCB21 por que casilla va
+C 0xCB26 la columna de la baldosa, por 16
+C 0xCB2A la orden que pinta una baldosa
+C 0xCB2D la orden que pinta una baldosa
+C 0xCB30 la baldosa, a la pagina escondida
+C 0xCB33 la columna donde va
+C 0xCB37 la siguiente, 16 puntos a la derecha
+C 0xCB3A columnas y filas que faltan de la ventana
+C 0xCB3D la baldosa siguiente de la fila
+C 0xCB44 no quedan filas
+C 0xCB45 la columna donde va
+C 0xCB4D y la fila siguiente, 16 lineas mas abajo
+C 0xCB53 el centro de la ventana
+C 0xCB56 menos 63 (hex.): tres filas arriba y tres columnas a la izquierda
+C 0xCB5A el mapa esta en 17000 de la VRAM, de 32 en 32
+C 0xCB5E la esquina de la ventana
+C 0xCB61 las 49 casillas que se ven
+C 0xCB64 por que casilla va
+C 0xCB68 siete filas
+C 0xCB6B la esquina de la ventana
+C 0xCB6E por que casilla va
+C 0xCB72 siete casillas de cada una
+C 0xCB78 la esquina de la ventana
+C 0xCB7B la fila siguiente del mapa
+C 0xCB7F la esquina de la ventana
+C 0xCB82 y siete sitios mas alla
+C 0xCB89 por que casilla va
+C 0xCB8D la fila siguiente
+C 0xCB96 la linea de arriba de la cortina
+C 0xCB99 la columna de la cortina
+C 0xCB9C de que pagina sale, segun haya prisa o no
+C 0xCB9E con F2 no hay cortina
+C 0xCBA7 cuanto coge la cortina
+C 0xCBAA no hay prisa: poco a poco
+C 0xCBAC toda la ventana de una vez
+C 0xCBAD la linea de donde sale
+C 0xCBB2 la linea a donde va
+C 0xCBB5 la orden de la cortina
+C 0xCBB8 quince bytes de HL a R#32 y siguientes
+C 0xCBBC veintiocho pasos
+C 0xCBBF uno por cuadro
+C 0xCBC2 dos lineas hacia arriba
+C 0xCBC5 la linea a donde va
+C 0xCBCA la linea de arriba de la cortina
+C 0xCBCF la franja de arriba, a la pantalla
+C 0xCBD2 la orden de la cortina
+C 0xCBD5 quince bytes de HL a R#32 y siguientes
+C 0xCBD8 y dos hacia abajo
+C 0xCBDB la linea a donde va
+C 0xCBE0 la linea de abajo de la cortina
+C 0xCBE5 la linea de donde sale
+C 0xCBE8 la orden de la cortina
+C 0xCBEB y la de abajo
+C 0xCBEF una franja mas cada vez
+C 0xCBFE bit a bit: ocho vueltas escritas seguidas
+C 0xCC02 si cabe, se resta
+C 0xCC08 si cabe, se resta
+C 0xCC0A y el cociente lleva un 1
+C 0xCC10 si cabe, se resta
+C 0xCC18 si cabe, se resta
+C 0xCC20 si cabe, se resta
+C 0xCC28 si cabe, se resta
+C 0xCC30 si cabe, se resta
+C 0xCC38 si cabe, se resta
+C 0xCC40 entre cero no se divide
+C 0xCC45 primero el byte alto
+C 0xCC4A se llama una vez por byte
+C 0xCC4D el byte alto del cociente
+C 0xCC4F y ahora el byte bajo
+C 0xCC52 el resto, en DE
+C 0xCC5B el bit siguiente baja al resto
+C 0xCC5E si cabe, el cociente lleva un 1
+C 0xCC65 el bit siguiente baja al resto
+C 0xCC68 si cabe, el cociente lleva un 1
+C 0xCC6D no cabia: se deshace
+C 0xCC6F el bit siguiente baja al resto
+C 0xCC72 si cabe, el cociente lleva un 1
+C 0xCC79 el bit siguiente baja al resto
+C 0xCC7C si cabe, el cociente lleva un 1
+C 0xCC83 el bit siguiente baja al resto
+C 0xCC86 si cabe, el cociente lleva un 1
+C 0xCC8D el bit siguiente baja al resto
+C 0xCC90 si cabe, el cociente lleva un 1
+C 0xCC97 el bit siguiente baja al resto
+C 0xCC9A si cabe, el cociente lleva un 1
+C 0xCCA1 el bit siguiente baja al resto
+C 0xCCA4 si cabe, el cociente lleva un 1
+C 0xCCB3 una por bit, escritas seguidas
+C 0xCCBB el bit estaba puesto: suma
+C 0xCCC0 el bit estaba puesto: suma
+C 0xCCC5 el bit estaba puesto: suma
+C 0xCCE8 al acabarse los bits, fuera
+C 0xCCED si el bit esta puesto, suma
+C 0xCCF3 la semilla del azar
+C 0xCCF6 un byte cualquiera, el que apunte la semilla
+C 0xCCFA los cuadros que han pasado: asi depende de cuando se apriete
+C 0xCCFF la semilla siguiente
+C 0xCD00 la semilla del azar
+C 0xCD04 por donde va el texto
+C 0xCD08 bit 0: el texto no tiene margen derecho
+C 0xCD0B la columna donde va
+C 0xCD0E columna 48
+C 0xCD12 linea 80
+C 0xCD16 el margen izquierdo
+C 0xCD1C la columna de la letra anterior
+C 0xCD1F por donde va el texto
+C 0xCD23 FF: se acabo
+C 0xCD26 el texto se ha acabado
+C 0xCD28 por donde va el texto
+C 0xCD2B @: linea nueva
+C 0xCD30 ^: espera una tecla
+C 0xCD35 *: si o no
+C 0xCD37 ensena SI y NO, y la flecha en el SI
+C 0xCD3A n: un nombre
+C 0xCD3C n0, el del que juega; n1, el otro
+C 0xCD3F k: un numero
+C 0xCD44 i: el objeto elegido
+C 0xCD49 m: la tactica elegida
+C 0xCD4E las letras empiezan en el codigo 20
+C 0xCD52 las japonesas, 20 mas abajo
+C 0xCD57 la columna en la lamina de letras
+C 0xCD5C la orden que pinta una letra: su columna en la lamina
+C 0xCD62 la linea en la lamina
+C 0xCD66 la C0: donde estan las letras
+C 0xCD6A el dakuten va encima de la letra anterior
+C 0xCD6E y el handakuten
+C 0xCD72 la columna de la letra anterior
+C 0xCD75 la columna donde va
+C 0xCD78 la linea de la letra anterior
+C 0xCD7B la linea donde va
+C 0xCD80 98: pinta sin borrar lo de debajo
+C 0xCD82 D0: copia por bytes
+C 0xCD84 como se pinta: tapando o sin tapar
+C 0xCD87 la orden que pinta una letra: su columna en la lamina
+C 0xCD8A la letra, a la pantalla
+C 0xCD8D la linea donde va
+C 0xCD90 la linea de la letra anterior
+C 0xCD93 bit 0: el texto no tiene margen derecho
+C 0xCD96 la columna donde va
+C 0xCD99 la columna de la letra anterior
+C 0xCD9C con el bit 0, no hay margen derecho
+C 0xCDA0 el margen derecho del cuadro
+C 0xCDA4 ocho puntos a la derecha
+C 0xCDA6 la columna donde va
+C 0xCDAC vuelve al margen izquierdo
+C 0xCDAF el margen izquierdo
+C 0xCDB6 la cuarta linea es la ultima
+C 0xCDBA ocho puntos mas abajo
+C 0xCDC0 la marca, abajo a la derecha
+C 0xCDC5 dos posiciones atras: la orden de la letra
+C 0xCDD1 parpadea cada seis cuadros
+C 0xCDD3 bit 0: el texto no tiene margen derecho
+C 0xCDD6 la primera cuenta del parpadeo
+C 0xCDDC el ordenador no aprieta nada
+C 0xCDE1 lo que se acaba de apretar
+C 0xCDE4 la barra
+C 0xCDE8 bit 0: el texto no tiene margen derecho
+C 0xCDEC todavia no toca
+C 0xCDF0 enciende y apaga la marca
+C 0xCDF7 la marca, encendida o apagada
+C 0xCDFD ruido de aceptar
+C 0xCDFF toca lo que diga A y, si es musica, la apunta en CF37
+C 0xCE02 borra el cuadro y sigue en la primera linea
+C 0xCE0D por donde va el texto
+C 0xCE10 la columna donde va
+C 0xCE13 donde empieza el texto
+C 0xCE17 la columna de la letra anterior
+C 0xCE1B el bit 0: sin margen derecho
+C 0xCE25 cuenta de cuadros
+C 0xCE30 CFB1 = 0 es si, 1 es no
+C 0xCE3A el ordenador contesta donde diga CFA9
+C 0xCE3D salta ahi
+C 0xCE41 lo que se acaba de apretar
+C 0xCE44 izquierda: si
+C 0xCE48 derecha: no
+C 0xCE4C la barra
+C 0xCE52 ruido de aceptar
+C 0xCE54 toca lo que diga A y, si es musica, la apunta en CF37
+C 0xCE57 la orden que borra el cuadro de texto
+C 0xCE5A quince bytes de HL a R#32 y siguientes
+C 0xCE5D la flecha delante del SI y un hueco delante del NO
+C 0xCE63 al reves
+C 0xCE68 la respuesta: 0 si, 1 no
+C 0xCE6B si ya estaba ahi, sin ruido
+C 0xCE70 ruido de mover la flecha
+C 0xCE72 toca lo que diga A y, si es musica, la apunta en CF37
+C 0xCE76 la flecha del SI
+C 0xCE7B la flecha del NO
+C 0xCE7E la flecha y el hueco, en su sitio
+C 0xCE88 por donde seguira el texto
+C 0xCE8B 0 o 1
+C 0xCE8F el del enemigo o el del general
+C 0xCE94 el del heroe que juega
+C 0xCE97 los nombres de los cuatro heroes
+C 0xCE9B el nombre del heroe
+C 0xCE9E el texto de dentro
+C 0xCEA4 y sigue por donde iba
+C 0xCEA7 por donde va el texto
+C 0xCEAD dos bytes cada entrada
+C 0xCEB2 la direccion
+C 0xCEB7 las cifras del numero
+C 0xCEBB la columna donde va
+C 0xCEBE la columna donde se ha escrito el numero
+C 0xCEC1 por donde seguira el texto
+C 0xCEC7 el nombre del objeto
+C 0xCECD el nombre de la tactica
+C 0xCED3 a quien le toca, de 1 a 4
+C 0xCED6 cuantas personas juegan
+C 0xCED9 los primeros son las personas
+C 0xCEDC una persona
+C 0xCEDE el ordenador
+C 0xCEE7 con F2 no espera
+C 0xCEEC treinta cuadros
+C 0xCEF1 la ranura de la RAM, que apunta el DOS
+C 0xCEF6 que ranuras estan partidas
+C 0xCEFA bit 7: tiene subranuras
+C 0xCEFF la subranura, en los bits 2 y 3
+C 0xCF05 solo la de la pagina 0
+C 0xCF06 las subranuras
+C 0xCF0D la subranura de la pagina 0
+C 0xCF17 y la ranura, en el 8255
+C 0xCF22 y apunta lo que ha puesto donde lo busca la BIOS
+C 0xCF24 las subranuras de cada una

@@ -1,0 +1,9 @@
+0x0100   # por la ranura, desde los otros trozos: un cuadro de musica
+0x0EB7   # por la ranura: prepara los chips
+0x0F87   # por la ranura: calla
+0x0FC3   # por la ranura: toca lo que diga A
+0x0FD3   # por la ranura: cambia el volumen
+!tabla 0x062B 43   # ordenes de la partitura: las reparte 0x062A
+0x1063   # la usan los sonidos que empiezan por 00: detras del `jp (hl)` de 0x1062
+0x102A   # nadie salta aqui
+0x1045   # nadie salta aqui

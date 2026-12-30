@@ -1,0 +1,8 @@
+0x4000
+0x4090   # nadie llega: espera un cuadro y vuelve a mirar
+0x4143   # nadie la llama
+0x414D   # interrupcion: en 0038
+0x415E   # en FD9A
+0x420B   # nadie la llama
+0x4218
+0x4226

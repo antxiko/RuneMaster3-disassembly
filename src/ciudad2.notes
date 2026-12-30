@@ -1,0 +1,940 @@
+# Notas de Rune Master III, ciudad2. L nombre, C comentario, D datos
+D 0x80AC 0x80B6 las_cinco_ordenes Las cinco ordenes
+D 0x8103 0x810D lo_que_mira_el_ordenador_por_turno Lo que mira el ordenador, por turno
+D 0x829F 0x82A0 por_que_idea_va_el_ordenador Por que idea va el ordenador
+D 0x82A0 0x82A1 lo_que_contestara_el_ordenador Lo que contestara el ordenador
+D 0x82AD 0x82B3 la_orden_que_pinta_la_flecha La orden que pinta la flecha
+D 0x82B3 0x82CB su_linea Su linea
+D 0x82CB 0x82DA la_orden_que_limpia_la_ventana La orden que limpia la ventana
+D 0x82DA 0x82DB la_opcion_senalada La opcion senalada
+D 0x82DB 0x82E6 en_que_hoja_de_la_lista_esta En que hoja de la lista esta
+D 0x8371 0x8380 la_orden_del_dibujo_de_los_voluntarios La orden del dibujo de los voluntarios
+D 0x84D6 0x84DC la_orden_que_pinta_la_flecha_de La orden que pinta la flecha de las armas
+D 0x84DC 0x84E5 la_linea_de_la_flecha La linea de la flecha
+D 0x84E5 0x84F4 la_orden_que_borra_las_flechas La orden que borra las flechas
+D 0x84F4 0x8503 la_orden_del_dibujo_del_armero La orden del dibujo del armero
+D 0x8503 0x8507 las_dos_hojas_de_armas Las dos hojas de armas
+D 0x8507 0x8509 cuantas_opciones_tiene_cada_hoja Cuantas opciones tiene cada hoja
+D 0x8509 0x8519 que_hace_cada_opcion Que hace cada opcion
+D 0x8519 0x8525 lo_que_cuesta_cada_arma Lo que cuesta cada arma
+D 0x867D 0x869B la_orden_que_pinta_la_flecha_de_867D La orden que pinta la flecha de los objetos
+D 0x869B 0x86B1 las_dos_hojas_de_objetos Las dos hojas de objetos
+D 0x86B1 0x86C0 la_orden_del_dibujo_de_la_tendera La orden del dibujo de la tendera
+D 0x86C0 0x86CC lo_que_cuesta_cada_objeto Lo que cuesta cada objeto
+D 0x86CC 0x86D2 que_objeto_es_cada_opcion Que objeto es cada opcion
+D 0x86D2 0x86D3 lo_que_se_compra_de_1_en Lo que se compra, de 1 en adelante
+D 0x871E 0x872D la_orden_del_dibujo_del_de_los La orden del dibujo del de los monos
+D 0x872D 0x873C la_orden_del_dibujo_de_los_tres La orden del dibujo de los tres arboles
+D 0x8751 0x87F2 tenemos_carreras_de_monos «Tenemos carreras de monos»
+D 0x87F2 0x8805 esta_bien_probemos «Esta bien, probemos»
+D 0x8805 0x8838 no_gracias «No, gracias»
+D 0x8838 0x8869 bienvenido_hay_armas_de_todo_tipo «Bienvenido: hay armas de todo tipo»
+D 0x8869 0x888F hola_que_necesita «Hola: que necesita?»
+D 0x888F 0x88AE quien_quiera_luchar_por_la_justicia «Quien quiera luchar por la justicia»
+D 0x88AE 0x88C2 se_han_repuesto_k_hombres «Se han repuesto k hombres»
+D 0x88C2 0x89F9 menu_de_la_ciudad Menu de la ciudad
+D 0x89F9 0x8A0C no_se_ha_presentado_nadie «No se ha presentado nadie»
+D 0x8A0C 0x8A21 no_puede_llevar_mas «No puede llevar mas»
+D 0x8A21 0x8A2B vuelva_pronto «Vuelva pronto»
+D 0x8A2B 0x8A34 gracias «Gracias»
+D 0x8A34 0x8A89 se_han_apuntado_k_los_contratas «Se han apuntado k: los contratas?»
+D 0x8A89 0x8A98 los_nombres_de_los_tres_monos Los nombres de los tres monos
+D 0x8A98 0x8AA2 cuanto_apuestas «Cuanto apuestas?»
+D 0x8AA2 0x8AAF fallaste «Fallaste»
+D 0x8AAF 0x8ACC otra_vez «Otra vez?»
+D 0x8B22 0x8B23 las_cinco_cifras Las cinco cifras
+D 0x8B23 0x8B24 las_cuatro_ultimas_cifras Las cuatro ultimas cifras
+D 0x8B24 0x8B25 las_tres_ultimas_cifras Las tres ultimas cifras
+D 0x8B25 0x8B26 las_dos_ultimas_cifras Las dos ultimas cifras
+D 0x8B26 0x8B2A la_ultima_cifra La ultima cifra
+D 0x8C0C 0x8C10 la_orden_que_pinta_un_objeto La orden que pinta un objeto
+D 0x8C10 0x8C12 la_columna_del_objeto La columna del objeto
+D 0x8C12 0x8C1B la_linea_del_objeto La linea del objeto
+D 0x8C1B 0x8C1D la_orden_que_pinta_la_cara La orden que pinta la cara
+D 0x8C1D 0x8C2A el_gesto_de_la_cara El gesto de la cara
+D 0x8C2A 0x8C39 la_orden_que_pinta_el_nombre La orden que pinta el nombre
+D 0x8E35 0x8E44 la_orden_que_limpia_el_cartel_del La orden que limpia el cartel del premio
+D 0x8E44 0x8E47 espera_una_tecla «^»: espera una tecla
+D 0x8E47 0x8E4D quien_ha_ganado Quien ha ganado
+D 0x8E89 0x8E8B la_suma_de_lo_torpes_que_son La suma de lo torpes que son los tres
+D 0x8E8B 0x8E8D el_premio_en_decimal El premio, en decimal
+D 0x8E8D 0x8E8F el_premio_en_letras_n_n El premio, en letras: n.n
+D 0x8E8F 0x8E91 la_segunda_cifra La segunda cifra
+D 0x8F4D 0x8F5C catorce_blancos Catorce blancos
+D 0x8FB0 0x8FB4 la_orden_que_pinta_la_flecha_de_8FB0 La orden que pinta la flecha de la apuesta
+D 0x8FB4 0x8FBE su_columna Su columna
+D 0x8FBE 0x8FBF si_se_pinta_o_se_borra Si se pinta o se borra
+D 0x8FBF 0x8FC0 por_cual_se_apuesta Por cual se apuesta
+D 0x8FC0 0x8FC2 cuanto_se_apuesta Cuanto se apuesta
+D 0x900A 0x9014 las_fichas_de_los_tres_monos Las fichas de los tres monos
+D 0x9014 0x9015 lo_torpe_que_es_el_primero Lo torpe que es el primero
+D 0x9015 0x901F la_ficha_del_segundo La ficha del segundo
+D 0x901F 0x902A lo_torpe_que_es_el_segundo Lo torpe que es el segundo
+D 0x902A 0x902B lo_torpe_que_es_el_tercero Lo torpe que es el tercero
+D 0x902B 0x904C las_fichas_de_salida Las fichas de salida
+D 0x904C 0x904D cual_ha_ganado Cual ha ganado
+D 0x908B 0x908D la_orden_que_pinta_un_mono La orden que pinta un mono
+D 0x908D 0x909A la_postura La postura
+D 0x909A 0x90A9 la_orden_que_lo_ensena La orden que lo ensena
+D 0x90BC 0x90CB la_orden_que_borra_un_mono La orden que borra un mono
+D 0x927A 0x927B los_valores_de_los_ocho_bits_en Los valores de los ocho bits, en decimal: 50, 25, 12.5...
+D 0x927B 0x928A los_valores_de_los_ocho_bits Los valores de los ocho bits
+D 0x92BC 0x92C4 10000_1000_100_y_10 10000, 1000, 100 y 10
+D 0x9382 0x9383 un_cero Un cero
+D 0x9383 0x938E lo_que_se_multiplica Lo que se multiplica
+D 0x938E 0x9400 lo_que_habia_en_la_memoria_al Lo que habia en la memoria al grabar: un trozo de la division, y E5
+L 0x8000 entra_en_la_ciudad La carga la partida en 8000. Cinco sitios: plaza, armas, objetos, monos y salir
+L 0x802C elige_sitio
+L 0x8044 a_donde_va
+L 0x8069 que_arma
+L 0x808C entra_en_el_sitio
+L 0x80B6 sale_de_la_ciudad
+L 0x80C0 sitio_anterior
+L 0x80D3 sitio_siguiente
+L 0x80E7 piensa_a_donde_ir El ordenador mira por turno: hombres, armas, objetos, monos y salir
+L 0x810D se_va
+L 0x8113 el_ordenador_entra
+L 0x8119 le_faltan_hombres
+L 0x8132 completa_los_hombres
+L 0x8145 le_falta_arma
+L 0x815D el_ordenador_compra_el_arma
+L 0x8163 piensa_que_arma La mas cara que pueda pagar, si es mejor que la suya
+L 0x8169 mira_un_arma
+L 0x8179 no_compra_arma
+L 0x8183 es_mejor
+L 0x81A6 le_faltan_objetos
+L 0x81CB el_ordenador_compra_el_objeto
+L 0x81D1 el_caballo
+L 0x81EA piensa_que_objeto
+L 0x826E la_barata
+L 0x827E marca_el_objeto
+L 0x82A1 espera_un_cuadro
+L 0x82E6 plaza «Los que quieran luchar por la justicia, que vengan»
+L 0x8330 paga_a_los_hombres
+L 0x8365 nadie_viene Con todos los hombres no se apunta nadie
+L 0x8380 tienda_de_armas
+L 0x8395 hoja_de_armas
+L 0x83AE flecha_de_armas
+L 0x83CD que_objeto
+L 0x83FF arma_anterior
+L 0x8419 arma_siguiente
+L 0x8438 compra_el_arma
+L 0x8453 otra_hoja_de_armas
+L 0x8468 arma_de_la_segunda_hoja
+L 0x8473 arma_de_la_primera_hoja
+L 0x84D0 no_le_llega_para_el_arma
+L 0x8525 tienda_de_objetos
+L 0x853A hoja_de_objetos
+L 0x8553 flecha_de_objetos
+L 0x85A4 objeto_anterior
+L 0x85BE objeto_siguiente
+L 0x85DD compra_el_objeto
+L 0x85F8 otra_hoja_de_objetos
+L 0x860D objeto_de_la_segunda_hoja
+L 0x8618 objeto_de_la_primera_hoja
+L 0x8624 busca_el_hueco
+L 0x8636 lo_mete
+L 0x8677 no_le_llega_para_el_objeto
+L 0x86D3 carrera_de_monos Tres monos trepan a un arbol; se apuesta por uno
+L 0x86E6 otra_carrera
+L 0x8712 se_marcha
+L 0x873C byte_a
+L 0x8743 palabra_a
+L 0x8ACC numero HL en cinco letras
+L 0x8AF2 pon_cuatro_cifras
+L 0x8AFB pon_tres_cifras
+L 0x8B06 pon_dos_cifras
+L 0x8B11 pon_una_cifra
+L 0x8B1C numero_y_sigue
+L 0x8B2A pinta_su_ficha Copia la ficha de HL en D0C0 y pinta el lado izquierdo
+L 0x8B52 pinta_su_nombre
+L 0x8B66 pon_los_hombres_abajo
+L 0x8B7B pon_los_hombres
+L 0x8B84 pon_los_mp
+L 0x8B8D pon_el_dinero
+L 0x8B96 pon_el_ataque
+L 0x8BB1 pinta_la_cara C = el heroe; A = que gesto: 0 serio, 1 y 2 en combate, 3 vencido
+L 0x8BCA pinta_los_objetos Los ocho huecos, en dos filas de cuatro
+L 0x8BFD segunda_fila
+L 0x8C39 corre_una_carrera
+L 0x8C9E mueve_a_un_mono
+L 0x8CC0 trepa
+L 0x8CD9 sube_un_poco
+L 0x8CF8 sigue_el_mono
+L 0x8D0D un_ret Nadie llega
+L 0x8D0E resbala
+L 0x8D21 cae_un_poco
+L 0x8D2E baja_dos
+L 0x8D3B donde_queda
+L 0x8D41 ha_llegado
+L 0x8D61 celebra
+L 0x8D85 caen_los_otros
+L 0x8E2B ha_perdido
+L 0x8E4D pon_lo_que_paga Se paga diez veces la parte que le toca de la torpeza de los tres: el mas torpe, el que mas
+L 0x8E91 pide_la_apuesta
+L 0x8E9B por_cual
+L 0x8EBE espera_por_cual
+L 0x8EDB el_de_antes
+L 0x8EEE el_siguiente
+L 0x8F02 cuanto
+L 0x8F1C ensena_cuanto
+L 0x8F26 espera_cuanto
+L 0x8F5C cien_mas
+L 0x8F74 cien_menos
+L 0x8F8F paga_la_apuesta
+L 0x8FA8 no_le_llega
+L 0x8FC2 divide_con_decimales HL entre DE: en A, la fraccion, de 0 a 255
+L 0x8FCD ya_esta_arriba
+L 0x8FDE resta_y_mira
+L 0x8FEC mete_el_bit
+L 0x904D pinta_un_mono
+L 0x9062 pinta_mono_y_marca
+L 0x90A9 borra_un_mono
+L 0x90CB multiplica_por_un_byte HL por A, y se queda con lo de encima
+L 0x90D3 un_bit_de_a
+L 0x90DC otro_bit_de_a
+L 0x90E3 multiplica_corto
+L 0x910A multiplica_con_signo Nadie la llama
+L 0x9120 multiplica_y_redondea
+L 0x915F divide_entre_de
+L 0x9169 bit_6_del_cociente
+L 0x9173 bit_5_del_cociente
+L 0x917D bit_4_del_cociente
+L 0x9187 bit_3_del_cociente
+L 0x9191 bit_2_del_cociente
+L 0x919B bit_1_del_cociente
+L 0x91B0 divide_largo Nadie la llama
+L 0x91C1 azar_mezclado
+L 0x91D3 azar_largo
+L 0x91E3 azar_hasta A = tope: devuelve un numero menor
+L 0x91EF contesta_el_ordenador
+L 0x9206 dice_que_si
+L 0x9209 dice_que_no
+L 0x922A a_bcd_dos_cifras Nadie la llama
+L 0x9244 cuantas_veces
+L 0x9246 resta_otra
+L 0x924D a_decimal Suma, por cada bit, lo que vale
+L 0x9267 suma_en_decimal
+L 0x928A a_bcd_largo Nadie la llama
+L 0x9290 una_cifra
+L 0x9298 resta_y_cuenta
+L 0x92B1 guarda_la_mitad
+L 0x92C4 de_bcd Nadie la llama
+L 0x92CC suma_una_cifra
+L 0x92E4 cuenta_la_cifra
+L 0x92F0 multiplica_en_bcd Nadie la llama
+L 0x9334 una_cifra_del_producto
+L 0x9356 suma_varias_veces
+L 0x935A suma_una_vez
+C 0x8000 donde se escriben los numeros
+C 0x8003 lo que hay de fuera se queda como estaba
+C 0x8006 por donde venia: si cae, vuelve aqui
+C 0x8009 por donde llego a ella
+C 0x800C esta casilla es a la que volvera
+C 0x800F la ultima ciudad en la que ha estado
+C 0x8013 por que idea va el ordenador
+C 0x8016 la musica de la ciudad
+C 0x8018 toca lo que diga A y, si es musica, la apunta
+C 0x801B en la ciudad se recuperan todos los MP
+C 0x801E sus MP
+C 0x8021 los MP, en el marco
+C 0x8024 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x8027 bit 1: ya no esta enfermo
+C 0x8029 sus avisos: 0 retenido, 1 enfermo, 2 algo que lleva, 3 emboscada, 5 suceso ya visto
+C 0x802C la orden que limpia la ventana
+C 0x802F da al VDP la orden de 15 bytes de HL
+C 0x8032 el menu ocupa la ventana de la derecha
+C 0x8035 menu de la ciudad
+C 0x803A el menu
+C 0x803C escribe el texto de HL en la columna E y la linea D
+C 0x803F empieza por la plaza
+C 0x8041 la opcion senalada
+C 0x8044 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x8047 una persona usa las flechas
+C 0x804D da al VDP la orden de 15 bytes de HL
+C 0x8050 la flecha, en su fila
+C 0x805A su linea
+C 0x805D la orden que pinta la flecha
+C 0x8060 la flecha
+C 0x8063 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x8069 un cuadro
+C 0x806C lo que se acaba de apretar
+C 0x806F arriba
+C 0x8073 bit 1: que diga que no
+C 0x8077 la barra
+C 0x807B SHIFT
+C 0x807F SHIFT: a la puerta
+C 0x8081 toca lo que diga A y, si es musica, la apunta
+C 0x8084 la ultima opcion es salir
+C 0x8086 la opcion senalada
+C 0x808C ruido de aceptar
+C 0x808E toca lo que diga A y, si es musica, la apunta
+C 0x8091 la orden que limpia la ventana
+C 0x8094 da al VDP la orden de 15 bytes de HL
+C 0x8097 limpia el cuadro de texto
+C 0x809A la opcion senalada
+C 0x809F las cinco ordenes
+C 0x80A6 la direccion de la rutina
+C 0x80AB salta ahi
+C 0x80B9 las cifras del numero
+C 0x80BC calla
+C 0x80C0 ruido de mover la flecha
+C 0x80C2 toca lo que diga A y, si es musica, la apunta
+C 0x80C5 la opcion senalada
+C 0x80CB antes de la primera, la ultima
+C 0x80CD la opcion senalada
+C 0x80D3 ruido de mover la flecha
+C 0x80D5 toca lo que diga A y, si es musica, la apunta
+C 0x80D8 la opcion senalada
+C 0x80DF despues de la ultima, la primera
+C 0x80E1 la opcion senalada
+C 0x80E7 que contesta ante un si o no
+C 0x80EA que hace el ordenador ante un si o no
+C 0x80ED sin dinero, fuera
+C 0x80F1 ni una moneda
+C 0x80F4 cada vez, lo siguiente
+C 0x80F8 por que idea va el ordenador
+C 0x80FC lo que mira el ordenador, por turno
+C 0x8102 salta ahi
+C 0x810F la opcion senalada
+C 0x8113 los 30 cuadros que el ordenador espera antes de contestar
+C 0x8119 los que caben
+C 0x811E A0: 160 de 256
+C 0x8120 HL por A, y se queda con lo de encima
+C 0x8123 con menos del 62 %, va a la plaza
+C 0x812B la opcion senalada
+C 0x812E que diga que si
+C 0x8132 los hombres que puede llevar
+C 0x8136 sus hombres
+C 0x813E la opcion senalada
+C 0x8141 lo que contestara el ordenador
+C 0x8145 su arma
+C 0x8148 0D: la mejor
+C 0x814C su dinero
+C 0x814F cien monedas, la mas barata
+C 0x8159 manda la idea
+C 0x815D los 30 cuadros que el ordenador espera antes de contestar
+C 0x8163 su dinero
+C 0x8167 de la mejor a la peor
+C 0x816B lo que cuesta cada arma
+C 0x816E el precio de esa arma
+C 0x8174 le llega
+C 0x817A en que hoja de la lista esta
+C 0x817F la opcion senalada
+C 0x8183 su arma
+C 0x8189 las armas van del 8 al 13
+C 0x818C la suya es igual o mejor: nada
+C 0x8191 las cuatro primeras, en la primera hoja
+C 0x8193 la opcion senalada
+C 0x8197 en que hoja de la lista esta
+C 0x819D la opcion senalada
+C 0x81A2 en que hoja de la lista esta
+C 0x81A6 sus siete objetos
+C 0x81A9 siete huecos
+C 0x81B6 el ordenador mira por turno
+C 0x81B9 su dinero
+C 0x81BC doscientas monedas
+C 0x81C2 menos de doscientas
+C 0x81C7 la opcion senalada
+C 0x81CB los 30 cuadros que el ordenador espera antes de contestar
+C 0x81D1 su dinero
+C 0x81D4 quinientas
+C 0x81EA sus siete objetos
+C 0x81F0 cuenta los huecos y las pildoras
+C 0x820D de 0 a 99
+C 0x8213 su arma
+C 0x8216 la mejor es la 13
+C 0x8223 su dinero
+C 0x8232 su dinero
+C 0x8235 quinientas
+C 0x823D mira si lleva el objeto 6, que es el caballo: tenia que ser el 5
+C 0x8242 los hombres que puede llevar
+C 0x8249 su dinero
+C 0x8258 la de cincuenta, si le caben 35
+C 0x825F su dinero
+C 0x826F su dinero
+C 0x8280 las cuatro primeras, en la primera hoja
+C 0x8282 la opcion senalada
+C 0x8286 en que hoja de la lista esta
+C 0x828C la opcion senalada
+C 0x8291 en que hoja de la lista esta
+C 0x8296 en que hoja de la lista esta
+C 0x829B la opcion senalada
+C 0x82A2 cuenta de cuadros
+C 0x82A5 la interrupcion lo sube
+C 0x82E6 el dibujo de los voluntarios
+C 0x82E9 da al VDP la orden de 15 bytes de HL
+C 0x82EC pasa el dibujo que hay preparado a la ventana grande
+C 0x82EF «Quien quiera luchar por la justicia»
+C 0x82F2 el que llama a los voluntarios
+C 0x82F5 los que le faltan
+C 0x82F9 los hombres que puede llevar
+C 0x82FE ya esta completo
+C 0x8304 HL en cinco letras
+C 0x8307 las tres ultimas cifras
+C 0x830A los que se han apuntado
+C 0x830D pregunta si los contrata
+C 0x8310 escribe el texto de HL en el cuadro
+C 0x8313 las cinco cifras
+C 0x8316 las cifras del numero
+C 0x8319 la respuesta
+C 0x8322 dos monedas cada uno
+C 0x8326 la mitad del dinero: a dos monedas cada uno
+C 0x832A si no le llega, los que pueda pagar
+C 0x8331 sus hombres
+C 0x8334 los nuevos
+C 0x8335 sus hombres
+C 0x8338 dos monedas por hombre
+C 0x833A su dinero
+C 0x8340 su dinero
+C 0x8349 los hombres y el dinero, en el marco
+C 0x834A HL en cinco letras
+C 0x834D las tres ultimas cifras
+C 0x8350 las cifras del numero
+C 0x8353 cuantos han entrado
+C 0x8356 escribe el texto de HL en el cuadro
+C 0x8359 cuantos han entrado
+C 0x835C las cifras del numero
+C 0x835F limpia el cuadro de texto
+C 0x8365 «No se ha presentado nadie»
+C 0x8368 escribe el texto de HL en el cuadro
+C 0x836B limpia el cuadro de texto
+C 0x8380 el armero
+C 0x8383 da al VDP la orden de 15 bytes de HL
+C 0x8386 el armero saluda
+C 0x8389 escribe el texto de HL en el cuadro
+C 0x838C la primera hoja
+C 0x838D en que hoja de la lista esta
+C 0x8392 la opcion senalada
+C 0x8395 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x8398 la mas cara que pueda pagar, si es mejor que la suya
+C 0x839B pasa la ventana de la derecha, columna a columna
+C 0x839E en que hoja de la lista esta
+C 0x83A1 las dos hojas de armas
+C 0x83A7 la lista de esta hoja
+C 0x83AB escribe el texto de HL en la columna E y la linea D
+C 0x83AE la orden que borra las flechas
+C 0x83B1 da al VDP la orden de 15 bytes de HL
+C 0x83B4 la flecha, en su fila
+C 0x83BE la linea de la flecha
+C 0x83C1 la orden que pinta la flecha de las armas
+C 0x83C4 la flecha
+C 0x83C7 con acarreo si el que juega ahora lo lleva el ordenador
+C 0x83CD un cuadro
+C 0x83D0 lo que se acaba de apretar
+C 0x83D3 arriba
+C 0x83D5 arriba
+C 0x83D7 bit 1: que diga que no
+C 0x83DB izquierda: la opcion de antes
+C 0x83DF derecha
+C 0x83E3 la barra
+C 0x83E7 SHIFT
+C 0x83EB SHIFT: a la puerta
+C 0x83ED toca lo que diga A y, si es musica, la apunta
+C 0x83F0 en que hoja de la lista esta
+C 0x83F3 cuantas opciones tiene cada hoja
+C 0x83F9 la opcion senalada
+C 0x83FF ruido de mover la flecha
+C 0x8401 toca lo que diga A y, si es musica, la apunta
+C 0x8404 la opcion senalada
+C 0x840A en que hoja de la lista esta
+C 0x840D cuantas opciones tiene cada hoja
+C 0x8413 la opcion senalada
+C 0x8419 ruido de mover la flecha
+C 0x841B toca lo que diga A y, si es musica, la apunta
+C 0x841E la opcion senalada
+C 0x8422 en que hoja de la lista esta
+C 0x8425 cuantas opciones tiene cada hoja
+C 0x8432 la opcion senalada
+C 0x8438 ruido de aceptar
+C 0x843A toca lo que diga A y, si es musica, la apunta
+C 0x843D la opcion senalada
+C 0x8441 en que hoja de la lista esta
+C 0x8447 las de la segunda hoja van detras
+C 0x844A las de la segunda hoja van detras
+C 0x844C que hace cada opcion
+C 0x8452 salta ahi
+C 0x8453 ruido de mover la flecha
+C 0x8455 toca lo que diga A y, si es musica, la apunta
+C 0x8458 en que hoja de la lista esta
+C 0x845D en que hoja de la lista esta
+C 0x8462 la opcion senalada
+C 0x8468 la opcion senalada
+C 0x846D lo que se compra, de 1 en adelante
+C 0x8473 la opcion senalada
+C 0x8476 lo que se compra, de 1 en adelante
+C 0x8479 siete huecos: el primero es del arma
+C 0x8481 su dinero
+C 0x8484 no le llega
+C 0x8489 su dinero
+C 0x848C su arma
+C 0x848F 0: no lleva ninguna
+C 0x8496 los puntos fijos de su ataque
+C 0x8499 quita lo que sumaba la de antes
+C 0x849A lo que se compra, de 1 en adelante
+C 0x849E y suma lo de la nueva
+C 0x84A3 no mas de 9
+C 0x84A5 los puntos fijos de su ataque
+C 0x84A8 y lo que suma, para despues
+C 0x84A9 lo que suma su arma
+C 0x84AC se apunta en el primer hueco
+C 0x84AF limpia el cuadro de texto
+C 0x84B2 el armero se despide
+C 0x84B5 escribe el texto de HL en el cuadro
+C 0x84B8 los ocho huecos, en dos filas de cuatro
+C 0x84C4 limpia el cuadro de texto
+C 0x84CA escribe el texto de HL en el cuadro
+C 0x84D0 limpia el cuadro de texto
+C 0x8525 el armero
+C 0x8528 da al VDP la orden de 15 bytes de HL
+C 0x852B el armero saluda
+C 0x852E escribe el texto de HL en el cuadro
+C 0x8531 la primera hoja
+C 0x8532 en que hoja de la lista esta
+C 0x8537 la opcion senalada
+C 0x853A con acarreo si el que juega ahora lo lleva el ordenador
+C 0x8540 pasa la ventana de la derecha, columna a columna
+C 0x8543 en que hoja de la lista esta
+C 0x8546 las dos hojas de objetos
+C 0x854C la lista de esta hoja
+C 0x8550 escribe el texto de HL en la columna E y la linea D
+C 0x8556 da al VDP la orden de 15 bytes de HL
+C 0x8559 la flecha, en su fila
+C 0x8566 la orden que pinta la flecha de los objetos
+C 0x8569 la flecha
+C 0x856C con acarreo si el que juega ahora lo lleva el ordenador
+C 0x8572 un cuadro
+C 0x8575 lo que se acaba de apretar
+C 0x8578 arriba
+C 0x857A arriba
+C 0x857C bit 1: que diga que no
+C 0x8580 izquierda: la opcion de antes
+C 0x8584 derecha
+C 0x8588 la barra
+C 0x858C SHIFT
+C 0x8590 SHIFT: a la puerta
+C 0x8592 toca lo que diga A y, si es musica, la apunta
+C 0x8595 en que hoja de la lista esta
+C 0x859E la opcion senalada
+C 0x85A4 ruido de mover la flecha
+C 0x85A6 toca lo que diga A y, si es musica, la apunta
+C 0x85A9 la opcion senalada
+C 0x85AF en que hoja de la lista esta
+C 0x85B8 la opcion senalada
+C 0x85BE ruido de mover la flecha
+C 0x85C0 toca lo que diga A y, si es musica, la apunta
+C 0x85C3 la opcion senalada
+C 0x85C7 en que hoja de la lista esta
+C 0x85D7 la opcion senalada
+C 0x85DD ruido de aceptar
+C 0x85DF toca lo que diga A y, si es musica, la apunta
+C 0x85E2 la opcion senalada
+C 0x85E6 en que hoja de la lista esta
+C 0x85EC las de la segunda hoja van detras
+C 0x85EF las de la segunda hoja van detras
+C 0x85F7 salta ahi
+C 0x85F8 ruido de mover la flecha
+C 0x85FA toca lo que diga A y, si es musica, la apunta
+C 0x85FD en que hoja de la lista esta
+C 0x8602 en que hoja de la lista esta
+C 0x8607 la opcion senalada
+C 0x860D la opcion senalada
+C 0x8612 lo que se compra, de 1 en adelante
+C 0x8618 la opcion senalada
+C 0x861B lo que se compra, de 1 en adelante
+C 0x861E siete huecos: el primero es del arma
+C 0x8625 hueco libre
+C 0x8628 el siguiente
+C 0x862A limpia el cuadro de texto
+C 0x862D ya no puede llevar mas
+C 0x8630 escribe el texto de HL en el cuadro
+C 0x8636 lo que cuesta
+C 0x8637 lo que cuesta cada objeto
+C 0x863A lo que se compra, de 1 en adelante
+C 0x8642 su dinero
+C 0x8645 no le llega
+C 0x864B su dinero
+C 0x864E el objeto, a su hueco
+C 0x8652 que objeto es cada opcion
+C 0x8659 limpia el cuadro de texto
+C 0x865C la tendera da las gracias
+C 0x865F escribe el texto de HL en el cuadro
+C 0x8662 los ocho huecos, en dos filas de cuatro
+C 0x866B limpia el cuadro de texto
+C 0x8671 escribe el texto de HL en el cuadro
+C 0x8677 limpia el cuadro de texto
+C 0x86D3 la orden del dibujo del de los monos
+C 0x86D6 da al VDP la orden de 15 bytes de HL
+C 0x86D9 lo que cuenta el de los monos
+C 0x86DC si juega
+C 0x86DF la respuesta: 0 si, 1 no
+C 0x86E6 la musica de los monos
+C 0x86E8 toca lo que diga A y, si es musica, la apunta
+C 0x86EB «probemos»
+C 0x86EE escribe el texto de HL en el cuadro
+C 0x86F1 la orden del dibujo de los tres arboles
+C 0x86F4 da al VDP la orden de 15 bytes de HL
+C 0x86F7 pasa el dibujo que hay preparado a la ventana grande
+C 0x86FD limpia el cuadro de texto
+C 0x8700 musica de la ciudad
+C 0x8702 toca lo que diga A y, si es musica, la apunta
+C 0x8705 si quiere repetir
+C 0x8708 escribe el texto de HL en el cuadro
+C 0x870B otra vez
+C 0x8712 «No, gracias»
+C 0x8715 escribe el texto de HL en el cuadro
+C 0x8718 limpia el cuadro de texto
+C 0x874B la direccion de la rutina
+C 0x8ACC la ultima cifra
+C 0x8AD6 HL entre DE: cociente en HL, resto en DE
+C 0x8AD9 la cifra
+C 0x8AE2 las cinco cifras
+C 0x8AE5 los ceros de delante
+C 0x8AE8 los ceros de delante
+C 0x8AEC en blanco
+C 0x8AF1 ya solo quedan cifras de verdad
+C 0x8AF5 las cuatro ultimas cifras
+C 0x8AF8 escribe el texto de HL en la columna E y la linea D
+C 0x8B00 las tres ultimas cifras
+C 0x8B03 escribe el texto de HL en la columna E y la linea D
+C 0x8B0B las dos ultimas cifras
+C 0x8B0E escribe el texto de HL en la columna E y la linea D
+C 0x8B16 la ultima cifra
+C 0x8B19 escribe el texto de HL en la columna E y la linea D
+C 0x8B1D HL en cinco letras
+C 0x8B2A la ficha del que juega: su turno, de 1 a 4
+C 0x8B30 la columna de cada cosa del marco
+C 0x8B32 que heroe es
+C 0x8B3A la ficha del que juega: su turno, de 1 a 4
+C 0x8B4F los ocho huecos, en dos filas de cuatro
+C 0x8B54 que heroe es
+C 0x8B57 A por L, en DE
+C 0x8B60 la orden que pinta el nombre
+C 0x8B63 da al VDP la orden de 15 bytes de HL
+C 0x8B68 la ficha del que juega: su turno, de 1 a 4
+C 0x8B6C A por L, en DE
+C 0x8B75 los hombres que puede llevar
+C 0x8B7B sus hombres
+C 0x8B84 sus MP
+C 0x8B8D su dinero
+C 0x8B96 los dados de su ataque
+C 0x8B9F los puntos fijos de su ataque
+C 0x8BA8 su DF
+C 0x8BB3 A por L, en DE
+C 0x8BB7 la orden que pinta la cara
+C 0x8BBD 56 puntos cada uno
+C 0x8BC1 el gesto de la cara
+C 0x8BC4 la orden que pinta la cara
+C 0x8BC7 da al VDP la orden de 15 bytes de HL
+C 0x8BCC la columna del objeto
+C 0x8BD1 la linea del objeto
+C 0x8BD4 del primero, el arma
+C 0x8BE0 por ocho: su columna en la lamina
+C 0x8BE2 el dibujo mide 8 puntos
+C 0x8BE3 la orden que pinta un objeto
+C 0x8BE6 la orden que pinta un objeto
+C 0x8BE9 da al VDP la orden de 15 bytes de HL
+C 0x8BF2 la columna del objeto
+C 0x8BF7 la columna del objeto
+C 0x8C01 la columna del objeto
+C 0x8C06 la linea del objeto
+C 0x8C39 las fichas de los tres, como al principio
+C 0x8C3C las fichas de los tres monos
+C 0x8C42 33 bytes
+C 0x8C44 limpia el cuadro de texto
+C 0x8C47 los nombres de los tres, abajo
+C 0x8C4A escribe el texto de HL en el cuadro
+C 0x8C4D lo torpe que es cada uno: de 64 a 255
+C 0x8C54 lo torpe que es el primero
+C 0x8C61 lo torpe que es el segundo
+C 0x8C6F lo torpe que es el tercero
+C 0x8C74 la suma de lo torpes que son los tres
+C 0x8C77 las fichas de los tres monos
+C 0x8C7B la suma de los tres
+C 0x8C7E se paga diez veces la parte que le toca de la torpeza de los tres
+C 0x8C81 la ficha del segundo
+C 0x8C88 se paga diez veces la parte que le toca de la torpeza de los tres
+C 0x8C92 se paga diez veces la parte que le toca de la torpeza de los tres
+C 0x8C95 por cual y cuanto
+C 0x8C98 los tres monos, por turno
+C 0x8C9F un cuadro
+C 0x8CA2 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8CA5 2: resbala
+C 0x8CA9 63 (hex.): el suelo
+C 0x8CB0 un numero al azar, de 0 a 65535
+C 0x8CB3 lo torpe que es
+C 0x8CB6 el doble de su numero
+C 0x8CBC si sale menor, resbala: cuanto mas alto su numero, mas resbala
+C 0x8CC0 la linea, la fraccion
+C 0x8CC3 la linea
+C 0x8CC6 la linea de antes
+C 0x8CC9 lo que sube, con su fraccion
+C 0x8CD1 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8CD4 cambia de mano
+C 0x8CD6 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8CD9 la linea, la fraccion
+C 0x8CDC la linea
+C 0x8CDF cuadros hasta el cambio
+C 0x8CE4 al azar, cambia de paso
+C 0x8CE9 de 40 a 103
+C 0x8CEB lo que trepa en cada cuadro
+C 0x8CF5 de 60 a 119 cuadros
+C 0x8CFC la linea
+C 0x8CFF 0D: la copa
+C 0x8D03 el siguiente
+C 0x8D06 la ficha siguiente
+C 0x8D0E ruido de resbalar
+C 0x8D10 toca lo que diga A y, si es musica, la apunta
+C 0x8D13 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8D17 de 4 a 11 cuadros
+C 0x8D1E cuadros hasta el cambio
+C 0x8D21 cuadros hasta el cambio
+C 0x8D26 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8D2A cuadros hasta el cambio
+C 0x8D2E la linea
+C 0x8D31 dos lineas
+C 0x8D37 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8D3B a donde baja
+C 0x8D42 cual de los tres
+C 0x8D46 cual ha ganado
+C 0x8D49 quien ha ganado
+C 0x8D4F quien ha ganado
+C 0x8D52 escribe el texto de HL en la columna E y la linea D
+C 0x8D55 musica de la llegada
+C 0x8D57 toca lo que diga A y, si es musica, la apunta
+C 0x8D5C la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8D65 diez cuadros cada postura
+C 0x8D6E la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8D71 las posturas de 3 a 6
+C 0x8D78 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8D7E ruido de resbalar
+C 0x8D80 toca lo que diga A y, si es musica, la apunta
+C 0x8D86 las fichas de los tres monos
+C 0x8D90 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8D93 el que gana se queda arriba
+C 0x8D97 la linea
+C 0x8D9E dos lineas
+C 0x8DA0 la linea
+C 0x8DA3 la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x8DA7 el dibujo nuevo
+C 0x8DB5 cual ha ganado
+C 0x8DB9 por cual se apuesta
+C 0x8DBC por el que aposto
+C 0x8DC0 once bytes cada ficha
+C 0x8DC9 las fichas de los tres monos
+C 0x8DCF cuanto se apuesta
+C 0x8DD2 lo que habia apostado
+C 0x8DD8 se paga diez veces la parte que le toca de la torpeza de los tres
+C 0x8DDB el premio, en letras: n.n
+C 0x8DE1 escribe el texto de HL en la columna E y la linea D
+C 0x8DE4 la orden que limpia el cartel del premio
+C 0x8DE7 da al VDP la orden de 15 bytes de HL
+C 0x8DEA cuanto se apuesta
+C 0x8DED la parte que le tocaba
+C 0x8DF0 HL por A, y se queda con lo de encima
+C 0x8DF3 por diez
+C 0x8E06 lo que gana
+C 0x8E09 «^»: espera una tecla
+C 0x8E0F escribe el texto de HL en la columna E y la linea D
+C 0x8E12 se suma al dinero
+C 0x8E13 su dinero
+C 0x8E17 no mas de 9999
+C 0x8E24 su dinero
+C 0x8E2B «Fallaste»
+C 0x8E31 escribe el texto de HL en la columna E y la linea D
+C 0x8E4D lo torpe que es
+C 0x8E52 la suma de lo torpes que son los tres
+C 0x8E56 HL entre DE
+C 0x8E59 lo suyo, entre la suma de los tres
+C 0x8E5C el premio, en decimal
+C 0x8E60 suma, por cada bit, lo que vale
+C 0x8E63 en decimal
+C 0x8E6B la segunda cifra
+C 0x8E77 el premio, en letras: n.n
+C 0x8E7A el premio, en letras: n.n
+C 0x8E7D la columna
+C 0x8E85 escribe el texto de HL en la columna E y la linea D
+C 0x8E93 la opcion senalada
+C 0x8E98 su columna
+C 0x8E9D si se pinta o se borra
+C 0x8EA0 la orden que pinta la flecha de la apuesta
+C 0x8EA3 da al VDP la orden de 15 bytes de HL
+C 0x8EA6 la opcion senalada
+C 0x8EB0 su columna
+C 0x8EB5 si se pinta o se borra
+C 0x8EB8 la orden que pinta la flecha de la apuesta
+C 0x8EBB da al VDP la orden de 15 bytes de HL
+C 0x8EC1 lo que se acaba de apretar
+C 0x8EC4 izquierda
+C 0x8EC8 derecha
+C 0x8ECC la barra
+C 0x8ED0 SHIFT
+C 0x8ED4 lo deja
+C 0x8ED6 toca lo que diga A y, si es musica, la apunta
+C 0x8EDB ruido de mover la flecha
+C 0x8EDD toca lo que diga A y, si es musica, la apunta
+C 0x8EE0 la opcion senalada
+C 0x8EE8 la opcion senalada
+C 0x8EEE ruido de mover la flecha
+C 0x8EF0 toca lo que diga A y, si es musica, la apunta
+C 0x8EF3 la opcion senalada
+C 0x8EFC la opcion senalada
+C 0x8F02 ruido de aceptar
+C 0x8F04 toca lo que diga A y, si es musica, la apunta
+C 0x8F07 la opcion senalada
+C 0x8F0A por cual se apuesta
+C 0x8F0D «Cuanto apuestas?»
+C 0x8F13 escribe el texto de HL en la columna E y la linea D
+C 0x8F16 empieza en cien
+C 0x8F19 cuanto se apuesta
+C 0x8F1C cuanto se apuesta
+C 0x8F26 un cuadro
+C 0x8F29 lo que se acaba de apretar
+C 0x8F2C arriba
+C 0x8F30 bit 1: que diga que no
+C 0x8F34 la barra
+C 0x8F38 SHIFT: no juega
+C 0x8F3C lo deja
+C 0x8F3E toca lo que diga A y, si es musica, la apunta
+C 0x8F41 catorce blancos
+C 0x8F47 escribe el texto de HL en la columna E y la linea D
+C 0x8F5C cuanto se apuesta
+C 0x8F60 despues de mil, cien
+C 0x8F68 antes de cien, mil
+C 0x8F6F cuanto se apuesta
+C 0x8F74 cuanto se apuesta
+C 0x8F78 despues de mil, cien
+C 0x8F80 antes de cien, mil
+C 0x8F8A cuanto se apuesta
+C 0x8F8F cuanto se apuesta
+C 0x8F92 su dinero
+C 0x8F9C su dinero
+C 0x8FA2 ruido de aceptar
+C 0x8FA4 toca lo que diga A y, si es musica, la apunta
+C 0x8FA8 ruido de no
+C 0x8FAA toca lo que diga A y, si es musica, la apunta
+C 0x8FCD un paso atras
+C 0x8FD1 cuantos bits hay que sacar
+C 0x8FD5 el cociente, a cero
+C 0x8FDE lo que queda
+C 0x8FE2 menos el divisor
+C 0x8FEC el bit entra en el cociente
+C 0x8FF3 y el divisor baja uno
+C 0x9000 el redondeo
+C 0x904D la columna
+C 0x9050 la linea
+C 0x9058 cual es
+C 0x905B la postura: 0 y 1 trepa, 2 resbala, 3 a 6 celebra
+C 0x9062 16 lineas cada mono
+C 0x9069 la orden que pinta un mono
+C 0x906D 16 puntos cada postura
+C 0x9071 la postura
+C 0x907E la orden que pinta un mono
+C 0x9081 da al VDP la orden de 15 bytes de HL
+C 0x9084 la orden que lo ensena
+C 0x9087 da al VDP la orden de 15 bytes de HL
+C 0x90AC la orden que borra un mono
+C 0x90B5 la orden que borra un mono
+C 0x90B8 da al VDP la orden de 15 bytes de HL
+C 0x90D3 el resultado, un bit a la izquierda
+C 0x90D5 el bit que toca
+C 0x90D9 estaba puesto: suma
+C 0x90DE deja los dieciseis bits de arriba
+C 0x90E3 L por H, bit a bit
+C 0x90EB el bit estaba puesto: suma
+C 0x9108 el resultado, en HL
+C 0x910A si es negativo
+C 0x910E le cambia el signo
+C 0x910F y se lo vuelve a cambiar
+C 0x9115 multiplica como si no lo fuera
+C 0x9119 y se lo vuelve a cambiar
+C 0x9120 un bit cada vez, ocho seguidas
+C 0x9128 el bit estaba puesto: suma
+C 0x915B el byte que pasa de dieciseis bits
+C 0x915F el bit siguiente baja al resto
+C 0x9162 si cabe, un 1
+C 0x9167 no cabia: se deshace
+C 0x9169 el bit siguiente baja al resto
+C 0x916C si cabe, un 1
+C 0x9171 no cabia: se deshace
+C 0x9173 el bit siguiente baja al resto
+C 0x9176 si cabe, un 1
+C 0x917B no cabia: se deshace
+C 0x917D el bit siguiente baja al resto
+C 0x9180 si cabe, un 1
+C 0x9185 no cabia: se deshace
+C 0x9187 el bit siguiente baja al resto
+C 0x918A si cabe, un 1
+C 0x918F no cabia: se deshace
+C 0x9191 el bit siguiente baja al resto
+C 0x9194 si cabe, un 1
+C 0x9199 no cabia: se deshace
+C 0x919B el bit siguiente baja al resto
+C 0x919E si cabe, un 1
+C 0x91A3 no cabia: se deshace
+C 0x91A5 el bit siguiente baja al resto
+C 0x91A8 si cabe, un 1
+C 0x91AD no cabia: se deshace
+C 0x91B0 guarda los registros
+C 0x91B2 primero, el byte alto
+C 0x91BA y luego, el bajo
+C 0x91C3 la semilla de la biblioteca, por tres
+C 0x91CC la semilla nueva
+C 0x91CD la semilla del azar
+C 0x91D4 la semilla de la biblioteca, por tres
+C 0x91DD la semilla nueva
+C 0x91DE la semilla del azar
+C 0x91E4 multiplica el azar por el tope
+C 0x91EF un cuadro
+C 0x91F2 lo que contestara el ordenador
+C 0x91F5 arriba
+C 0x91F9 bit 1: que diga que no
+C 0x91FD un numero al azar de 0 a 255, en A
+C 0x9200 si no hay orden, a cara o cruz
+C 0x9206 da por contestado el si o no
+C 0x9209 la respuesta: 0 si, 1 no
+C 0x920E ruido de mover la flecha
+C 0x9210 toca lo que diga A y, si es musica, la apunta
+C 0x9216 la flecha del SI
+C 0x921B la flecha del NO
+C 0x9221 escribe el texto de HL en la columna E y la linea D
+C 0x9224 los 30 cuadros que el ordenador espera antes de contestar
+C 0x9227 da por contestado el si o no
+C 0x922A 100: las centenas
+C 0x9232 10: las decenas
+C 0x9237 a la mitad de arriba
+C 0x9240 y las unidades, abajo
+C 0x9244 cuantas veces cabe C en A
+C 0x9246 una mas
+C 0x924A se ha pasado: devuelve lo que sobra
+C 0x9256 los valores de los ocho bits
+C 0x925C el bit que toca
+C 0x925E si esta puesto, suma lo suyo
+C 0x9261 el valor del bit siguiente
+C 0x9267 lo que vale ese bit
+C 0x9268 a las dos ultimas cifras
+C 0x926B suma de dos en dos cifras
+C 0x9270 y lo que se lleva, a las dos primeras
+C 0x928A 10000, 1000, 100 y 10
+C 0x9291 10000, 1000, 100 o 10
+C 0x9299 cuantas veces cabe
+C 0x929F una cifra en cada mitad del byte
+C 0x92B1 a los cuatro bits de arriba
+C 0x92C7 10000, 1000, 100 y 10
+C 0x92CD 10000, 1000, 100 o 10
+C 0x92D3 la mitad de abajo del byte
+C 0x92DA o la de arriba
+C 0x92E5 lo que vale, tantas veces como diga
+C 0x92F1 lo que se multiplica
+C 0x92F7 3 bytes
+C 0x9300 3 bytes
+C 0x931A lo que se multiplica
+C 0x9323 3 bytes
+C 0x9334 dos cifras en cada byte
+C 0x9337 la de la derecha
+C 0x933E la de la izquierda
+C 0x9349 el byte anterior
+C 0x935A de dos en dos cifras, de derecha a izquierda
+C 0x935F ajusta a decimal
+C 0x9365 con lo que se lleva
+C 0x936D la cifra de la izquierda

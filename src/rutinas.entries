@@ -1,0 +1,3 @@
+!saltos 0xC800 39   # la tabla de saltos del principio
+0xC875   # `jp (hl)`: la llaman para saltar a HL
+0xC8BF   # nadie la llama

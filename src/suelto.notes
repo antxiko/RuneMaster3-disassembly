@@ -1,0 +1,241 @@
+# Notas de Rune Master III, suelto. L nombre, C comentario, D datos
+D 0x40CA 0x40CC a_donde_va_la_linea A donde va la linea
+D 0x40CC 0x40CE de_donde_sale De donde sale
+D 0x41C5 0x41D6 los_registros_16_a_23_y_1 Los registros 16 a 23 y 1 a 7
+D 0x41D6 0x41F6 los_colores Los colores
+D 0x41F6 0x4205 la_orden_que_borra_la_pantalla La orden que borra la pantalla
+D 0x4243 0x4253 los_numeros_del_giro_angulo_esquina_me Los numeros del giro: angulo, esquina, medidas, donde empieza y donde esta la cara
+D 0x437A 0x447A los_senos_de_media_vuelta_128_angulos Los senos de media vuelta: 128 angulos, y 100 (hex.) es uno
+D 0x447A 0x4480 sitio_de_trabajo Sitio de trabajo
+D 0x4480 0x4481 la_columna_en_la_cara_vieja La columna en la cara vieja
+D 0x4481 0x4482 la_linea_en_la_cara_vieja La linea en la cara vieja
+D 0x4482 0x4483 el_angulo El angulo
+D 0x4483 0x4484 la_columna_desde_el_centro La columna, desde el centro
+D 0x4484 0x4485 la_linea_desde_el_centro La linea, desde el centro
+D 0x4485 0x4487 la_columna_de_la_izquierda La columna de la izquierda
+D 0x4487 0x4489 lo_mas_lejos_que_se_puede_ir Lo mas lejos que se puede ir
+D 0x4489 0x448A columnas_que_faltan Columnas que faltan
+D 0x448A 0x448B lineas_que_faltan Lineas que faltan
+D 0x448B 0x448D cuantas_columnas Cuantas columnas
+D 0x448D 0x448F a_donde_va_el_punto A donde va el punto
+D 0x448F 0x4491 el_centro_de_la_cara El centro de la cara
+D 0x4491 0x4492 lo_que_mide_una_linea Lo que mide una linea
+D 0x4492 0x4600 lo_que_habia_en_la_memoria_al Lo que habia en la memoria al grabar: el mismo programa, mas arriba, y la tabla otra vez
+L 0x4000 empieza Gira una cara de los heroes sin parar. Usa la biblioteca del juego, y nadie lo carga
+L 0x4064 otra_vuelta Sin fin
+L 0x4090 espera_y_mira Nadie llega: espera un cuadro y vuelve a esperar
+L 0x4096 trae_la_cara De la VRAM a 7000: 56 por 56 puntos
+L 0x40A4 una_linea
+L 0x40CE ensena_la_cara Al lado de la original
+L 0x40DC una_linea_mas
+L 0x4102 separa_los_puntos Un punto por byte
+L 0x410C dos_puntos
+L 0x4126 junta_los_puntos Dos puntos por byte
+L 0x4130 junta_dos
+L 0x4143 espera_un_cuadro Nadie la llama
+L 0x414D interrupcion
+L 0x415E interrupcion_con_la_bios
+L 0x4160 cada_cuadro
+L 0x4182 prepara_el_vdp
+L 0x4205 pantalla_y_sprites
+L 0x420B ni_pantalla_ni_sprites Nadie la llama
+L 0x4211 enciende_la_pantalla
+L 0x4218 apaga_la_pantalla
+L 0x421F con_sprites
+L 0x4226 sin_sprites
+L 0x422B escribe_r8
+L 0x4232 escribe_r1
+L 0x4237 escribe_el_registro
+L 0x4253 gira Por cada punto de la cara nueva, busca de que punto de la vieja sale
+L 0x426E mira_la_linea
+L 0x4289 copia_el_punto
+L 0x42AC siguiente_punto
+L 0x42CD multiplica
+L 0x42D4 mas_a_la_izquierda
+L 0x42D5 mira_un_bit
+L 0x42E0 multiplica_con_signo
+L 0x4301 cambia_el_signo
+L 0x4309 columna_girada Columna por coseno, menos linea por seno
+L 0x4321 linea_girada Columna por seno, mas linea por coseno
+L 0x4336 redondea
+L 0x433E por_el_coseno El coseno es el seno de un cuarto de vuelta mas alla
+L 0x4340 por_el_seno E por el seno de A
+L 0x435B un_bit_del_seno
+L 0x436F pone_el_signo
+C 0x4001 la pila, en D800
+C 0x4006 FD9A: el gancho de la interrupcion
+C 0x400C a donde salta el gancho
+C 0x400F quita la interrupcion de cuadro en R#1
+C 0x4012 el puerto del VDP, a la pila mientras quita la BIOS
+C 0x4016 la RAM en la pagina 0
+C 0x4020 la interrupcion, en 0038
+C 0x4022 la interrupcion, en 0038
+C 0x4025 «Vacio»
+C 0x402B los chips que ha encontrado
+C 0x402E la pantalla, a cero
+C 0x4031 da al VDP la orden de 15 bytes de HL
+C 0x4034 las caras de los heroes 1 y 2: sector 2CF
+C 0x4037 24 sectores
+C 0x4039 B sectores desde el HL, a 8000
+C 0x403F arriba a la izquierda de la primera pagina
+C 0x4042 descomprime HL en la VRAM, DE; primera mitad
+C 0x4045 los colores de la partida
+C 0x4048 pone de golpe los 32 bytes de colores de HL
+C 0x404B los chips que ha encontrado
+C 0x404E de 7000 a BFFF, a cero
+C 0x405B trae la cara a la memoria
+C 0x405E un byte por punto
+C 0x4061 26 sectores
+C 0x4064 los numeros del giro: dieciseis bytes
+C 0x4067 el angulo
+C 0x406D de 8000 a 0100
+C 0x406F la gira
+C 0x4072 y la vuelve a juntar, dos puntos por byte
+C 0x4075 a la pantalla
+C 0x4078 los numeros del giro: angulo, esquina, medidas, donde empieza y donde esta la cara
+C 0x407B 10 (hex.) de 100: un dieciseisavo de vuelta mas
+C 0x407D los numeros del giro: angulo, esquina, medidas, donde empieza y donde esta la cara
+C 0x4080 borra donde se gira
+C 0x408D sin fin
+C 0x4099 a donde va la linea
+C 0x409C desde la esquina de arriba
+C 0x409F de donde sale
+C 0x40A2 56 lineas
+C 0x40A5 de donde sale
+C 0x40A8 a donde va la linea
+C 0x40AC 28 bytes: 56 puntos
+C 0x40AF BC bytes de la VRAM a la memoria
+C 0x40B2 de donde sale
+C 0x40B5 la linea siguiente
+C 0x40B9 de donde sale
+C 0x40BC a donde va la linea
+C 0x40C3 a donde va la linea
+C 0x40CE columna 56
+C 0x40D1 a donde va la linea
+C 0x40D7 de donde sale
+C 0x40DA 56 lineas
+C 0x40DD de donde sale
+C 0x40E0 a donde va la linea
+C 0x40E7 BC bytes de HL a la VRAM, DE; primera mitad
+C 0x40EA de donde sale
+C 0x40F1 de donde sale
+C 0x40F4 a donde va la linea
+C 0x40FB a donde va la linea
+C 0x4105 56 lineas y una columna de mas
+C 0x410D el de la izquierda
+C 0x4110 cuatro bits
+C 0x4115 y el de la derecha
+C 0x411E un cero al final de cada linea
+C 0x4131 el de la izquierda, arriba
+C 0x4136 y el de la derecha
+C 0x413D el de sobra
+C 0x4143 la interrupcion la pone a 0
+C 0x4148 la interrupcion lo pone a 0
+C 0x414D guarda todos los registros
+C 0x4156 tambien los registros de reserva
+C 0x4157 los de indice tambien
+C 0x415E la direccion de vuelta a la BIOS sobra
+C 0x4160 puerto de lectura del VDP
+C 0x4164 el estado 0: quita el aviso
+C 0x4167 si hay colores nuevos
+C 0x416B un cuadro de musica
+C 0x416E ya ha pasado el cuadro
+C 0x416F un cuadro mas
+C 0x4172 los devuelve, en el orden contrario
+C 0x4176 y los devuelve en el orden contrario
+C 0x4177 los registros, como estaban
+C 0x4178 los de reserva
+C 0x417A los de reserva
+C 0x417B los de reserva
+C 0x417C los de reserva
+C 0x417E y sale abriendo la interrupcion
+C 0x4183 puerto de escritura del VDP
+C 0x418A R#0: SCREEN 5
+C 0x418F registro 0: modo de pantalla
+C 0x4195 R#1: apagada
+C 0x419A registro 1: pantalla e interrupcion
+C 0x419E copia del registro 8 del VDP
+C 0x41A1 R#8: sin sprites
+C 0x41A5 copia del registro 8 del VDP
+C 0x41AA registro 8: sprites
+C 0x41AE copia del registro 9 del VDP
+C 0x41B1 R#9: 192 lineas, a 60 Hz
+C 0x41B3 copia del registro 9 del VDP
+C 0x41B8 registro 9: lineas y cuadros por segundo
+C 0x41BC los registros 16 a 23 y 1 a 7
+C 0x41BF el primer byte dice por que puerto
+C 0x4211 copia del registro 1 del VDP
+C 0x4214 enciende
+C 0x4218 copia del registro 1 del VDP
+C 0x421B apaga
+C 0x421F copia del registro 8 del VDP
+C 0x4226 copia del registro 8 del VDP
+C 0x422B copia del registro 8 del VDP
+C 0x4232 registro 1
+C 0x4234 copia del registro 1 del VDP
+C 0x4238 puerto de escritura del VDP
+C 0x4253 el angulo
+C 0x4256 columna y linea desde el centro
+C 0x425A la columna en la cara vieja
+C 0x425D la columna en la cara vieja
+C 0x4260 si es negativa, sin el signo
+C 0x4266 lo mas lejos que se puede ir
+C 0x426A se sale de la cara: no hay punto
+C 0x426E el angulo
+C 0x4271 la columna, desde el centro
+C 0x4275 la linea en la cara vieja
+C 0x4278 la linea en la cara vieja
+C 0x4281 lo mas lejos que se puede ir
+C 0x4289 lo que mide una linea
+C 0x428C por 57, lo que mide una linea
+C 0x428D la linea en la cara vieja
+C 0x4290 donde esta
+C 0x4293 la columna en la cara vieja
+C 0x4298 con su signo
+C 0x429D mas la columna
+C 0x429E desde el centro de la cara
+C 0x42A4 el punto
+C 0x42A7 el punto, a la cara nueva
+C 0x42A9 a donde va el punto
+C 0x42AC la columna, desde el centro
+C 0x42AF y la siguiente columna
+C 0x42B0 columnas que faltan
+C 0x42B7 otra linea
+C 0x42BB desde la columna de la izquierda
+C 0x42BE la columna, desde el centro
+C 0x42C1 la linea, desde el centro
+C 0x42C5 lineas que faltan
+C 0x42C8 quedan lineas
+C 0x42D5 ya no quedan bits
+C 0x42DA el bit estaba puesto: suma
+C 0x42E2 A, sin signo
+C 0x42E4 y apunta que era negativo
+C 0x42E9 L, sin signo
+C 0x42F1 y apunta que era negativo
+C 0x42F4 los dos sin signo
+C 0x42F7 si uno de los dos era negativo, el resultado tambien
+C 0x4301 uno menos
+C 0x4303 y del reves, los dos bytes
+C 0x430C por el coseno
+C 0x4313 por el seno
+C 0x4316 lo segundo, a DE
+C 0x4317 menos
+C 0x431E la parte entera
+C 0x4324 por el seno
+C 0x432B por el coseno
+C 0x432F mas
+C 0x4339 medio punto o mas sube al siguiente
+C 0x433E un cuarto de vuelta: 40 (hex.) de 100
+C 0x4341 media vuelta; la otra media es igual, con el signo cambiado
+C 0x4343 dos bytes cada angulo
+C 0x4348 la tabla de senos: 100 (hex.) es uno
+C 0x4349 los senos de media vuelta: 128 angulos, y 100 (hex.) es uno
+C 0x4356 E, con su signo
+C 0x435D no quedan bits
+C 0x4360 el bit de mas abajo del seno
+C 0x4364 si esta puesto, suma
+C 0x4368 E, el doble para el bit siguiente
+C 0x436F el angulo, otra vez
+C 0x4371 de la primera media vuelta
+C 0x4372 del otro lado: el signo contrario
+C 0x4373 y del reves, los dos bytes

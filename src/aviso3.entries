@@ -1,0 +1,5 @@
+0x4000
+0x4121 # interrupcion, en 0038
+0x4132 # en FD9A
+0x4668
+0x45C8  # nadie la llama

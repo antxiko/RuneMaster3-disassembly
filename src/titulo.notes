@@ -1,0 +1,671 @@
+# Notas de Rune Master III, titulo. L nombre, C comentario, D datos
+D 0x4137 0x4146 la_orden_que_coloca_el_paisaje La orden que coloca el paisaje
+D 0x4146 0x4155 la_linea_del_paisaje La linea del paisaje
+D 0x41B3 0x41C2 la_orden_que_borra_el_cartel La orden que borra el cartel
+D 0x41C2 0x41D1 la_orden_que_coloca_a_los_tres La orden que coloca a los tres
+D 0x420A 0x4219 la_orden_que_fija_el_cartel La orden que fija el cartel
+D 0x4219 0x421B la_orden_que_sube_el_cartel La orden que sube el cartel
+D 0x421B 0x4220 cuanto_se_ve_del_cartel Cuanto se ve del cartel
+D 0x4220 0x4223 en_que_pagina En que pagina
+D 0x4223 0x4228 la_linea_del_cartel La linea del cartel
+D 0x452A 0x4532 donde_va_cada_heroe Donde va cada heroe
+D 0x4532 0x4534 que_heroe_ha_cogido_cada_uno Que heroe ha cogido cada uno
+D 0x4534 0x4536 los_dos_ultimos Los dos ultimos
+D 0x4536 0x4538 la_orden_que_pinta_la_cara La orden que pinta la cara
+D 0x4538 0x453A su_linea_en_la_lamina Su linea en la lamina
+D 0x453A 0x453C la_columna_donde_va La columna donde va
+D 0x453C 0x4545 la_linea_donde_va La linea donde va
+D 0x4545 0x4547 la_orden_de_medio_nombre La orden de medio nombre
+D 0x4547 0x4549 su_linea_en_la_lamina_4547 Su linea en la lamina
+D 0x4549 0x454B la_columna_donde_va_4549 La columna donde va
+D 0x454B 0x4554 la_linea_donde_va_454B La linea donde va
+D 0x4554 0x4556 la_orden_del_otro_medio_nombre La orden del otro medio nombre
+D 0x4556 0x4558 su_linea_en_la_lamina_4556 Su linea en la lamina
+D 0x4558 0x455A la_columna_donde_va_4558 La columna donde va
+D 0x455A 0x4563 la_linea_donde_va_455A La linea donde va
+D 0x4563 0x4572 la_orden_que_borra_la_pantalla La orden que borra la pantalla
+D 0x4572 0x4576 la_orden_que_pinta_la_flecha La orden que pinta la flecha
+D 0x4576 0x4578 la_columna_de_la_flecha La columna de la flecha
+D 0x4578 0x4580 la_linea_de_la_flecha La linea de la flecha
+D 0x4580 0x4581 si_se_pinta_o_se_borra Si se pinta o se borra
+D 0x4581 0x45D1 player_1_a_player_4 «PLAYER 1» a «PLAYER 4»
+D 0x46B6 0x46B9 el_numero_de_cada_disco_1_2 El numero de cada disco: 1, 2 y 3
+D 0x46FC 0x470D los_registros_16_a_23_y_1 Los registros 16 a 23 y 1 a 7
+D 0x4713 0x4722 la_orden_que_borra_la_vram La orden que borra la VRAM
+D 0x4779 0x477B la_orden_que_copia_una_casilla La orden que copia una casilla
+D 0x477B 0x477C la_linea_en_la_lamina La linea en la lamina
+D 0x477C 0x477D de_que_pagina De que pagina
+D 0x477D 0x477F la_columna_donde_va_477D La columna donde va
+D 0x477F 0x4780 la_linea_donde_va_477F La linea donde va
+D 0x4780 0x4788 a_que_pagina A que pagina
+D 0x47B7 0x47BE el_sector_0_para_mirar_el_disco El sector 0, para mirar el disco
+D 0x47BF 0x47C6 la_partida_guardada La partida guardada
+D 0x47C7 0x47CE los_dibujos_del_titulo_sector_cuantos Los dibujos del titulo: sector, cuantos, donde y como
+D 0x47CE 0x47D5 las_casillas_de_los_menus Las casillas de los menus
+D 0x47D5 0x47DC el_cartel El cartel
+D 0x47DC 0x47E3 los_tres_generales Los tres generales
+D 0x47E3 0x47EA dibujo_del_titulo Dibujo del titulo
+D 0x47EA 0x47F1 dibujo_del_titulo_47EA Dibujo del titulo
+D 0x47F1 0x47F8 dibujo_del_titulo_47F1 Dibujo del titulo
+D 0x47F8 0x47FF dibujo_del_titulo_47F8 Dibujo del titulo
+D 0x47FF 0x481A las_caras_de_los_heroes_1_y Las caras de los heroes 1 y 2
+D 0x481A 0x4835 las_caras_de_los_heroes_3_y Las caras de los heroes 3 y 4
+D 0x4835 0x4850 las_piezas_de_las_caras_de_los Las piezas de las caras de los generales
+D 0x4850 0x486B las_baldosas_del_mapa Las baldosas del mapa
+D 0x486B 0x4887 el_mapa El mapa
+D 0x4887 0x48A2 el_marco_de_la_partida El marco de la partida
+D 0x48AE 0x48CE todo_negro Todo negro
+D 0x48CE 0x48EE los_colores_de_los_tres_generales Los colores de los tres generales
+D 0x48EE 0x490E los_colores_del_paisaje Los colores del paisaje
+D 0x490E 0x498E los_colores_del_menu_uno_por_opcion Los colores del menu, uno por opcion
+D 0x498E 0x49AE los_colores_de_elegir_heroe Los colores de elegir heroe
+D 0x4B8E 0x4B92 el_letrero_que_hay_que_buscar El letrero que hay que buscar
+D 0x4B92 0x4B96 el_letrero_que_hay_que_buscar_opll El letrero que hay que buscar: «OPLL»
+D 0x4C02 0x4C08 las_fichas_de_salida_de_cada_historia Las fichas de salida de cada historia
+D 0x4C12 0x4C18 como_se_ordena_cada_mapa Como se ordena cada mapa
+D 0x4D18 0x4D1A de_donde_sale_la_mitad_izquierda De donde sale la mitad izquierda
+D 0x4D1A 0x4D1C de_donde_sale_la_mitad_derecha De donde sale la mitad derecha
+D 0x4D1C 0x4D1E a_donde_va A donde va
+D 0x4D4C 0x4E0E por_que_sprite_va Por que sprite va
+D 0x4E0E 0x4E2E los_colores_de_los_dados Los colores de los dados
+D 0x4E2E 0x53AE los_dibujos_de_los_dados Los dibujos de los dados
+D 0x53AE 0x53B6 mete_el_disco_n «Mete el disco n»
+D 0x53B6 0x53FD elige_la_historia «Elige la historia»
+D 0x53FD 0x56FD el_menu_de_historias_por_casillas El menu de historias, por casillas
+D 0x56FD 0x59FD el_menu_de_empezar_o_seguir El menu de empezar o seguir
+D 0x59FD 0x5CFD el_menu_de_cuantos_juegan El menu de cuantos juegan
+D 0x5D8B 0x8000 lo_que_habia_en_la_memoria_al Lo que habia en la memoria al grabar: el final del menu de cuantos juegan, repetido, y E5
+L 0x4000 empieza Lo carga el arranque del disco 1
+L 0x410B baja_el_paisaje
+L 0x4128 espera_o_tecla
+L 0x4155 los_tres_generales
+L 0x41A9 espera_el_titulo
+L 0x41D1 sube_el_cartel Tres mil cuatrocientos... de abajo arriba, linea a linea, turnando dos paginas
+L 0x4228 al_menu
+L 0x4232 menu_de_historias Las tres, cada una con su disco
+L 0x425A ilumina_la_opcion El color de la elegida cambia; los demas, no
+L 0x4270 espera_la_historia
+L 0x4297 historia_anterior
+L 0x42AA historia_siguiente
+L 0x42BE menu_de_partida Empezar de nuevo o seguir la guardada
+L 0x42E7 espera_la_partida
+L 0x4308 la_otra
+L 0x4318 menu_de_jugadores
+L 0x4341 espera_los_jugadores
+L 0x435B uno_menos
+L 0x436E uno_mas
+L 0x4382 elige_los_heroes
+L 0x43B2 pinta_un_heroe
+L 0x440D elige_uno
+L 0x440E mueve_la_flecha
+L 0x4439 espera_el_heroe
+L 0x4465 cambia_de_fila
+L 0x4475 cambia_de_columna
+L 0x4485 lo_coge
+L 0x44C6 reparte_los_demas Los que nadie ha querido los lleva el ordenador
+L 0x44C8 busca_un_hueco
+L 0x44DE siguiente_heroe
+L 0x44E8 copia_una_ficha
+L 0x45D1 sigue_la_partida
+L 0x460F carga_la_historia
+L 0x4665 cargador Se copia a 8000 y se ejecuta alli
+L 0x4675 pide_el_disco Lee el sector 0 y mira su numero. Con acarreo si se ha apretado SHIFT
+L 0x469A espera_el_disco
+L 0x46B9 prepara_el_vdp
+L 0x470D borra_la_vram Una orden que la pone toda a cero
+L 0x4722 byte_a A = el byte A de la tabla HL
+L 0x4729 palabra_a HL = la palabra A de la tabla
+L 0x4737 compone_con_casillas HL = 32 por 24 casillas de 8 por 8; DE = de que pagina a que pagina
+L 0x4744 una_fila_de_casillas
+L 0x4749 una_casilla
+L 0x4788 lee_y_coloca HL = sector, cuantos, donde va y que se hace con ello
+L 0x47BE solo_leer
+L 0x47C6 solo_leer_2
+L 0x48A2 lo_suelta Comprimido, a la primera mitad de la VRAM
+L 0x48A8 lo_suelta_alta A la segunda
+L 0x49AE funde A = cada cuantos cuadros; HL = a que colores. D605 dice que no se toca: 1 rojo, 2 azul, 4 verde
+L 0x49BE sigue_fundiendo
+L 0x49C7 espera_el_cuadro
+L 0x49D6 un_paso_del_fundido
+L 0x4A01 mira_el_rojo
+L 0x4A20 mira_el_azul
+L 0x4A36 mira_el_verde
+L 0x4A43 siguiente_color
+L 0x4A65 cuanto_le_falta_al_rojo
+L 0x4A9F cuanto_le_falta_al_azul
+L 0x4ACF cuanto_le_falta_al_verde
+L 0x4AFB que_chips_hay Deja en A que chips tiene: bit 7 MSX-MUSIC, bit 5 MSX-AUDIO
+L 0x4B05 sin_audio
+L 0x4B0E sin_nada
+L 0x4B11 busca_el_fm Con acarreo si no hay
+L 0x4B3C recorre_las_ranuras
+L 0x4B41 mira_una_ranura
+L 0x4B4D con_subranuras
+L 0x4B69 siguiente_ranura
+L 0x4B72 compara_el_letrero
+L 0x4B77 compara_un_byte
+L 0x4B96 busca_el_msx_audio Por la BIOS ampliada. Con acarreo si no hay
+L 0x4C08 ordena_el_mapa El mapa viene por pantallas de 16 por 16; lo deja por filas de 32
+L 0x4C18 mapa_de_64_filas
+L 0x4C49 mapa_de_80_filas
+L 0x4C83 mapa_de_96_filas
+L 0x4CC6 dos_pantallas Junta dos pantallas de 16 por 16, una al lado de la otra
+L 0x4CD6 una_fila
+L 0x4D0C dieciseis_mas
+L 0x4D1E prepara_los_dados Los dibujos de los dados, para los sprites, y sus colores
+L 0x4D32 colores_de_un_dado
+L 0x5CFD interrupcion
+L 0x5D2B fin_de_la_interrupcion
+L 0x5D3B cada_cuadro
+L 0x5D6A otra_interrupcion
+L 0x5D6D espera_un_cuadro
+L 0x5D7C espera_b_cuadros
+C 0x4001 quita la interrupcion de cuadro en R#1
+C 0x4004 la pila, en D800
+C 0x4008 que chips de sonido hay
+C 0x400B se guarda para despues
+C 0x400C el puerto del VDP: hay que copiarlo antes de quitar la BIOS
+C 0x400F el sector que se lee
+C 0x4012 la RAM en la pagina 0
+C 0x4015 el sector que se lee
+C 0x401B un `jp` en 0038: la interrupcion, sin pasar por la BIOS
+C 0x4020 la de aqui
+C 0x4026 vuelve a poner la BIOS
+C 0x402C el programa de sonido: sector 0E2, 26 sectores
+C 0x402F 26 sectores
+C 0x4032 lee B sectores desde el HL en DE
+C 0x4035 pone la RAM donde esta la BIOS
+C 0x4038 de 8000 a 0100
+C 0x4041 13312 bytes
+C 0x4044 los chips que ha encontrado
+C 0x4047 las fichas de los cuatro
+C 0x404A la memoria de trabajo, a cero
+C 0x4057 una orden que la pone toda a cero
+C 0x405A puerto de escritura del VDP
+C 0x405F bit 6: enciende la pantalla
+C 0x4064 copia del registro 1 del VDP
+C 0x406A registro 1: pantalla e interrupcion
+C 0x406F la vuelve a poner
+C 0x4072 calla
+C 0x4075 todo en negro
+C 0x4078 pone de golpe los 32 bytes de colores de HL
+C 0x407B una orden que la pone toda a cero
+C 0x407E el (C) 1991 COMPILE
+C 0x4084 la otra mitad del paisaje
+C 0x408A los tres generales
+C 0x4090 el cartel
+C 0x4096 dibujo del titulo
+C 0x409C dibujo del titulo
+C 0x40A2 dibujo del titulo
+C 0x40A8 los dibujos del titulo: sector, cuantos, donde y como
+C 0x40AE coloca el paisaje
+C 0x40B1 da al VDP la orden de 15 bytes de HL
+C 0x40B4 y el aviso de Compile
+C 0x40B7 da al VDP la orden de 15 bytes de HL
+C 0x40BA la musica del rotulo
+C 0x40BC toca lo que diga A
+C 0x40BF sin quitar nada: los colores suben del todo
+C 0x40C0 que no cambia en el fundido
+C 0x40C3 las subranuras
+C 0x40C6 que colores cambian, un bit cada uno
+C 0x40CB los colores del paisaje
+C 0x40D1 dos segundos
+C 0x40D7 que no cambia en el fundido
+C 0x40DC todo negro
+C 0x40E2 un segundo
+C 0x40E7 la musica del titulo
+C 0x40E9 toca lo que diga A
+C 0x40EC empieza abajo
+C 0x40EE la linea del paisaje
+C 0x40F1 la linea del paisaje
+C 0x40F4 da al VDP la orden de 15 bytes de HL
+C 0x40F8 que no cambia en el fundido
+C 0x40FB las subranuras
+C 0x40FE que colores cambian, un bit cada uno
+C 0x4103 los colores del paisaje
+C 0x4109 128 lineas
+C 0x410C de una en una
+C 0x410D la linea del paisaje
+C 0x4110 dos cuadros por linea
+C 0x4116 la linea del paisaje
+C 0x4119 da al VDP la orden de 15 bytes de HL
+C 0x411D lo que esta apretado
+C 0x4120 una tecla se la salta
+C 0x412B lo que esta apretado
+C 0x4156 que no cambia en el fundido
+C 0x415B todo negro
+C 0x4161 la pagina que se ve
+C 0x4163 la pagina que se ensena
+C 0x4168 que no cambia en el fundido
+C 0x416B las subranuras
+C 0x416E que colores cambian, un bit cada uno
+C 0x4173 los colores de los tres generales
+C 0x4179 los colores, poco a poco
+C 0x417B que no cambia en el fundido
+C 0x4180 los colores de los tres generales
+C 0x4187 que no cambia en el fundido
+C 0x418C los colores de los tres generales
+C 0x4192 el dibujo a su sitio
+C 0x4195 da al VDP la orden de 15 bytes de HL
+C 0x419E la pagina que se ensena
+C 0x41A6 el cartel, que sube
+C 0x41A9 lo que esta apretado
+C 0x41D1 48 lineas
+C 0x41D5 en una pagina y en la otra
+C 0x41D8 en que pagina
+C 0x41DD la que se ensena es la que se acaba de pintar
+C 0x41E3 la linea del cartel
+C 0x41EA cuanto se ve del cartel
+C 0x41F0 lo que cabe del cartel
+C 0x41F3 da al VDP la orden de 15 bytes de HL
+C 0x41FA lo que esta apretado
+C 0x4203 la orden que fija el cartel
+C 0x4206 da al VDP la orden de 15 bytes de HL
+C 0x4228 ruido de aceptar
+C 0x422A toca lo que diga A
+C 0x422D la musica de elegir
+C 0x422F toca lo que diga A
+C 0x4233 que no cambia en el fundido
+C 0x4238 todo negro
+C 0x423F la pagina que se ensena
+C 0x4242 el dibujo del menu ya esta en la VRAM: se compone por casillas
+C 0x424B que hay que elegir
+C 0x4252 escribe el texto de HL en la columna E y la linea D
+C 0x4257 la opcion senalada
+C 0x425A la opcion senalada
+C 0x425D 32 bytes de colores cada una
+C 0x4263 los colores del menu, uno por opcion
+C 0x4273 lo que esta apretado
+C 0x4276 arriba
+C 0x427A abajo
+C 0x427E la barra
+C 0x4282 ruido de aceptar
+C 0x4284 toca lo que diga A
+C 0x4287 la opcion senalada
+C 0x428B que historia: 0, 1 o 2
+C 0x428E que este metido su disco
+C 0x4291 las tres, cada una con su disco
+C 0x4294 empezar de nuevo o seguir la guardada
+C 0x4297 ruido de mover la flecha
+C 0x4299 toca lo que diga A
+C 0x429C la opcion senalada
+C 0x42A4 la opcion senalada
+C 0x42A7 el color de la elegida cambia; los demas, no
+C 0x42AA ruido de mover la flecha
+C 0x42AC toca lo que diga A
+C 0x42AF la opcion senalada
+C 0x42B8 la opcion senalada
+C 0x42BB el color de la elegida cambia; los demas, no
+C 0x42BE ruido de aceptar
+C 0x42C0 toca lo que diga A
+C 0x42C3 el menu de empezar o seguir
+C 0x42CE la opcion senalada
+C 0x42D1 la opcion senalada
+C 0x42DA los colores del menu, uno por opcion
+C 0x42EA lo que esta apretado
+C 0x42ED arriba
+C 0x42F1 bit 1: que diga que no
+C 0x42F5 SHIFT: atras
+C 0x42FA la barra
+C 0x42FE la opcion senalada
+C 0x4305 la guardada
+C 0x4308 ruido de mover la flecha
+C 0x430A toca lo que diga A
+C 0x430D la opcion senalada
+C 0x4310 3 menos la que era
+C 0x4312 la opcion senalada
+C 0x4318 ruido de aceptar
+C 0x431A toca lo que diga A
+C 0x431D el menu de cuantos juegan
+C 0x4328 la opcion senalada
+C 0x432B la opcion senalada
+C 0x4334 los colores del menu, uno por opcion
+C 0x4344 lo que esta apretado
+C 0x4347 arriba
+C 0x434B bit 1: que diga que no
+C 0x434F SHIFT: atras
+C 0x4351 empezar de nuevo o seguir la guardada
+C 0x4354 la barra
+C 0x435B ruido de mover la flecha
+C 0x435D toca lo que diga A
+C 0x4360 la opcion senalada
+C 0x4368 la opcion senalada
+C 0x436E ruido de mover la flecha
+C 0x4370 toca lo que diga A
+C 0x4373 la opcion senalada
+C 0x437C la opcion senalada
+C 0x4382 lee el sector 0 y mira su numero
+C 0x4388 las caras de los cuatro
+C 0x438B que historia es: 0, 1 o 2
+C 0x4394 las caras de los heroes 3 y 4
+C 0x4397 que historia es: 0, 1 o 2
+C 0x43A0 la orden que borra la pantalla
+C 0x43A3 da al VDP la orden de 15 bytes de HL
+C 0x43A6 los colores de elegir heroe
+C 0x43A9 pone de golpe los 32 bytes de colores de HL
+C 0x43AC los cuatro marcos
+C 0x43AF donde va cada heroe
+C 0x43B5 la columna donde va
+C 0x43B8 la columna donde va
+C 0x43BD la cara
+C 0x43C2 la linea donde va
+C 0x43C7 la linea donde va
+C 0x43CA la linea donde va
+C 0x43CE el nombre, debajo
+C 0x43D1 56 lineas cada cara
+C 0x43D5 su linea en la lamina
+C 0x43DA su linea en la lamina
+C 0x43DF su linea en la lamina
+C 0x43E2 la orden que pinta la cara
+C 0x43E5 da al VDP la orden de 15 bytes de HL
+C 0x43E8 la orden de medio nombre
+C 0x43EB da al VDP la orden de 15 bytes de HL
+C 0x43EE la orden del otro medio nombre
+C 0x43F1 da al VDP la orden de 15 bytes de HL
+C 0x43F9 aun no hay nadie elegido
+C 0x43FC que heroe ha cogido cada uno
+C 0x43FF los dos ultimos
+C 0x4402 cuantas personas juegan
+C 0x4405 cuantas personas juegan
+C 0x440A la opcion senalada
+C 0x4410 si se pinta o se borra
+C 0x4413 la orden que pinta la flecha
+C 0x4416 da al VDP la orden de 15 bytes de HL
+C 0x4419 la opcion senalada
+C 0x441C donde va cada heroe
+C 0x4425 la linea de la flecha
+C 0x442B la columna de la flecha
+C 0x442E la flecha, a la izquierda de la cara
+C 0x4430 si se pinta o se borra
+C 0x4433 la orden que pinta la flecha
+C 0x4436 da al VDP la orden de 15 bytes de HL
+C 0x443C lo que se acaba de apretar
+C 0x443F arriba
+C 0x4443 bit 1: que diga que no
+C 0x4447 izquierda: la opcion de antes
+C 0x444B derecha
+C 0x444F la barra
+C 0x4453 la opcion senalada
+C 0x4456 que no lo tenga ya otro
+C 0x4459 que heroe ha cogido cada uno
+C 0x4465 ruido de mover la flecha
+C 0x4467 toca lo que diga A
+C 0x446A la opcion senalada
+C 0x446F la opcion senalada
+C 0x4475 ruido de mover la flecha
+C 0x4477 toca lo que diga A
+C 0x447A la opcion senalada
+C 0x447F la opcion senalada
+C 0x4485 ruido de aceptar
+C 0x4487 toca lo que diga A
+C 0x448A la opcion senalada
+C 0x448D donde va cada heroe
+C 0x4498 escribe PLAYER 1 encima, 2, 3 o 4
+C 0x449F «PLAYER 1» a «PLAYER 4»
+C 0x44A5 escribe el texto de HL en la columna E y la linea D
+C 0x44A8 en que orden
+C 0x44AA que heroe ha cogido cada uno
+C 0x44B2 la opcion senalada
+C 0x44BD si se pinta o se borra
+C 0x44C0 la orden que pinta la flecha
+C 0x44C3 da al VDP la orden de 15 bytes de HL
+C 0x44C8 lo de antes de las personas que juegan
+C 0x44CC que heroe ha cogido cada uno
+C 0x44D6 el primer sitio libre
+C 0x44E3 y ahora, sus fichas
+C 0x44E5 las fichas de los cuatro
+C 0x44ED que heroe ha cogido cada uno
+C 0x44F4 48 bytes cada una
+C 0x44FC que historia es: 0, 1 o 2
+C 0x44FF las cuatro de esta historia
+C 0x450F a D000, en el orden de los turnos
+C 0x4515 los generales que ya estan con alguien
+C 0x4524 empieza el primero
+C 0x45D2 que no cambia en el fundido
+C 0x45D7 todo negro
+C 0x45DD calla
+C 0x45E0 lee el sector 0 y mira su numero
+C 0x45E3 no esta el disco
+C 0x45E6 las caras de los heroes 1 y 2
+C 0x45E9 que historia es: 0, 1 o 2
+C 0x45F2 las caras de los heroes 3 y 4
+C 0x45F5 que historia es: 0, 1 o 2
+C 0x45FE los sectores 591 y 592, sin descomprimir
+C 0x4604 los 512 primeros bytes: las cuatro fichas y el dia
+C 0x4607 las fichas de los cuatro
+C 0x460D 512 bytes
+C 0x4610 que no cambia en el fundido
+C 0x4615 todo negro
+C 0x461B calla
+C 0x461E los dibujos de los dados, para los sprites, y sus colores
+C 0x4621 las baldosas
+C 0x4624 que historia es: 0, 1 o 2
+C 0x462D el mapa
+C 0x4630 que historia es: 0, 1 o 2
+C 0x4639 el mapa viene por pantallas de 16 por 16; lo deja por filas de 32
+C 0x463C el marco de la pantalla
+C 0x463F que historia es: 0, 1 o 2
+C 0x4648 las piezas de las caras de los generales
+C 0x464B que historia es: 0, 1 o 2
+C 0x4654 el cargador, a 8000: va a pisar esto
+C 0x465D 16 bytes
+C 0x465F vuelve a poner la BIOS
+C 0x4665 sector 10: el programa de la historia
+C 0x466B 32 sectores
+C 0x466F lee sectores en la ranura que diga C
+C 0x4675 el sector 0, para mirar el disco
+C 0x467B que historia es: 0, 1 o 2
+C 0x467E el numero de cada disco: 1, 2 y 3
+C 0x4684 el sexto byte: el numero del disco, 1, 2 o 3
+C 0x4689 que historia es: 0, 1 o 2
+C 0x468D «Mete el disco n»
+C 0x4697 escribe el texto de HL en la columna E y la linea D
+C 0x469D lo que esta apretado
+C 0x46A0 la barra
+C 0x46A2 lee el sector 0 y mira su numero
+C 0x46A5 SHIFT: lo deja
+C 0x46AA «Elige la historia»
+C 0x46B1 escribe el texto de HL en la columna E y la linea D
+C 0x46BA puerto de escritura del VDP
+C 0x46C1 R#0: SCREEN 5
+C 0x46C6 registro 0: modo de pantalla
+C 0x46CC R#1: apagada
+C 0x46D1 registro 1: pantalla e interrupcion
+C 0x46D5 copia del registro 8 del VDP
+C 0x46D8 R#8: sin sprites
+C 0x46DC copia del registro 8 del VDP
+C 0x46E1 registro 8: sprites
+C 0x46E5 copia del registro 9 del VDP
+C 0x46E8 R#9: 192 lineas, a 60 Hz
+C 0x46EA copia del registro 9 del VDP
+C 0x46EF registro 9: lineas y cuadros por segundo
+C 0x46F3 y los demas, de una lista
+C 0x470D la orden que borra la VRAM
+C 0x4710 da al VDP la orden de 15 bytes de HL
+C 0x4738 de que pagina
+C 0x473C a que pagina
+C 0x4741 24 filas
+C 0x4744 la linea donde va
+C 0x4749 la columna donde va
+C 0x474F la columna en la lamina
+C 0x4754 la orden que copia una casilla
+C 0x4758 y la fila
+C 0x475E la linea en la lamina
+C 0x4763 la orden que copia una casilla
+C 0x4766 da al VDP la orden de 15 bytes de HL
+C 0x4789 quita la interrupcion de cuadro en R#1
+C 0x478E el sector
+C 0x4794 cuantos sectores
+C 0x479D lee B sectores desde el HL en DE
+C 0x47A0 si falla, otra vez
+C 0x47A2 pone la RAM donde esta la BIOS
+C 0x47A5 la vuelve a poner
+C 0x47AA donde va en la VRAM
+C 0x47B0 y la rutina que lo pone
+C 0x47B6 salta ahi
+C 0x48A2 lo que se acaba de leer del disco
+C 0x48A5 descomprime HL en la VRAM, DE; primera mitad
+C 0x48A8 lo que se acaba de leer del disco
+C 0x48AB descomprime en la segunda mitad
+C 0x49AE cada cuantos cuadros
+C 0x49B1 los colores a los que hay que llegar
+C 0x49B7 32 bytes
+C 0x49BB cuadros que faltan
+C 0x49C1 cuenta de cuadros
+C 0x49C4 la cuenta, la ultima vez que se miro
+C 0x49CC la cuenta, la ultima vez que se miro
+C 0x49CF cada cuantos cuadros
+C 0x49D6 cada cuantos cuadros
+C 0x49DB cuadros que faltan
+C 0x49DF aun no toca
+C 0x49E1 cuantos colores han cambiado
+C 0x49E4 que colores cambian, un bit cada uno
+C 0x49E8 que colores cambian: un bit cada uno
+C 0x49EC los colores que se estan viendo
+C 0x49F2 el siguiente color
+C 0x4A01 lo que le falta al rojo
+C 0x4A05 lo que le falta al azul
+C 0x4A0B de los tres, el que mas lejos este
+C 0x4A16 el rojo siguiente
+C 0x4A21 lo que le falta al verde
+C 0x4A2C el azul siguiente
+C 0x4A39 el verde siguiente
+C 0x4A3F cuantos colores han cambiado
+C 0x4A51 que la interrupcion los pase al VDP
+C 0x4A53 1: hay colores que pasar al VDP
+C 0x4A56 cada cuantos cuadros
+C 0x4A59 cuadros que faltan
+C 0x4A5C cuantos colores han cambiado
+C 0x4A60 ninguno ha cambiado: se acabo
+C 0x4A61 cada cuantos cuadros
+C 0x4A65 que no cambia en el fundido
+C 0x4A71 el que hay
+C 0x4A78 el que tiene que haber
+C 0x4A82 lo que le falta al rojo
+C 0x4A88 el rojo siguiente
+C 0x4A90 lo que le falta al rojo
+C 0x4A96 el rojo siguiente
+C 0x4A9B lo que le falta al rojo
+C 0x4A9F que no cambia en el fundido
+C 0x4AB9 lo que le falta al azul
+C 0x4ABD el azul siguiente
+C 0x4AC2 lo que le falta al azul
+C 0x4AC6 el azul siguiente
+C 0x4ACB lo que le falta al azul
+C 0x4ACF que no cambia en el fundido
+C 0x4AE5 lo que le falta al verde
+C 0x4AE9 el verde siguiente
+C 0x4AEE lo que le falta al verde
+C 0x4AF2 el verde siguiente
+C 0x4AF7 lo que le falta al verde
+C 0x4B01 bits 7 y 5
+C 0x4B05 con acarreo si no hay
+C 0x4B0B bit 7
+C 0x4B11 «APRLOPLL», en 4018 de alguna ranura: el que va dentro del ordenador
+C 0x4B21 «OPLL», en 401C: un cartucho
+C 0x4B30 el cartucho hay que encenderlo
+C 0x4B3C que ranuras estan partidas
+C 0x4B42 bit 7: tiene subranuras
+C 0x4B4D la primera subranura
+C 0x4B50 bit 7: es una ranura partida
+C 0x4B53 ahi estaba
+C 0x4B54 la segunda
+C 0x4B5B la tercera
+C 0x4B62 la cuarta
+C 0x4B69 la ranura siguiente
+C 0x4B6C solo hay cuatro
+C 0x4B70 sin acarreo: no esta
+C 0x4B79 lee un byte de otra ranura
+C 0x4B96 bit 0: hay BIOS ampliada
+C 0x4B9D los dos ganchos, guardados
+C 0x4BA0 gancho del cuadro
+C 0x4BA6 un `ret` en cada uno mientras pregunta
+C 0x4BA9 gancho del cuadro
+C 0x4BB6 en que pagina esta la pila
+C 0x4BC9 y en que ranura
+C 0x4BCB que ranuras estan partidas
+C 0x4BE7 aparato 0A: el MSX-AUDIO
+C 0x4BED BIOS ampliada
+C 0x4BF2 si ha escrito algo, es que esta
+C 0x4BF9 gancho de la interrupcion
+C 0x4BFD gancho del cuadro
+C 0x4C08 que historia es: 0, 1 o 2
+C 0x4C0B como se ordena cada mapa
+C 0x4C11 salta ahi
+C 0x4C18 lo que se acaba de leer del disco
+C 0x4C1E junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C27 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C30 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C39 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C3C al sitio del mapa en la VRAM: 17000
+C 0x4C45 igual, a la segunda mitad (10000 en adelante)
+C 0x4C49 lo que se acaba de leer del disco
+C 0x4C4F junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C58 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C61 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C6A junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C73 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C7F igual, a la segunda mitad (10000 en adelante)
+C 0x4C83 lo que se acaba de leer del disco
+C 0x4C89 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C92 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4C9B junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4CA4 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4CAD junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4CB6 junta dos pantallas de 16 por 16, una al lado de la otra
+C 0x4CC2 igual, a la segunda mitad (10000 en adelante)
+C 0x4CC6 de donde sale la mitad izquierda
+C 0x4CC9 a donde va
+C 0x4CD1 de donde sale la mitad derecha
+C 0x4CD4 dieciseis filas
+C 0x4CD7 de donde sale la mitad izquierda
+C 0x4CDA a donde va
+C 0x4CDE dieciseis de la izquierda
+C 0x4CE1 16 bytes
+C 0x4CE3 a donde va
+C 0x4CE9 de donde sale la mitad derecha
+C 0x4CEC a donde va
+C 0x4CF0 y dieciseis de la derecha
+C 0x4CF3 16 bytes
+C 0x4CF5 a donde va
+C 0x4CFB de donde sale la mitad izquierda
+C 0x4D05 de donde sale la mitad derecha
+C 0x4D0C dieciseis bytes mas alla
+C 0x4D10 y el byte alto
+C 0x4D1E los dibujos de los dados
+C 0x4D24 un kilobyte de dibujos
+C 0x4D27 igual, a la segunda mitad (10000 en adelante)
+C 0x4D2D por que sprite va
+C 0x4D30 seis dados
+C 0x4D33 los colores de los dados
+C 0x4D36 por que sprite va
+C 0x4D3D igual, a la segunda mitad (10000 en adelante)
+C 0x4D40 por que sprite va
+C 0x4D45 por que sprite va
+C 0x5CFD guarda todos los registros
+C 0x5D06 tambien los registros de reserva
+C 0x5D07 los de indice tambien
+C 0x5D0C puerto de escritura del VDP
+C 0x5D13 bit 7: no es el fin del cuadro
+C 0x5D17 registro 15: el estado 1
+C 0x5D26 bit 0: el aviso de linea
+C 0x5D2B en el orden contrario
+C 0x5D2F y los devuelve en el orden contrario
+C 0x5D31 los de reserva
+C 0x5D35 los de reserva
+C 0x5D3E registro 15: que estado se lee
+C 0x5D42 la pagina que se ensena
+C 0x5D48 R#2
+C 0x5D4D registro 2: que pagina se ensena
+C 0x5D52 si hay colores nuevos
+C 0x5D56 pasa al VDP los colores de D670
+C 0x5D59 los mandos
+C 0x5D5C un cuadro de musica
+C 0x5D5F las cuentas de los cuadros
+C 0x5D63 cuenta de cuadros
+C 0x5D6D cuenta de cuadros
+C 0x5D70 la cuenta, la ultima vez que se miro
+C 0x5D78 la cuenta, la ultima vez que se miro
+C 0x5D7C la cuenta, la ultima vez que se miro
+C 0x5D7F cuenta de cuadros
+C 0x5D86 cuenta de cuadros

@@ -1,0 +1,63 @@
+00|Más adelante hay un bosque de ciruelos. «¡Oh! ¡Vamos a poder comer ciruelas!» Los soldados corren, a ver quién llega antes, y se ponen a comer.|There is a grove of plum trees ahead. “Oh! We can eat plums!” The soldiers race one another to them and start eating.
+01|«¡Uf! M-me duele la barriga...» Las ciruelas estaban verdes: los soldados que las han comido se quejan a coro y se sientan en el suelo. Así no se puede seguir. Pierdes un turno.|“Ugh! M-my belly hurts...” The plums were not ripe: the soldiers who ate them all complain and sit down on the ground. You cannot go on like this. You lose one turn.
+02|«¡Bien! Dad ciruelas a los heridos.» Los soldados comen las ciruelas y recobran las fuerzas.|“Good! Give plums to the wounded.” The soldiers eat the plums and get their strength back.
+03|«¡Qué ricas!» Descansados, [héroe] y los suyos reanudan la marcha.|“Delicious!” Rested, [hero] and his men resume the march.
+04|El dios del río está de mal humor: baja revuelto y no parece que se pueda cruzar. «Recemos para aplacar al dios del río.» Tira el dado: si sale un 1 o un 6, la oración llega y el río se calma.|The river god is in a bad mood: the water is rough and there seems to be no way across. “Let us pray to calm the river god.” Roll the die: on a 1 or a 6 the prayer is heard and the river calms down.
+05|«¡Bien! El río se ha calmado.» [héroe] construye balsas y cruza.|“Good! The river has calmed down.” [hero] builds rafts and crosses.
+06|«¡Nada! La oración no llega.» [héroe] tendrá que quedarse aquí un tiempo.|“No good! The prayer is not heard.” [hero] will have to stay here for a while.
+07|Uno cayó enfermo, y el mal se extiende entre los soldados en un abrir y cerrar de ojos.|One man fell ill, and the disease spreads among the soldiers in the blink of an eye.
+08|«¡Mirad eso!» Una nube de langostas que tapa el cielo se come todo lo que encuentra. Sin víveres, en el ejército de [héroe] muchos mueren de hambre y se pierden muchos soldados.|“Look at that!” A swarm of locusts that covers the sky devours everything it meets. Without food, many in [hero]'s army starve and many soldiers are lost.
+09|«¿Ese que pasa es el ejército del general [héroe]?» «Así es, como decís.» «Entonces transmito al leal general la voluntad del emperador. Recibidla con respeto.» «¡Señor!» [héroe] recibe el edicto imperial y su fama sube 1.|“Is that the army of General [hero] passing by?” “It is as you say.” “Then I bring the loyal general the Emperor's will. Receive it with respect.” “Yes, sir!” [hero] receives the imperial edict and his fame goes up by 1.
+0A|Al pasar por una aldea, los aldeanos acuden con una petición. «Os lo rogamos: acabad con el tigre devorador de hombres que vive por aquí.»|As you pass a small village, the villagers come with a request. “We beg you: kill the man-eating tiger that lives around here.”
+0B|«Dejadlo de nuestra cuenta: ante mi ejército, un tigre no es nada que temer.» [héroe] y los suyos van a la guarida. Allí les espera un tigre enorme, como no habían visto nunca.|“Leave it to us: before my army a tiger is nothing to fear.” [hero] and his men head for its den. There waits a huge tiger, the like of which they have never seen.
+0C|Tras un duro combate, [héroe] y los suyos matan al tigre. La fuerza de [héroe] sube 1.|After a hard fight, [hero] and his men kill the tiger. [hero]'s strength goes up by 1.
+0D|«¡No hay quien pueda con ese monstruo!» Los soldados huyen a cuál más deprisa.|“Nobody can beat that monster!” The soldiers run away, each trying to be first.
+0E|«Somos un ejército de voluntarios que quiere devolver la paz al mundo. ¿Cómo vamos a perder el tiempo con una bestia? Que se encarguen los cazadores.» [héroe] no hace caso y sigue adelante.|“We are an army of volunteers who want to bring peace back to the world. Why should we bother with a beast? Leave it to the hunters.” [hero] ignores them and goes on.
+0F|A la orilla del gran río se acercan unos aldeanos. «¡E-esperad, por favor! Tenemos algo que pediros.» «¿Qué queréis?» «Somos campesinos de por aquí. Este río se desborda año tras año y echa a perder las cosechas que tanto nos cuesta sacar. ¿No podría el general construir un dique?»|On the bank of the great river some villagers come up. “P-please wait! We have a favour to ask.” “What do you want?” “We are farmers from around here. This river floods year after year and ruins the crops we work so hard to grow. Could the general build a dyke for us?”
+10|«Entendido. No puedo quedarme mirando las penas del pueblo. Os haré el dique ahora mismo.» [héroe] pone a trabajar a todos sus soldados y en un momento levanta un dique magnífico. La inteligencia de [héroe] sube 1.|“Understood. I cannot stand by while the people suffer. I will build your dyke right away.” [hero] sets all his soldiers to work and in no time raises a splendid dyke. [hero]'s intelligence goes up by 1.
+11|«Hum... Me gustaría echaros una mano, pero tenemos prisa. Pedídselo mejor a otro general.» [héroe] se marcha de allí a toda prisa.|“Hmm... I would like to lend you a hand, but we are in a hurry. Better ask some other general.” [hero] hurries away from there.
+12|Entre la niebla de las montañas aparece, no se sabe de dónde, un ermitaño de barba blanca. «Soy el ermitaño Zuo Ci. Quien quiera gobernar el mundo necesita la virtud que corresponde. ¿Qué te parece quedarte aquí un tiempo y cultivarla conmigo?»|Out of the mountain mist, from nowhere, comes a hermit with a white beard. “I am the hermit Zuo Ci. Whoever would rule the world needs virtue to match. What do you say to staying here a while and cultivating it with me?”
+13|«Tenéis razón: quien quiere estar por encima de los hombres necesita la virtud que corresponde. Os ruego que me enseñéis.» [héroe] empieza su aprendizaje con Zuo Ci. Pierdes dos turnos y tu virtud sube 1.|“You are right: whoever would stand above men needs virtue to match. I beg you to teach me.” [hero] begins his training with Zuo Ci. You lose two turns and your virtue goes up by 1.
+14|«¡Déjate de bromas! ¿Quién va a ser discípulo de un hechicero? No me hacen falta tus lecciones: virtud tengo de sobra.» «Ja, ja, ja, qué engreído. En fin, ya te arrepentirás.» El ermitaño desaparece en una nube de humo blanco.|“Don't be ridiculous! Who would be the pupil of a sorcerer? I don't need your lessons: I have virtue to spare.” “Ha ha ha, how conceited. Well, you will regret it one day.” The hermit vanishes in a cloud of white smoke.
+15|Una ventisca cierra el paso a [héroe]. «¡Maldita sea! Así no hay manera de avanzar. Será voluntad del cielo: no queda más que esperar.» ¡Tira el dado! Si sale un 6, amaina.|A blizzard bars [hero]'s way. “Damn! There is no way forward like this. It must be heaven's will: we can only wait.” Roll the die! On a 6 the storm dies down.
+16|«¡Oh! Ya nieva menos. ¡Todos deprisa, a cruzar la montaña!» [héroe] cruza a toda prisa la montaña nevada.|“Oh! It's snowing less. Quick, everybody, over the mountain!” [hero] hurries across the snowy mountain.
+17|«¡Hum! La ventisca va a más.» [héroe] tendrá que esperar aquí a que amaine.|“Hmm! The blizzard is getting worse.” [hero] will have to wait here until it dies down.
+18|«Vaya, ¿no es [héroe] quien pasa por ahí?» «¡Oh! ¿No sois el maestro Hua Tuo?» «He oído que os habéis alzado para traer la paz al mundo, y yo también quería ayudar. Aceptad este Libro de Medicina.» [héroe] consigue el Libro de Medicina.|“Well, isn't that [hero] passing by?” “Oh! Are you not Master Hua Tuo?” “I heard you had risen to bring peace to the world, and I wanted to help too. Please accept this Book of Medicine.” [hero] gets the Book of Medicine.
+19|«Parece que por aquí ha habido una batalla. Hay montones de soldados muertos sin enterrar.» «¿N-nosotros también vamos a acabar así?» Sin poder aguantar el miedo, unos [n] soldados huyen.|“It looks as if there was a battle here. Heaps of dead soldiers lie unburied.” “A-are we going to end up like that too?” Unable to bear the fear, about [n] soldiers run away.
+1A|«¡Aaaah!» «¡E-e-es una emboscada! ¡Todos a luchar!» En el ataque por sorpresa, el ejército de [héroe] pierde [n] soldados.|“Aaaah!” “I-i-it's an ambush! Everybody fight!” In the surprise attack, [hero]'s army loses [n] soldiers.
+1B|«¡Eh, eh, esperad! Dejad que nosotros también seamos soldados.» «Muy bien, muy bien: quien piensa en el país es compañero mío.» El ejército de [héroe] gana [n] soldados.|“Hey, hey, wait! Let us join as soldiers too.” “Very well, very well: whoever cares for the country is a comrade of mine.” [hero]'s army gains [n] soldiers.
+1C|Tienes delante a alguien que parece un guerrero sin señor. ¿Le saludas?|Before you stands someone who looks like a masterless warrior. Do you greet him?
+1D|«¿No sois el señor [héroe]? Me llamo [rival] y vivo por aquí. No encuentro a quién servir y paso los días sin hacer nada.» «No está bien que un hombre como vos malgaste así los días. ¿Queréis poner vuestro talento a mi servicio?»|“Are you not Lord [hero]? My name is [other] and I live near here. I find no one to serve and spend my days idle.” “It is not right for a man like you to waste his days so. Will you put your talent at my service?”
+1E|«¡Que me toméis a mí, tan torpe como soy...! Yo, [rival], daré la vida por mi señor.» [rival] entra al servicio de [héroe].|“That you should take on someone as clumsy as me...! I, [other], will give my life for my lord.” [other] enters [hero]'s service.
+1F|«Lo siento, pero el señor al que debo servir es otro. Buscad a otro guerrero.» [rival] se marcha sin más.|“I am sorry, but the lord I must serve is another. Please look for some other warrior.” [other] simply walks away.
+20|Le toca a [héroe]. Tira el dado.|It is [hero]'s turn. Roll the die.
+21|El camino se bifurca. Tira el dado.|The road forks. Roll the die.
+22|¿Entras en la aldea?|Do you enter the village?
+23|A [héroe] le quedan [n] turnos de descanso.|[hero] must rest for [n] more turns.
+24|Luchar / Táctica / Objeto / Huir|Fight / Tactic / Item / Flee
+25|Viento Divino / Fuego / Dragón de Agua / Minas / Rito de las Siete Estrellas / Fuego Explosivo / Formación de las Ocho Puertas|Divine Wind / Fire / Water Dragon / Land Mines / Rite of the Seven Stars / Exploding Fire / Eight Gates Formation
+26|¡[héroe] ataca!|[hero] attacks!
+27|DF de [rival] = [n]|[other]'s DF = [n]
+28|DF de [héroe] = [n]|[hero]'s DF = [n]
+29|¡[rival] pierde [n]!|[other] takes [n] damage!
+2A|¡[héroe] pierde [n]!|[hero] takes [n] damage!
+2B|¡El ataque no acierta!|The attack misses!
+2C|¡[rival] ha caído! Consigues [n] monedas|[other] is defeated! You get [n] GOLD
+2D|¡¡[táctica]!!|[tactic]!!
+2E|¡Se recuperan [n] soldados!|[n] soldiers recovered!
+2F|¡Sube la defensa!|Defence goes up!
+30|¡[héroe] huye!|[hero] runs away!
+31|¡Pero [rival] le corta el paso!|But [other] stands in his way!
+32|¡[rival] ataca!|[other] attacks!
+33|Pero no pasa nada.|But nothing happens.
+34|¡[héroe] usa [objeto]!|[hero] uses [item]!
+35|Elige un general.|Choose a warlord.
+36|No tienes vasallos.|You have no retainers.
+37|¿A quién te quieres llevar?|Whom do you want to lure away?
+38|[héroe] envía a [rival]: [objeto].|[hero] sends [other]: [item].
+39|[rival] no acepta cambiar de señor.|[other] does not agree to change lords.
+3A|[rival] entra al servicio de [héroe].|[other] enters [hero]'s service.
+3B|[héroe] ya no puede tener más vasallos. ¿A quién despides?|[hero] cannot keep any more retainers. Whom do you dismiss?
+3C|¿Dejas sin contratar a [rival]?|Give up hiring [other]?
+3D|Objeto / Táctica / Ver los vasallos / Ver el mapa|Item / Tactic / See retainers / See the map
+3E|[héroe] cae sin haber cumplido su sueño.|[hero] falls with his ambition half done.

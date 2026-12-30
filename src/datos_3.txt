@@ -1,0 +1,100 @@
+# Que hay en cada tramo del disco 3: sector, donde empieza dentro del sector, bytes que ocupa, que es. Lo escribe tools/plano.py.
+000+000     512  programa  src/arranque3.asm: arranque del disco 3 (se ejecuta en C000)
+001+000     512  marca     principio de una FAT: F9 FF FF, y un fichero de dos trozos. El directorio no esta
+002+000     512  relleno   00
+003+000    1536  programa  src/disco.asm: igual que en el sector 003 del disco 1
+006+000     512  resto     nadie lo lee: lo mismo que desde el sector 003 del disco 1 (src/disco.asm: lectura y grabacion de sectores (se ejecuta en C100))
+007+000     512  resto     nadie lo lee: un arranque de antes. Se llama «compile2» y carga la partida, del sector 10, sin titulo
+008+000    2560  programa  src/rutinas.asm: igual que en el sector 008 del disco 1
+00D+000     512  relleno   00
+00E+000    1024  resto     nadie lo lee: los numeros del 0 al 7, de dos en dos bytes, una y otra vez
+010+000   16384  programa  src/juego3.asm: la partida, disco 3 (se ejecuta en 4000)
+030+000    4630  dibujo    aviso: las letras; 4630 bytes que dan 7168
+039+016     490  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+03A+000    8490  dibujo    partida: el marco; 8490 bytes que dan 24576
+04A+12A     214  cola      00, hasta el final del sector
+04B+000    9429  dibujo    partida: las baldosas del mapa; 9429 bytes que dan 12288
+05D+0D5     299  cola      00, hasta el final del sector
+05E+000    6083  dibujo    partida: las piezas de las caras de los generales; 6083 bytes que dan 14336
+069+1C3      61  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+06A+000   12288  programa  src/musica3.asm: motor de sonido y musica del disco 3 (se ejecuta en 0100)
+082+000    1024  resto     nadie lo lee: lo mismo que desde el sector 082 del disco 2 (src/musica2.asm: motor de sonido y musica del disco 2 (se ejecuta en 0100))
+084+000    5120  textos    los textos comunes, y los nombres y numeros de tacticas, objetos y enemigos
+08E+000    2048  generales los 94 generales: nombre, lo que suman, lo que piden y su cara
+092+000    3072  mapa      partida: el mapa, un byte por casilla, por pantallas de 16 por 16; 96 filas de 32
+098+000   14440  dibujo    partida, lamina 0: rio, enfermedad y emboscada; 14440 bytes que dan 21504
+0B4+068     408  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+0B5+000   14767  dibujo    partida, lamina 1: nieve, campo de batalla y voluntarios; 14767 bytes que dan 21504
+0D1+1AF      81  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+0D2+000   16335  dibujo    partida, lamina 2: general sin senor, ermitano y ciruelos; 16335 bytes que dan 21504
+0F1+1CF      49  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+0F2+000    4705  dibujo    partida, lamina 3: aldeanos; 4705 bytes que dan 7168
+0FB+061     415  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+0FC+000   11138  dibujo    ciudad: los que atienden y los monos; 11138 bytes que dan 14336
+111+182     126  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+112+000    8043  dibujo    ciudad: los voluntarios y los tres arboles; 8043 bytes que dan 14336
+121+16B     149  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+122+000    5120  programa  src/ciudad1.asm: igual que en el sector 166 del disco 1
+12C+000    4096  resto     nadie lo lee: lo mismo que desde el sector 12C del disco 1 (partida: los heroes 3 y 4)
+134+000     512  resto     nadie lo lee: trozo de un dibujo comprimido
+135+000    5120  resto     nadie lo lee: lo mismo que desde el sector 135 del disco 1 (titulo: las letras)
+13F+000     512  resto     nadie lo lee: lo mismo que desde el sector 13E del disco 1 (titulo: las letras)
+140+000   11264  resto     nadie lo lee: lo mismo que desde el sector 140 del disco 1 (ciudad: los que atienden y los monos)
+156+000    8192  resto     nadie lo lee: los voluntarios y los tres arboles, de antes: a los arboles les falta la cinta de cada mono
+166+000    5120  programa  src/ciudad2.asm: igual que en el sector 166 del disco 2
+170+000    1536  relleno   E5
+173+000   37376  resto     nadie lo lee: lo mismo que desde el sector 173 del disco 1 (partida, lamina 3: general sin senor, ermitano y ciruelos)
+1BC+000     512  resto     nadie lo lee: lo mismo que desde el sector 19D del disco 1 (partida, lamina 5: enemigos: demonios y el esqueleto)
+1BD+000    1536  resto     nadie lo lee: lo mismo que desde el sector 1BD del disco 1 (partida, lamina 6: enemigos: hechicero, zorro y otros)
+1C0+000    5164  textos    los textos de la historia
+1CA+02C     468  cola      se lee detras, y ya no es nada
+1CB+000     512  resto     nadie lo lee: lo mismo que desde el sector 1CB del disco 1 (partida, lamina 6: enemigos: hechicero, zorro y otros)
+1CC+000   15561  dibujo    partida, lamina 5: enemigos: demonios y el esqueleto; 15561 bytes que dan 22528
+1EA+0C9     311  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+1EB+000   10341  dibujo    partida, lamina 6: enemigos: hechicero, zorro y otros; 10341 bytes que dan 22528
+1FF+065     411  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+200+000    8585  dibujo    partida, lamina 7: enemigos: bandidos, lobo y tigre; 8585 bytes que dan 22528
+210+189     119  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+211+000   13020  dibujo    partida, lamina 4: langostas, Hua Tuo y edicto; 13020 bytes que dan 21504
+22A+0DC     292  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+22B+000   83968  resto     nadie lo lee: lo mismo que desde el sector 22B del disco 2 (partida, lamina 8: jefes)
+2CF+000   12166  dibujo    partida: los heroes 1 y 2, cuatro gestos cada uno; 12166 bytes que dan 14336
+2E6+186     122  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+2E7+000    1024  resto     nadie lo lee: lo mismo que desde el sector 2E7 del disco 2 (partida: los heroes 1 y 2, cuatro gestos cada uno)
+2E9+000   12201  dibujo    partida: los heroes 3 y 4; 12201 bytes que dan 14336
+300+1A9      87  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+301+000    1024  resto     nadie lo lee: lo mismo que desde el sector 301 del disco 2 (partida: los heroes 3 y 4)
+303+000    7680  resto     nadie lo lee: trozo de un dibujo comprimido, sin el principio
+312+000    7168  relleno   E5
+320+000    2048  programa  src/aviso3.asm: si se arranca con el disco 3 (se ejecuta en 4000)
+324+000    2048  resto     nadie lo lee: lo mismo que desde el sector 324 del disco 1 (titulo: los tres hermanos)
+328+000   13312  programa  src/musica1.asm: igual que en el sector 0E2 del disco 1
+342+000     924  textos    los creditos
+343+19C     100  cola      se lee detras, y ya no es nada
+344+000   15085  dibujo    partida, lamina 11: los montes Fengming, Tianshui y Anding; 15085 bytes que dan 21504
+361+0ED     275  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+362+000   16160  dibujo    partida, lamina 12: Nan'an, el paso y la avanzada de Sima Yi; 16160 bytes que dan 21504
+381+120     224  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+382+000   14393  dibujo    partida, lamina 13: los carros de hierro, Yue Ji y Chencang; 14393 bytes que dan 21504
+39E+039     455  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+39F+000   13830  dibujo    partida, lamina 14: Jieting, el fuego y Cao Zhen; 13830 bytes que dan 21504
+3BA+006     506  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+3BB+000   13286  dibujo    partida, lamina 15: Wuzhang, Sima Yi y Chang'an; 13286 bytes que dan 21504
+3D4+1E6      26  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+3D5+000    5990  dibujo    partida, lamina 16: los hijos de Sima Yi, vencidos; 5990 bytes que dan 7168
+3E0+166     154  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+3E1+000    8495  dibujo    partida, lamina 8: jefes, 1; 8495 bytes que dan 11264
+3F1+12F     209  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+3F2+000    8730  dibujo    partida, lamina 9: jefes, 2; 8730 bytes que dan 11264
+403+01A     486  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+404+000   10865  dibujo    partida, lamina 10: jefes, 3; 10865 bytes que dan 22528
+419+071     399  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+41A+000    7222  dibujo    partida, lamina 17: finales de Kongming y Sun Quan; 7222 bytes que dan 14336
+428+036     458  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+429+000   10385  dibujo    partida, lamina 18: finales de Yong Kai y Meng Huo; 10385 bytes que dan 14336
+43D+091     367  cola      lo que habia en la memoria al grabar el sector: nadie lo lee
+43E+000   99328  relleno   E5
+500+000    1536  programa  src/suelto.asm: un programa suelto, que nadie carga (se ejecuta en 4000)
+503+000   72704  relleno   E5
+591+000    1024  partida   sitio para la partida guardada; aqui, E5: nunca se guardo nada
+593+000    6656  relleno   E5

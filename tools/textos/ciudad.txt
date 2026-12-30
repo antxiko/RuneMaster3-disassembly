@@ -1,0 +1,26 @@
+879A|«Hola, hola, bienvenido. ¿No quieres divertirte con las carreras de monos? Es muy fácil: aciertas cuál de los tres monos llega antes a la copa del árbol, y ya está.» «Hum... Qué hago...» «¡Anda, anímate, que es la mar de divertido!»|“Hello, hello, welcome. How about some fun with the monkey races? It's quite easy: you just guess which of the three monkeys will be first to climb to the top of the tree.” “Hmm... What shall I do...” “Come on, give it a go, it's great fun!”
+883B|«¡Hum, bien! Vamos a probar.»|“Hmm, right! Let's give it a try.”
+884E|«N-no, gracias, mejor no.» «¿No? Pues vuelve otro día.»|“N-no, I'd rather not.” “No? Then come again some other time.”
+8881|«Bienvenido. De armas tenemos de todo, desde dagas hasta la alabarda del cielo.»|“Welcome. We have every kind of weapon, from daggers to the Sky Piercer halberd.”
+88B2|«¡Ni hao! ¿Necesitas algo? Tenemos de todo.»|“Ni hao! Do you need anything? We have all sorts of things.”
+88D8|«¡Vamos! ¿No hay nadie que quiera luchar por la justicia?»|“Come on! Is there no one who will fight for justice?”
+88F7|Se han repuesto [n] soldados.|[n] soldiers have been replaced.
+890B|Aldea: Plaza / Armería / Tienda / Juego / Salir de la aldea|Village: Square / Weapon shop / Item shop / Gambling house / Leave the village
+8936|Armería: Espada del Dragón Azul 100 / Lanza 300 / Espada de las Siete Estrellas 600 / Espada Qinggang 1000 / Salir|Weapon shop: Green Dragon Blade 100 / Spear 300 / Seven Star Sword 600 / Qinggang Sword 1000 / Leave
+8981|Armería: Espada Yitian 1500 / Alabarda del Cielo 2500 / Salir|Weapon shop: Yitian Sword 1500 / Sky Piercer 2500 / Leave
+89B1|Tienda: Píldora roja 200 / Píldora de plata 500 / Píldora de oro 1000 / Libro de Sun Wu 800 / Salir|Item shop: Red pill 200 / Silver pill 500 / Gold pill 1000 / Book of Sun Wu 800 / Leave
+8A02|Tienda: Caballo veloz 500 / Carta secreta 1000 / Salir|Item shop: Swift horse 500 / Secret letter 1000 / Leave
+8A35|No tienes dinero suficiente.|You do not have enough money.
+8A42|No se ha presentado ni uno solo.|Not a single volunteer came.
+8A55|Joven, no puedes llevar más.|Young man, you cannot carry any more.
+8A6A|«¡Vuelva pronto!»|“Come again!”
+8A74|«¡Gracias!»|“Thank you!”
+8A7D|Se han presentado [n] jóvenes voluntarios. ¿Los contratas?|[n] young volunteers have gathered. Do you hire them?
+8AA3|¡Ha ganado el mono blanco!|The white monkey won!
+8AB2|¡Ha ganado el mono verde!|The green monkey won!
+8AC3|¡Ha ganado el mono amarillo!|The yellow monkey won!
+8AD2|Blanco / Verde / Amarillo|White / Green / Yellow
+8AE1|¿Cuánto apuestas?|How much do you bet?
+8AEB|Has fallado.|You lost.
+8AF8|«Muchacho, ¿otra vez?»|“Lad, will you try again?”
+8B0A|«Con la que llevas te basta.»|“The one you have is good enough.”
