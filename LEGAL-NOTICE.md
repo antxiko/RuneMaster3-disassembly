@@ -13,7 +13,7 @@ the analysis and the documentation. Those are published under the licence in
 
 ## What is in this repository
 
-The file `src/runemaster3.asm` is the commented disassembly of the program. It is
+The files `src/*.asm` are the commented disassembly of the program. They are
 published for the **preservation, study and documentation** of a title that is
 part of the history of MSX software.
 

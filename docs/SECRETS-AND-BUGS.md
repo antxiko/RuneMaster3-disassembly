@@ -40,7 +40,7 @@ For him to entrust Diaochan to you, one quality must be **exactly 6**. With an 8
 
 ## The warlords who come out of the sound program
 
-The map is split into four zones and each has its list of warlords. **But there are only three lists.** In the northern zone the game reads the fourth, which does not exist, and ends up looking at the bytes of the sound program. The result: on the first disk, more than half the time the same one appears, Iseki, the first on the general list (`sale_un_general` 0x5B1A).
+The map is split into four zones and each has its list of warlords. **But there are only three lists.** In the northern zone the game reads the fourth, which does not exist, and ends up looking at the bytes of the sound program. The result: on the first disk, more than half the time the same one appears, Yi Ji, the first on the general list (`sale_un_general` 0x5B1A).
 
 ## The computer and its sums
 

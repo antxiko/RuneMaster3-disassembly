@@ -40,7 +40,7 @@ Para que te confíe a Diaochan hace falta una cualidad que valga **exactamente 6
 
 ## Los generales que salen del programa de sonido
 
-El mapa se divide en cuatro zonas y cada una tiene su lista de generales. **Pero solo hay tres listas.** En la zona del norte, el juego lee la cuarta, que no existe, y acaba mirando los bytes del programa de sonido. El resultado: en el primer disco, más de la mitad de las veces sale el mismo: Iseki, el primero de la lista general (`sale_un_general` 0x5B1A).
+El mapa se divide en cuatro zonas y cada una tiene su lista de generales. **Pero solo hay tres listas.** En la zona del norte, el juego lee la cuarta, que no existe, y acaba mirando los bytes del programa de sonido. El resultado: en el primer disco, más de la mitad de las veces sale el mismo: Yi Ji, el primero de la lista general (`sale_un_general` 0x5B1A).
 
 ## El ordenador y sus cuentas
 

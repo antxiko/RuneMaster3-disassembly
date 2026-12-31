@@ -13,7 +13,7 @@ licencia de `LICENSE`.
 
 ## Que hay en este repositorio
 
-El fichero `src/runemaster3.asm` es el desensamblado comentado del disquete. Se publican
+Los ficheros `src/*.asm` son el desensamblado comentado del disquete. Se publican
 para la **preservacion, el estudio y la documentacion** de un titulo que es
 parte de la historia del software del MSX.
 
